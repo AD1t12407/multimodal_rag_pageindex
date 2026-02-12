@@ -1,0 +1,380 @@
+{
+    "pdf_info": [
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        76,
+                        108,
+                        246,
+                        123
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                105,
+                                248,
+                                128
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        105,
+                                        248,
+                                        128
+                                    ],
+                                    "type": "text",
+                                    "content": "Natural Language Processing",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        76,
+                        165,
+                        152,
+                        179
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 1,
+                    "lines": [
+                        {
+                            "bbox": [
+                                76,
+                                163,
+                                153,
+                                182
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        163,
+                                        153,
+                                        182
+                                    ],
+                                    "type": "text",
+                                    "content": "Transformers",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        75,
+                        206,
+                        392,
+                        217
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 2,
+                    "lines": [
+                        {
+                            "bbox": [
+                                76,
+                                205,
+                                393,
+                                219
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        205,
+                                        393,
+                                        219
+                                    ],
+                                    "type": "text",
+                                    "content": "The transformer architecture revolutionized NLP with self-attention mechanisms.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        76,
+                        249,
+                        189,
+                        262
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 3,
+                    "lines": [
+                        {
+                            "bbox": [
+                                76,
+                                248,
+                                189,
+                                264
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        248,
+                                        189,
+                                        264
+                                    ],
+                                    "type": "text",
+                                    "content": "Attention Mechanism",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        75,
+                        290,
+                        415,
+                        302
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 4,
+                    "lines": [
+                        {
+                            "bbox": [
+                                76,
+                                288,
+                                415,
+                                304
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        288,
+                                        187,
+                                        304
+                                    ],
+                                    "type": "text",
+                                    "content": "$$\\text{Attention}(Q, K, V)",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        188,
+                                        290,
+                                        197,
+                                        300
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "=",
+                                    "score": 0.56
+                                },
+                                {
+                                    "bbox": [
+                                        198,
+                                        288,
+                                        415,
+                                        304
+                                    ],
+                                    "type": "text",
+                                    "content": "\\text{softmax}\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V$$",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        77,
+                        319,
+                        221,
+                        333
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 5,
+                    "lines": [
+                        {
+                            "bbox": [
+                                77,
+                                319,
+                                222,
+                                334
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        319,
+                                        222,
+                                        334
+                                    ],
+                                    "type": "text",
+                                    "content": "| Model | Parameters | Performance |",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        77,
+                        338,
+                        207,
+                        350
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 6,
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                340,
+                                112,
+                                349
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        340,
+                                        112,
+                                        349
+                                    ],
+                                    "type": "text",
+                                    "content": "|-------|-",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        77,
+                        355,
+                        173,
+                        368
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 7,
+                    "lines": [
+                        {
+                            "bbox": [
+                                76,
+                                354,
+                                174,
+                                370
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        354,
+                                        174,
+                                        370
+                                    ],
+                                    "type": "text",
+                                    "content": "| BERT | 110M | 85.1% |",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        77,
+                        374,
+                        173,
+                        386
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 8,
+                    "lines": [
+                        {
+                            "bbox": [
+                                76,
+                                373,
+                                174,
+                                388
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        373,
+                                        174,
+                                        388
+                                    ],
+                                    "type": "text",
+                                    "content": "| GPT-3 | 175B | 93.2% |",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        77,
+                        391,
+                        152,
+                        404
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 9,
+                    "lines": [
+                        {
+                            "bbox": [
+                                76,
+                                391,
+                                154,
+                                406
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        391,
+                                        154,
+                                        406
+                                    ],
+                                    "type": "text",
+                                    "content": "| T5 | 11B | 89.7% |",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                595,
+                841
+            ],
+            "page_idx": 0
+        }
+    ],
+    "_backend": "hybrid",
+    "_ocr_enable": false,
+    "_vlm_ocr_enable": false,
+    "_version_name": "2.7.6"
+}

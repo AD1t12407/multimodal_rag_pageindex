@@ -1,0 +1,30 @@
+[
+  {
+    "total_page_number": 84
+  },
+  {
+    "total_token": 21599
+  },
+  {
+    "toc_content": "3This Basic Instruction Manual on ly explains the camera\u2019s basic \noperations and functions. For  more detailed instructions, \nadvanced shooting and playback procedures, printing photos, \nCustom Functions, and more, see the Camera Instruction Manual \nCD-ROM.\nThe EOS REBEL T3/EOS 1100D\u2019s inst ruction manuals consist of the \nfollowing:\n Camera Instruction Manual\n Software and Software Instruction Manual\nSee pages 76 to 78 for an \noverview of the software programs, installation procedure \nfor a personal computer, and \nhow to view the Software Instruction Manual CD-ROM.Instruction Manuals\nCD-ROM Contents\nCamera Instruction \nManual(PDF file)\nExplains all the camera\u2019s functions \nand operation procedures. Includes also all the contents in this Basic \nInstruction Manual.\nQuick Reference \nGuide(PDF file)\nSimple guide center ing on shooting \nprocedures. Its A4 size enables easy printing to carry it around.\nSee page 74 on how to vi ew the Camera Instruction \nManual (PDF) in the CD-ROM.Camera\nBasic \nInstruction \nManual\n(this booklet)Camera\nInstruction Manual\n(CD-ROM)\nEOS DIGITAL \nSolution Disk\n(Software CD-ROM)Software \nInstruction Manual\n(CD-ROM)\nCOPY",
+    "toc_page_list": [
+      2
+    ],
+    "page_index_given_in_toc": "yes"
+  },
+  {
+    "message": "toc_with_page_number: [{'structure': '1', 'title': 'This Basic Instruction Manual', 'page': 3}, {'structure': '2', 'title': 'The EOS REBEL T3/EOS 1100D\u2019s instruction manuals consist of the following', 'page': None}, {'structure': '2.1', 'title': 'Camera Instruction Manual', 'page': None}, {'structure': '2.2', 'title': 'Software and Software Instruction Manual', 'page': None}, {'structure': '3', 'title': 'See pages 76 to 78 for an overview of the software programs, installation procedure for a personal computer, and how to view the Software Instruction Manual CD-ROM.', 'page': None}, {'structure': '4', 'title': 'Instruction Manuals', 'page': None}, {'structure': '4.1', 'title': 'CD-ROM Contents', 'page': None}, {'structure': '4.1.1', 'title': 'Camera Instruction Manual (PDF file)', 'page': None}, {'structure': '4.1.1.1', 'title': 'Explains all the camera\u2019s functions and operation procedures. Includes also all the contents in this Basic Instruction Manual.', 'page': None}, {'structure': '4.1.2', 'title': 'Quick Reference Guide (PDF file)', 'page': None}, {'structure': '4.1.2.1', 'title': 'Simple guide centering on shooting procedures. Its A4 size enables easy printing to carry it around.', 'page': None}, {'structure': '4.1.3', 'title': 'See page 74 on how to view the Camera Instruction Manual (PDF) in the CD-ROM.', 'page': None}, {'structure': '5', 'title': 'Camera Basic Instruction Manual (this booklet)', 'page': None}, {'structure': '6', 'title': 'Camera Instruction Manual (CD-ROM)', 'page': None}, {'structure': '7', 'title': 'EOS DIGITAL Solution Disk (Software CD-ROM)', 'page': None}, {'structure': '8', 'title': 'Software Instruction Manual (CD-ROM)', 'page': None}]"
+  },
+  {
+    "message": "toc_with_physical_index: [{'structure': '4', 'title': 'Instruction Manuals', 'physical_index': '<physical_index_4>'}, {'structure': '5', 'title': 'Camera Basic Instruction Manual (this booklet)', 'physical_index': '<physical_index_4>'}, {'structure': '6', 'title': 'Camera Instruction Manual (CD-ROM)', 'physical_index': '<physical_index_4>'}, {'structure': '7', 'title': 'EOS DIGITAL Solution Disk (Software CD-ROM)', 'physical_index': '<physical_index_4>'}, {'structure': '8', 'title': 'Software Instruction Manual (CD-ROM)', 'physical_index': '<physical_index_4>'}]"
+  },
+  {
+    "message": "toc_with_physical_index: [{'structure': '4', 'title': 'Instruction Manuals', 'physical_index': 4}, {'structure': '5', 'title': 'Camera Basic Instruction Manual (this booklet)', 'physical_index': 4}, {'structure': '6', 'title': 'Camera Instruction Manual (CD-ROM)', 'physical_index': 4}, {'structure': '7', 'title': 'EOS DIGITAL Solution Disk (Software CD-ROM)', 'physical_index': 4}, {'structure': '8', 'title': 'Software Instruction Manual (CD-ROM)', 'physical_index': 4}]"
+  },
+  {
+    "message": "matching_pairs: [{'title': 'Instruction Manuals', 'page': None, 'physical_index': 4}, {'title': 'Camera Basic Instruction Manual (this booklet)', 'page': None, 'physical_index': 4}, {'title': 'Camera Instruction Manual (CD-ROM)', 'page': None, 'physical_index': 4}, {'title': 'EOS DIGITAL Solution Disk (Software CD-ROM)', 'page': None, 'physical_index': 4}, {'title': 'Software Instruction Manual (CD-ROM)', 'page': None, 'physical_index': 4}]"
+  },
+  {
+    "message": "offset: None"
+  }
+]

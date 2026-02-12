@@ -1,0 +1,36 @@
+{
+  "document": "data/fed_report.pdf",
+  "tree_file": "/Users/aditisirigineedi/Desktop/multimodal_rag/results/eosrt3-eos1100d-bim2-c-en_structure.json",
+  "queries": [
+    {
+      "question": "how to shoot landscapes",
+      "answer": "The provided document excerpts do not contain specific instructions or tips for shooting landscapes. The sections focus on basic shooting modes, creative auto shooting, and fully automatic shooting, but do not directly address landscape photography techniques or settings. Therefore, based on the given context, I cannot provide guidance on shooting landscapes.",
+      "nodes_used": [
+        "0028",
+        "0022",
+        "0026",
+        "0023"
+      ],
+      "confidence": "high"
+    },
+    {
+      "question": "how to charge battery??",
+      "answer": "To charge the Battery Pack LP-E10, follow these steps as outlined in the document:\n\n1. **Removing and Attaching the Battery**: First, remove the protective cover from the battery. Attach the battery securely to the charger. The reverse procedure is used for detachment.\n\n2. **Recharging the Battery**: Use either the LC-E10 or LC-E10E charger to recharge the battery. The document provides details on the charging process, including indicators for charging status and the time required for a full recharge under different temperature conditions.\n\n3. **Battery Maintenance and Storage**: It is recommended to recharge the battery before use and detach it after charging. Store the battery with the protective cover to prevent power drain and maintain its performance.\n\n4. **Charger Compatibility**: Ensure the charger is compatible with international power sources and avoid using a portable voltage transformer.\n\nThese instructions can be found on pages 20-22 of the document.",
+      "nodes_used": [
+        "0010",
+        "0003",
+        "0011",
+        "0006"
+      ],
+      "confidence": "high"
+    },
+    {
+      "question": "How to format the card",
+      "answer": "To format a memory card using the camera, you should follow the instructions outlined in the document. The process begins by transferring any important data from the card, as formatting will erase all images and data, including protected images. The document details two types of formatting: normal and low-level. Normal formatting is quicker but does not completely erase data, whereas low-level formatting is more thorough and takes longer, providing better data security. For the most secure erasure, low-level formatting is recommended, or alternatively, physical destruction of the card. This information can be found on pages 36 to 38 of the document.",
+      "nodes_used": [
+        "0019"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

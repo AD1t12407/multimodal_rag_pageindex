@@ -1,0 +1,322 @@
+[
+    {
+        "type": "text",
+        "text": "Machine Learning Fundamentals ",
+        "text_level": 1,
+        "bbox": [
+            127,
+            127,
+            455,
+            143
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Introduction ",
+        "text_level": 1,
+        "bbox": [
+            126,
+            196,
+            250,
+            212
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. ",
+        "bbox": [
+            124,
+            244,
+            843,
+            272
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Key Algorithms ",
+        "text_level": 1,
+        "bbox": [
+            126,
+            315,
+            278,
+            332
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Linear Regression ",
+        "text_level": 1,
+        "bbox": [
+            126,
+            379,
+            280,
+            395
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Linear regression models the relationship between variables using a linear equation: ",
+        "bbox": [
+            124,
+            426,
+            667,
+            441
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\$ \\$\\$\\mathbf{y} = \\backslash \\mathbf{beta\\_0} + \\backslash \\mathbf{beta\\_1} \\mathbf{x\\_1} + \\backslash \\mathbf{beta\\_2} \\mathbf{x\\_2} + \\ldots + \\backslash \\mathbf{beta\\_n} \\mathbf{x\\_n} + \\backslash \\mathbf{epsilon}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            124,
+            462,
+            616,
+            478
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Where: ",
+        "bbox": [
+            126,
+            499,
+            181,
+            511
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "- $y$ is the predicted value ",
+            "- $\\beta_0$ is the intercept ",
+            "- $\\beta_i$ are the coefficients ",
+            "- $x_i$ are the features ",
+            "- $\\$ 123,456$ is the error term "
+        ],
+        "bbox": [
+            126,
+            520,
+            324,
+            619
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Neural Networks ",
+        "text_level": 1,
+        "bbox": [
+            126,
+            657,
+            278,
+            671
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Neural networks consist of layers of interconnected nodes. The activation function for a neuron can be expressed as: ",
+        "bbox": [
+            124,
+            705,
+            863,
+            731
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\$ \\$\\$\\mathbf{a} = \\mathbf{f}(\\backslash \\mathbf{sum} _ {-} \\{\\mathbf{i} = 1 \\} ^ {\\wedge} \\{\\mathbf{n} \\} \\mathbf{w} _ {-} \\mathbf{i} \\mathbf{x} _ {-} \\mathbf{i} + \\mathbf{b})\\$ \\$\\$\\$\n$$",
+        "text_format": "latex",
+        "bbox": [
+            124,
+            755,
+            386,
+            770
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Model Performance Comparison ",
+        "text_level": 1,
+        "bbox": [
+            126,
+            810,
+            435,
+            829
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "| Algorithm | Accuracy | Training Time | Complexity | ",
+        "bbox": [
+            127,
+            859,
+            485,
+            873
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            127,
+            881,
+            455,
+            895
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "| Linear Regression | 0.72 | Fast | Low | ",
+        "bbox": [
+            129,
+            92,
+            379,
+            107
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "| Decision Tree | 0.85 | Medium | Medium | ",
+        "bbox": [
+            129,
+            112,
+            413,
+            128
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "| Random Forest | 0.91 | Slow | High | ",
+        "bbox": [
+            129,
+            135,
+            376,
+            149
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "| Neural Network | 0.94 | Very Slow | Very High | ",
+        "bbox": [
+            129,
+            156,
+            453,
+            171
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "| SVM | 0.88 | Medium | Medium | ",
+        "bbox": [
+            129,
+            178,
+            357,
+            192
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Deep Learning Architecture ",
+        "text_level": 1,
+        "bbox": [
+            126,
+            234,
+            386,
+            252
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Modern deep learning models use multiple layers: ",
+        "bbox": [
+            126,
+            282,
+            455,
+            296
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "1. $^ { * * }$ Input Layer**: Receives raw data ",
+            "2. $^ { * * }$ Hidden Layers**: Extract features and patterns ",
+            "3. **Output Layer**: Produces predictions "
+        ],
+        "bbox": [
+            126,
+            318,
+            462,
+            374
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "The loss function for classification tasks is often cross-entropy: ",
+        "bbox": [
+            126,
+            397,
+            534,
+            411
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\$ \\$\\$\\mathbf{L} = -\\backslash \\mathbf{sum}_{\\{\\mathbf{i} = 1\\} ^{\\wedge}}\\{\\mathbf{n}\\} \\mathbf{y}_{\\mathbf{i}}\\backslash \\log (\\backslash \\mathbf{hat}\\{\\mathbf{y}\\}_{\\mathbf{i}})\\$\\$\\\n$$",
+        "text_format": "latex",
+        "bbox": [
+            126,
+            432,
+            426,
+            445
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Conclusion ",
+        "text_level": 1,
+        "bbox": [
+            126,
+            488,
+            238,
+            504
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "Understanding these fundamentals is crucial for building effective machine learning systems. ",
+        "bbox": [
+            126,
+            537,
+            727,
+            551
+        ],
+        "page_idx": 1
+    }
+]

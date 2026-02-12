@@ -1,0 +1,76 @@
+[
+    {
+        "type": "text",
+        "text": "Deep Learning Architectures ",
+        "text_level": 1,
+        "bbox": [
+            127,
+            128,
+            413,
+            145
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Convolutional Neural Networks (CNNs) ",
+        "text_level": 1,
+        "bbox": [
+            126,
+            196,
+            509,
+            212
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "CNNs are specialized for processing grid-like data such as images. ",
+        "bbox": [
+            126,
+            244,
+            556,
+            259
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Key Components ",
+        "text_level": 1,
+        "bbox": [
+            126,
+            296,
+            282,
+            313
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "1. Convolutional layers ",
+            "2. Pooling layers ",
+            "3. Fully connected layers "
+        ],
+        "bbox": [
+            127,
+            344,
+            290,
+            401
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The convolution operation: $\\ S \\ S ( \\mathbf { f } ^ { * } \\mathbf { g } ) ( \\mathbf { x } ) = \\sinh \\mathbf { t } \\ P ( \\mathbf { t } ) \\mathbf { g } ( \\mathbf { x } { \\cdot } \\mathbf { t } ) \\mathbf { d } \\mathbf { t } \\ S \\$ \\Phi$ ",
+        "bbox": [
+            126,
+            423,
+            524,
+            437
+        ],
+        "page_idx": 0
+    }
+]

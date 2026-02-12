@@ -1,0 +1,315 @@
+{
+    "pdf_info": [
+        {
+            "para_blocks": [
+                {
+                    "bbox": [
+                        76,
+                        108,
+                        246,
+                        122
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                76,
+                                106,
+                                248,
+                                126
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        106,
+                                        248,
+                                        126
+                                    ],
+                                    "type": "text",
+                                    "content": "Deep Learning Architectures",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        75,
+                        165,
+                        303,
+                        179
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 1,
+                    "lines": [
+                        {
+                            "bbox": [
+                                75,
+                                163,
+                                303,
+                                184
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        163,
+                                        303,
+                                        184
+                                    ],
+                                    "type": "text",
+                                    "content": "Convolutional Neural Networks (CNNs)",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        75,
+                        206,
+                        331,
+                        218
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 2,
+                    "lines": [
+                        {
+                            "bbox": [
+                                77,
+                                206,
+                                332,
+                                219
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        206,
+                                        332,
+                                        219
+                                    ],
+                                    "type": "text",
+                                    "content": "CNNs are specialized for processing grid-like data such as images.",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        75,
+                        249,
+                        168,
+                        264
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 3,
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                247,
+                                170,
+                                267
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        247,
+                                        170,
+                                        267
+                                    ],
+                                    "type": "text",
+                                    "content": "Key Components",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        76,
+                        290,
+                        173,
+                        338
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 7,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                76,
+                                290,
+                                168,
+                                301
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 4,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        288,
+                                        169,
+                                        303
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                76,
+                                                288,
+                                                169,
+                                                303
+                                            ],
+                                            "type": "text",
+                                            "content": "1. Convolutional layers",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                76,
+                                308,
+                                142,
+                                319
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 5,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        307,
+                                        143,
+                                        321
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                76,
+                                                307,
+                                                143,
+                                                321
+                                            ],
+                                            "type": "text",
+                                            "content": "2. Pooling layers",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                76,
+                                326,
+                                173,
+                                338
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 6,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        324,
+                                        174,
+                                        340
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                75,
+                                                324,
+                                                174,
+                                                340
+                                            ],
+                                            "type": "text",
+                                            "content": "3. Fully connected layers",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        75,
+                        356,
+                        312,
+                        368
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 8,
+                    "lines": [
+                        {
+                            "bbox": [
+                                76,
+                                355,
+                                312,
+                                370
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        355,
+                                        186,
+                                        370
+                                    ],
+                                    "type": "text",
+                                    "content": "The convolution operation:",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        186,
+                                        356,
+                                        312,
+                                        368
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\ S \\ S ( \\mathbf { f } ^ { * } \\mathbf { g } ) ( \\mathbf { x } ) = \\sinh \\mathbf { t } \\ P ( \\mathbf { t } ) \\mathbf { g } ( \\mathbf { x } { \\cdot } \\mathbf { t } ) \\mathbf { d } \\mathbf { t } \\ S \\$ \\Phi",
+                                    "score": 0.84
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                595,
+                841
+            ],
+            "page_idx": 0
+        }
+    ],
+    "_backend": "hybrid",
+    "_ocr_enable": false,
+    "_vlm_ocr_enable": false,
+    "_version_name": "2.7.6"
+}

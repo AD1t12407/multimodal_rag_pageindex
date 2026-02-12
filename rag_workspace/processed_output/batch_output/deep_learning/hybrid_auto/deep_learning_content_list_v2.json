@@ -1,0 +1,137 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Deep Learning Architectures "
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                127,
+                128,
+                413,
+                145
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Convolutional Neural Networks (CNNs) "
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                126,
+                196,
+                509,
+                212
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "CNNs are specialized for processing grid-like data such as images. "
+                    }
+                ]
+            },
+            "bbox": [
+                126,
+                244,
+                556,
+                259
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Key Components "
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                126,
+                296,
+                282,
+                313
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1. Convolutional layers "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2. Pooling layers "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "3. Fully connected layers "
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                127,
+                344,
+                290,
+                401
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The convolution operation: "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\ S \\ S ( \\mathbf { f } ^ { * } \\mathbf { g } ) ( \\mathbf { x } ) = \\sinh \\mathbf { t } \\ P ( \\mathbf { t } ) \\mathbf { g } ( \\mathbf { x } { \\cdot } \\mathbf { t } ) \\mathbf { d } \\mathbf { t } \\ S \\$ \\Phi"
+                    }
+                ]
+            },
+            "bbox": [
+                126,
+                423,
+                524,
+                437
+            ]
+        }
+    ]
+]

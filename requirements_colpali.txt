@@ -1,0 +1,20 @@
+# Requirements for Multimodal RAG with ColPali and Qwen2-VL
+# Based on: https://huggingface.co/learn/cookbook/en/multimodal_rag_using_document_retrieval_and_vlms
+
+# Core dependencies
+torch>=2.0.0
+transformers>=4.40.0
+pillow>=10.0.0
+
+# ColPali for document retrieval
+colpali>=0.1.0
+
+# Qwen2-VL (included in transformers, but may need specific version)
+# transformers should handle this
+
+# Optional: For better performance
+accelerate>=0.25.0
+bitsandbytes>=0.41.0  # For quantization if needed
+
+# Utilities
+numpy>=1.24.0

@@ -1,0 +1,5303 @@
+{
+  "doc-e3c02cc70a9f4167d750030956deff51": {
+    "relation_pairs": [
+      [
+        "Cross-Entropy Loss Function (equation)",
+        "n"
+      ],
+      [
+        "Cross-Entropy Loss Function (equation)",
+        "Logarithmic Function"
+      ],
+      [
+        "Cross-Entropy Loss",
+        "Cross-Entropy Loss Function (equation)"
+      ],
+      [
+        "Dependent Variable",
+        "Linear Regression Model (equation)"
+      ],
+      [
+        "Input Layer",
+        "List Items"
+      ],
+      [
+        "Bias Term",
+        "Mathematical Equation"
+      ],
+      [
+        "Independent Variables",
+        "Linear Regression Model"
+      ],
+      [
+        "Linear Regression Model (equation)",
+        "Machine Learning"
+      ],
+      [
+        "Mathematical Equation",
+        "Neuron Activation Equation (equation)"
+      ],
+      [
+        "Machine Learning",
+        "Neuron Activation Equation (equation)"
+      ],
+      [
+        "Intercept",
+        "Linear Regression Model Components (list)"
+      ],
+      [
+        "Cross-Entropy Loss Function (equation)",
+        "Mathematical Equation"
+      ],
+      [
+        "Cross-Entropy Loss Function (equation)",
+        "Mathematical Equation Analysis"
+      ],
+      [
+        "Hidden Layers",
+        "Neural Network Layer Structure (list)"
+      ],
+      [
+        "List Items",
+        "Neural Network Layer Structure (list)"
+      ],
+      [
+        "Cross-Entropy Loss Function (equation)",
+        "Logistic Regression"
+      ],
+      [
+        "Coefficients",
+        "Linear Regression Model"
+      ],
+      [
+        "Error Term",
+        "Linear Regression Model"
+      ],
+      [
+        "Linear Regression Model",
+        "Predicted Value"
+      ],
+      [
+        "Features",
+        "Linear Regression Model"
+      ],
+      [
+        "Mathematical Equation",
+        "Weights"
+      ],
+      [
+        "Cross-Entropy Loss",
+        "Supervised Learning"
+      ],
+      [
+        "Cross-Entropy Loss",
+        "hat{y}_i"
+      ],
+      [
+        "Neural Network",
+        "Neural Network Layer Structure (list)"
+      ],
+      [
+        "Cross-Entropy Loss Function (equation)",
+        "y_i"
+      ],
+      [
+        "Activation Function",
+        "Neuron Activation Equation (equation)"
+      ],
+      [
+        "Input Layer",
+        "Neural Network"
+      ],
+      [
+        "Goodness-of-Fit Metrics",
+        "Linear Regression Model (equation)"
+      ],
+      [
+        "Linear Combination",
+        "Linear Regression Model"
+      ],
+      [
+        "Intercept",
+        "Linear Regression Model"
+      ],
+      [
+        "Linear Regression Model Components (list)",
+        "Predicted Value"
+      ],
+      [
+        "Image Recognition",
+        "Mathematical Equation"
+      ],
+      [
+        "Deep Learning Models",
+        "Neuron Activation Equation (equation)"
+      ],
+      [
+        "Cross-Entropy Loss Function (equation)",
+        "L"
+      ],
+      [
+        "Cross-Entropy Loss",
+        "n"
+      ],
+      [
+        "Linear Regression Model Components (list)",
+        "Machine Learning"
+      ],
+      [
+        "Cross-Entropy Loss",
+        "Logarithmic Function"
+      ],
+      [
+        "Dependent Variable",
+        "Linear Regression Model"
+      ],
+      [
+        "List Content Analysis",
+        "Neural Network"
+      ],
+      [
+        "Linear Regression Model (equation)",
+        "Mathematical Equation"
+      ],
+      [
+        "Cross-Entropy Loss Function (equation)",
+        "Neural Networks"
+      ],
+      [
+        "Hidden Layers",
+        "List Items"
+      ],
+      [
+        "Machine Learning",
+        "Mathematical Equation"
+      ],
+      [
+        "List Items",
+        "Output Layer"
+      ],
+      [
+        "Deep Learning Models",
+        "Mathematical Equation"
+      ],
+      [
+        "Independent Variables",
+        "Linear Regression Model (equation)"
+      ],
+      [
+        "Cross-Entropy Loss",
+        "Logistic Regression"
+      ],
+      [
+        "Cross-Entropy Loss Function (equation)",
+        "Gradient Descent"
+      ],
+      [
+        "Input Layer",
+        "Neural Network Layer Structure (list)"
+      ],
+      [
+        "AI Systems",
+        "Cross-Entropy Loss Function (equation)"
+      ],
+      [
+        "Linear Regression Model",
+        "Linear Regression Model (equation)"
+      ],
+      [
+        "Natural Language Processing",
+        "Neuron Activation Equation (equation)"
+      ],
+      [
+        "Coefficients",
+        "Linear Regression Model (equation)"
+      ],
+      [
+        "Error Term",
+        "Linear Regression Model (equation)"
+      ],
+      [
+        "Cross-Entropy Loss",
+        "y_i"
+      ],
+      [
+        "Goodness-of-Fit Metrics",
+        "Linear Regression Model"
+      ],
+      [
+        "Linear Regression Model (equation)",
+        "Residual Analysis"
+      ],
+      [
+        "Hidden Layers",
+        "Neural Network"
+      ],
+      [
+        "Mathematical Equation",
+        "Natural Language Processing"
+      ],
+      [
+        "Cross-Entropy Loss Function (equation)",
+        "Supervised Learning"
+      ],
+      [
+        "Cross-Entropy Loss Function (equation)",
+        "hat{y}_i"
+      ],
+      [
+        "AI Systems",
+        "Cross-Entropy Loss"
+      ],
+      [
+        "List Content Analysis",
+        "Neural Network Layer Structure (list)"
+      ],
+      [
+        "Activation Function",
+        "Neural Networks"
+      ],
+      [
+        "Bias Term",
+        "Neuron Activation Equation (equation)"
+      ],
+      [
+        "Neuron Activation Equation (equation)",
+        "Weights"
+      ],
+      [
+        "Linear Regression Model",
+        "Linear Regression Model Components (list)"
+      ],
+      [
+        "Cross-Entropy Loss",
+        "L"
+      ],
+      [
+        "Mathematical Equation",
+        "Neural Networks"
+      ],
+      [
+        "Coefficients",
+        "Linear Regression Model Components (list)"
+      ],
+      [
+        "Error Term",
+        "Linear Regression Model Components (list)"
+      ],
+      [
+        "Neural Networks",
+        "Neuron Activation Equation (equation)"
+      ],
+      [
+        "Cross-Entropy Loss",
+        "Neural Networks"
+      ],
+      [
+        "Linear Regression Model",
+        "Residual Analysis"
+      ],
+      [
+        "Linear Combination",
+        "Linear Regression Model (equation)"
+      ],
+      [
+        "Linear Regression Model",
+        "Machine Learning"
+      ],
+      [
+        "Features",
+        "Linear Regression Model Components (list)"
+      ],
+      [
+        "Neural Network Layer Structure (list)",
+        "Output Layer"
+      ],
+      [
+        "Neural Network",
+        "Output Layer"
+      ],
+      [
+        "Image Recognition",
+        "Neuron Activation Equation (equation)"
+      ]
+    ],
+    "count": 80,
+    "update_time": 1770633205,
+    "_id": "doc-e3c02cc70a9f4167d750030956deff51"
+  },
+  "doc-b59f588f89998300d5dc270225b23037": {
+    "relation_pairs": [
+      [
+        "Fully Connected Layers",
+        "Key Components of Convolutional Neural Networks (list)"
+      ],
+      [
+        "Fully Connected Layers",
+        "Pooling Layers"
+      ],
+      [
+        "Key Components of Convolutional Neural Networks (list)",
+        "List Content Analysis"
+      ],
+      [
+        "Convolutional Neural Networks",
+        "Deep Learning"
+      ],
+      [
+        "Convolutional Neural Networks",
+        "Key Components of Convolutional Neural Networks (list)"
+      ],
+      [
+        "Convolutional Layers",
+        "Key Components of Convolutional Neural Networks (list)"
+      ],
+      [
+        "Convolutional Neural Networks",
+        "Pooling Layers"
+      ],
+      [
+        "Convolutional Layers",
+        "Pooling Layers"
+      ],
+      [
+        "Deep Learning",
+        "Key Components of Convolutional Neural Networks (list)"
+      ],
+      [
+        "Key Components of Convolutional Neural Networks (list)",
+        "Pooling Layers"
+      ],
+      [
+        "Convolutional Layers",
+        "Convolutional Neural Networks"
+      ],
+      [
+        "Convolutional Neural Networks",
+        "Image Recognition"
+      ],
+      [
+        "Convolutional Neural Networks",
+        "Fully Connected Layers"
+      ],
+      [
+        "Image Recognition",
+        "Key Components of Convolutional Neural Networks (list)"
+      ]
+    ],
+    "count": 14,
+    "update_time": 1770636599,
+    "_id": "doc-b59f588f89998300d5dc270225b23037"
+  },
+  "doc-3ce95314022a87fbc2c2bd71b9ec2bbc": {
+    "relation_pairs": [
+      [
+        "Parameters",
+        "T5"
+      ],
+      [
+        "BERT",
+        "Performance"
+      ],
+      [
+        "GPT-3",
+        "Transformers"
+      ],
+      [
+        "GPT-3",
+        "Performance"
+      ],
+      [
+        "T5",
+        "Transformers"
+      ],
+      [
+        "BERT",
+        "Parameters"
+      ],
+      [
+        "Attention Mechanism",
+        "Transformers"
+      ],
+      [
+        "Natural Language Processing",
+        "Transformers"
+      ],
+      [
+        "GPT-3",
+        "Parameters"
+      ],
+      [
+        "BERT",
+        "Transformers"
+      ],
+      [
+        "Performance",
+        "T5"
+      ]
+    ],
+    "count": 11,
+    "create_time": 1770636700,
+    "update_time": 1770636700,
+    "_id": "doc-3ce95314022a87fbc2c2bd71b9ec2bbc"
+  },
+  "doc-6dd8a5c56e790ae643706c64be61e835": {
+    "relation_pairs": [
+      [
+        "Content Extraction",
+        "Context-Aware Multimodal Prompting Overview (page_number)"
+      ],
+      [
+        "Multi-Panel Figure",
+        "Multi-Panel t-SNE Visualization (image)"
+      ],
+      [
+        "Color Palette",
+        "Diagram"
+      ],
+      [
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)",
+        "Systemic Issues"
+      ],
+      [
+        "RAG-Anything",
+        "Visual Diagram"
+      ],
+      [
+        "Accuracy Evaluation Methodologies",
+        "Section A.4"
+      ],
+      [
+        "Financial Table",
+        "Image Path"
+      ],
+      [
+        "RAG-Anything Architecture Diagram (image)",
+        "Visual Diagram"
+      ],
+      [
+        "Multi-Panel Figure Visualization",
+        "Visual Analysis"
+      ],
+      [
+        "Header",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Dense Representations",
+        "Hybrid Retrieval Mechanism Overview (list)"
+      ],
+      [
+        "Multi-Modal Chart",
+        "Visual Reasoning Analysis"
+      ],
+      [
+        "Hybrid Retrieval Mechanisms",
+        "RAG-ANYTHING Framework Introduction (header)"
+      ],
+      [
+        "GEM Row",
+        "Structural Ambiguities in Table Layout (image)"
+      ],
+      [
+        "Hybrid Auto",
+        "Multi-Panel Visualization of Experimental Results (image)"
+      ],
+      [
+        "Finance",
+        "RAG-Anything"
+      ],
+      [
+        "Knowledge Source",
+        "Raw Content"
+      ],
+      [
+        "Output Generation",
+        "Response Generation"
+      ],
+      [
+        "Table Analysis Prompt",
+        "Table Information"
+      ],
+      [
+        "Edges",
+        "Multimodal Retrieval Index Construction (equation)"
+      ],
+      [
+        "Context-Aware Prompting Strategies",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Multimodal RAG Architectures",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Ehsan Azarnasab",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Page 18 - Analysis of Multimodal RAG Limitations (page_number)",
+        "Systemic Issues within Multimodal Frameworks"
+      ],
+      [
+        "Content Analysis",
+        "Page 11"
+      ],
+      [
+        "JSON Response Format",
+        "Mathematical Equation"
+      ],
+      [
+        "Page 9",
+        "RAG-Anything Framework"
+      ],
+      [
+        "arXiv Citation for RAG-Anything Framework (aside_text)",
+        "arXiv:2510.12323v1"
+      ],
+      [
+        "Apurva Mody",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Page 13",
+        "Table Analysis"
+      ],
+      [
+        "Multimodal Retrieval-Augmented Generation (RAG) Systems",
+        "Page 16"
+      ],
+      [
+        "Failure Patterns",
+        "Multimodal Retrieval-Augmented Generation Systems"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Zirui Guo"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism",
+        "Dual-Graph Construction"
+      ],
+      [
+        "Accuracy Evaluation Prompt for RAG Systems (code)",
+        "JSON Object"
+      ],
+      [
+        "DocBench Performance Accuracy Table (table)",
+        "Table 2"
+      ],
+      [
+        "Knowledge Graph Framework",
+        "Multimodal Information Retrieval Systems"
+      ],
+      [
+        "Document Type Distribution for MMLongBench (table)",
+        "Financial Documents"
+      ],
+      [
+        "Page Number",
+        "References and Conclusion (page_number)"
+      ],
+      [
+        "Diagram of Evaluation Criteria for Multimodal RAG Systems (image)",
+        "Failure Cases"
+      ],
+      [
+        "Figure 6",
+        "Tabular Navigation Case"
+      ],
+      [
+        "Multimodal RAG Systems",
+        "Page 3"
+      ],
+      [
+        "Future Directions for Research",
+        "Page 18 - Analysis of Multimodal RAG Limitations (page_number)"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Yumao Lu"
+      ],
+      [
+        "Mathematical Equation",
+        "Set Theory"
+      ],
+      [
+        "Equation Analysis",
+        "Multimodal Prompting Strategies (page_number)"
+      ],
+      [
+        "Accuracy Assessment",
+        "Evaluation Criteria"
+      ],
+      [
+        "Architectural Fragmentation",
+        "RAG-Anything"
+      ],
+      [
+        "Page 1",
+        "Page Number"
+      ],
+      [
+        "Failure Cases",
+        "Multimodal Retrieval-Augmented Generation (RAG) Systems"
+      ],
+      [
+        "Diagram",
+        "Multi-Modal Retrieval-Augmented Generation (RAG) System"
+      ],
+      [
+        "MMLongBench",
+        "Statistics of Experimental Datasets (table)"
+      ],
+      [
+        "Page 13",
+        "RAG-Anything"
+      ],
+      [
+        "Artificial Intelligence",
+        "Natural Language Processing"
+      ],
+      [
+        "Knowledge Source",
+        "Mathematical Equation"
+      ],
+      [
+        "Cross-Modal Noise Case in Multimodal Retrieval Systems (image)",
+        "Footnotes"
+      ],
+      [
+        "Knowledge Decomposition Equation (equation)",
+        "RAG-Anything Framework"
+      ],
+      [
+        "MMLongBench",
+        "RAG-Anything"
+      ],
+      [
+        "Data Visualizations",
+        "Image Content Analysis"
+      ],
+      [
+        "GEM",
+        "Structured Table"
+      ],
+      [
+        "Model Performance Bar Chart on Twitter15 Dataset (image)",
+        "RAG-Anything"
+      ],
+      [
+        "Ablation Study Results on Document Processing Methods (table)",
+        "DocBench"
+      ],
+      [
+        "Knowledge Graph Framework",
+        "Multimodal Entity Set Representation (equation)"
+      ],
+      [
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)",
+        "Technological Contributions"
+      ],
+      [
+        "Key Data Points",
+        "Tabular Data"
+      ],
+      [
+        "GCAN Model Configuration Accuracy Bar Chart (image)",
+        "GCAN Submodel"
+      ],
+      [
+        "Expenses",
+        "Financial Metrics Table for 2020 Analysis (image)"
+      ],
+      [
+        "Dense Representations",
+        "Multimodal Knowledge"
+      ],
+      [
+        "Content Analysis",
+        "Page 13"
+      ],
+      [
+        "Image",
+        "Visual Analysis Prompt"
+      ],
+      [
+        "Hybrid Auto",
+        "RAG-Anything Model"
+      ],
+      [
+        "Dual-Graph Construction for Multimodal Knowledge (page_number)",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Model Configurations",
+        "Performance Metrics"
+      ],
+      [
+        "Accuracy Evaluation Prompts",
+        "Content Analysis"
+      ],
+      [
+        "Evidence Inference Dataset",
+        "Tabular navigation case for RAG-Anything performance analysis (image)"
+      ],
+      [
+        "Comprehensive Entity Relation Set in Multimodal Graphs (equation)",
+        "Directed Relationships"
+      ],
+      [
+        "Flowchart Format",
+        "Multi-Modal RAG System Architecture Diagram (image)"
+      ],
+      [
+        "Cross-Modal Misalignment Flowchart (image)",
+        "Textual Data"
+      ],
+      [
+        "Cross-Modal Misalignment Flowchart (image)",
+        "Visual Data"
+      ],
+      [
+        "Ambiguous Table Structure Case (image)",
+        "Image Path"
+      ],
+      [
+        "Empirical Data",
+        "RAG-Anything"
+      ],
+      [
+        "Multimodal Data",
+        "RAG-Anything"
+      ],
+      [
+        "Cross-Modal Reranking",
+        "RAG-Anything"
+      ],
+      [
+        "Case Studies in RAG-Anything Framework (page_number)",
+        "Multi-Panel Figure Interpretation"
+      ],
+      [
+        "Content Structure",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Figure 2",
+        "MMGraphRAG"
+      ],
+      [
+        "Legends",
+        "Multi-Panel t-SNE Visualization of Data (image)"
+      ],
+      [
+        "Equation Analysis Prompt (code)",
+        "JSON Response Format"
+      ],
+      [
+        "Charts and Graphs",
+        "Performance Comparison Visualization of RAG Frameworks (image)"
+      ],
+      [
+        "Ablation Study Results on Document Processing Methods (table)",
+        "RAG-Anything"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Steven Truitt"
+      ],
+      [
+        "RAG-Anything: All-In-One RAG Framework",
+        "Universal Representation"
+      ],
+      [
+        "Comprehensive Entity Relation Set in Multimodal Graphs (equation)",
+        "Multimodal Knowledge Graph"
+      ],
+      [
+        "Image Content Analysis",
+        "Multimodal Frameworks"
+      ],
+      [
+        "Dual-Graph Construction for Multimodal Knowledge (page_number)",
+        "Multimodal RAG Systems"
+      ],
+      [
+        "Graphical Representation of Data",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Architectural Validation of RAG-Anything (page_number)",
+        "Chunk-Based Retrieval"
+      ],
+      [
+        "RAG-Anything",
+        "Statistics of Experimental Datasets (table)"
+      ],
+      [
+        "Bar Chart",
+        "Model Performance Metrics"
+      ],
+      [
+        "Clusters",
+        "Multi-Panel t-SNE Visualization of Data (image)"
+      ],
+      [
+        "Document Type Distribution for MMLongBench (table)",
+        "Quantitative Metrics"
+      ],
+      [
+        "Figure 12: Ambiguous Table Structure Case",
+        "Multimodal RAG Systems"
+      ],
+      [
+        "Surrounding Context",
+        "Table Analysis Prompt"
+      ],
+      [
+        "Page 11",
+        "References and Conclusion (page_number)"
+      ],
+      [
+        "Diagrams",
+        "Image"
+      ],
+      [
+        "Knowledge Retrieval",
+        "Structural Knowledge Navigation"
+      ],
+      [
+        "Diagram",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Content",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "DocBench Performance Accuracy Table (table)",
+        "News"
+      ],
+      [
+        "Dual-Graph Construction Strategy",
+        "Multimodal Knowledge Graph"
+      ],
+      [
+        "Multimodal Analysis Capabilities",
+        "RAG-Anything"
+      ],
+      [
+        "Multimodal Retrieval-Augmented Generation Systems",
+        "Page 18 - Analysis of Multimodal RAG Limitations (page_number)"
+      ],
+      [
+        "Financial Table",
+        "Financial Table Analysis in RAG-Anything Context (image)"
+      ],
+      [
+        "Query",
+        "Vision-Language Model"
+      ],
+      [
+        "Image Content Analysis",
+        "Multi-Panel t-SNE Visualization (image)"
+      ],
+      [
+        "Document Structure Processing Challenges",
+        "Multimodal Retrieval-Augmented Generation (RAG) Systems"
+      ],
+      [
+        "LightRAG",
+        "Overall"
+      ],
+      [
+        "Hybrid Retrieval Mechanism Overview (list)",
+        "Multi-Signal Fusion Scoring"
+      ],
+      [
+        "DocBench Performance Accuracy Table (table)",
+        "GPT-4o-mini"
+      ],
+      [
+        "Document",
+        "Experimental Settings"
+      ],
+      [
+        "GPT-4o-mini",
+        "MMLongBench"
+      ],
+      [
+        "Financial Metrics Table for 2020 Analysis (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Accuracy Performance on MMLongBench (table)",
+        "Overall Performance"
+      ],
+      [
+        "Multimodal Question Answering",
+        "Vision-Language Model Response Generation (equation)"
+      ],
+      [
+        "High Resolution",
+        "Image Content Analysis"
+      ],
+      [
+        "Financial Table Navigation Case",
+        "Wages and Salaries"
+      ],
+      [
+        "Modality-Aware Query Encoding",
+        "Multimodal Data"
+      ],
+      [
+        "Conclusion and Challenges of RAG-Anything (page_number)",
+        "Traditional Text-Centric Methods"
+      ],
+      [
+        "Multimodal Knowledge Representation",
+        "Multimodal Retrieval Index Construction (equation)"
+      ],
+      [
+        "Academia",
+        "DocBench Performance Accuracy Table (table)"
+      ],
+      [
+        "Aside_Text Content Analysis",
+        "arXiv:2510.12323v1"
+      ],
+      [
+        "Image Content Analysis",
+        "Multi-Panel t-SNE Visualization of Data (image)"
+      ],
+      [
+        "RAG-Anything: All-In-One RAG Framework",
+        "Section 2"
+      ],
+      [
+        "Financial Documents",
+        "Number of Documents"
+      ],
+      [
+        "Appendix A: Supporting Materials for RAG-Anything (page_number)",
+        "Section A.1"
+      ],
+      [
+        "Appendix",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Performance Metrics",
+        "RAG-Anything"
+      ],
+      [
+        "Figure 12",
+        "Structural Ambiguities in Table Layout (image)"
+      ],
+      [
+        "AI Evaluations",
+        "Mathematical Principles"
+      ],
+      [
+        "Performance Comparison Visualization of RAG Frameworks (image)",
+        "RAG-Anything"
+      ],
+      [
+        "Components Set",
+        "Vertices"
+      ],
+      [
+        "Ablation Study Results on Document Processing Methods (table)",
+        "Government Domain"
+      ],
+      [
+        "AUPRC",
+        "RAG-Anything"
+      ],
+      [
+        "Dual-Graph Construction Strategy",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Educational Materials",
+        "Table 6"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Weizhi Zhang"
+      ],
+      [
+        "Bar Plot",
+        "Figure 5"
+      ],
+      [
+        "Accuracy Evaluation",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Evaluation Criteria",
+        "Multimodal AI Applications"
+      ],
+      [
+        "Knowledge Retrieval",
+        "Semantic Similarity Matching"
+      ],
+      [
+        "Financial Table Analysis in RAG-Anything Context (image)",
+        "Image Path"
+      ],
+      [
+        "Academic Domain",
+        "RAG-Anything"
+      ],
+      [
+        "Evaluation Process",
+        "Multi-Modal Retrieval-Augmented Generation System"
+      ],
+      [
+        "Empirical Evidence",
+        "Page 18 - Analysis of Multimodal RAG Limitations (page_number)"
+      ],
+      [
+        "Multimodal Retrieval-Augmented Generation Systems",
+        "Structural Noise"
+      ],
+      [
+        "Code Content Analysis",
+        "Vision Analysis Prompt (code)"
+      ],
+      [
+        "Mathematical Equation Analysis Prompt (image)",
+        "Mathematical Expression"
+      ],
+      [
+        "GPT-4o-mini",
+        "MMGraphRAG"
+      ],
+      [
+        "Mathematical Equation",
+        "Vision-Language Model Response Generation (equation)"
+      ],
+      [
+        "Header",
+        "RAG-Anything"
+      ],
+      [
+        "Diagram",
+        "Multi-Modal Retrieval-Augmented Generation System"
+      ],
+      [
+        "Document",
+        "Evaluation Phase"
+      ],
+      [
+        "Overall Performance",
+        "RAG-Anything"
+      ],
+      [
+        "Data Visualization Panels",
+        "Researchers"
+      ],
+      [
+        "Cross-Modal Retrieval",
+        "Universal Indexing"
+      ],
+      [
+        "Cross-Modal Misalignment Flowchart (image)",
+        "Multimodal RAG System"
+      ],
+      [
+        "Multi-Panel Figure Visualization for Comparative Data Analysis (image)",
+        "Panels"
+      ],
+      [
+        "Data Sources",
+        "Multi-Modal RAG System Architecture Diagram (image)"
+      ],
+      [
+        "Failure Cases",
+        "Structural Reasoning"
+      ],
+      [
+        "Page Number",
+        "Page Number 1 (page_number)"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Page Index 4"
+      ],
+      [
+        "Column Headers",
+        "Table Analysis Prompt (code)"
+      ],
+      [
+        "Graphical Representations",
+        "Multi-Panel Figure Visualization for Comparative Data Analysis (image)"
+      ],
+      [
+        "Figure 2",
+        "RAG-Anything"
+      ],
+      [
+        "Document",
+        "Multimodal Retrieval Mechanisms"
+      ],
+      [
+        "DocBench Performance Accuracy Table (table)",
+        "Unanswerable Queries"
+      ],
+      [
+        "Long-Context Document Processing",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "DocBench Benchmark",
+        "Document Type Distribution for DocBench (table)"
+      ],
+      [
+        "RAG-ANYTHING Framework Overview (header)",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Biases Towards Textual Information",
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)"
+      ],
+      [
+        "Data Clusters",
+        "RAG-Anything"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Page Number"
+      ],
+      [
+        "Diagram",
+        "Evaluation Criteria"
+      ],
+      [
+        "Dual-Graph Construction Processes (list)",
+        "RAG-Anything"
+      ],
+      [
+        "Multi-Panel Experimental Results Visualization (image)",
+        "Visualization"
+      ],
+      [
+        "Structural Navigation",
+        "Vision-Language Model Response Generation (equation)"
+      ],
+      [
+        "Entity extraction and relation mapping in multimodal graphs (equation)",
+        "Function R"
+      ],
+      [
+        "Multimodal Prompting Strategies (page_number)",
+        "Page 13"
+      ],
+      [
+        "Multimodal Data",
+        "Multimodal Prompting Strategies (page_number)"
+      ],
+      [
+        "Figure 5",
+        "Twitter15 Dataset"
+      ],
+      [
+        "Ablation Study Results on Document Processing Methods (table)",
+        "Law Domain"
+      ],
+      [
+        "Equation Analysis Prompt",
+        "Equation Analysis Prompt (code)"
+      ],
+      [
+        "DocBench Benchmark",
+        "Table"
+      ],
+      [
+        "Cross-Modal Misalignment Flowchart (image)",
+        "Evaluation Metrics"
+      ],
+      [
+        "Image Content Analysis",
+        "Performance Comparison Visualization of RAG Frameworks (image)"
+      ],
+      [
+        "Multimodal Prompting Strategies (page_number)",
+        "Table Analysis"
+      ],
+      [
+        "News Documents",
+        "Number of Documents"
+      ],
+      [
+        "Document Type Distribution for DocBench (table)",
+        "Financial Documents"
+      ],
+      [
+        "Bar Chart",
+        "GCAN Model Configuration Accuracy Bar Chart (image)"
+      ],
+      [
+        "Accuracy Evaluation Prompt for RAG Systems (code)",
+        "Multimodal AI Applications"
+      ],
+      [
+        "Document",
+        "References and Conclusion (page_number)"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Zicheng Liu"
+      ],
+      [
+        "Header Content",
+        "RAG-Anything Framework Title (header)"
+      ],
+      [
+        "AUPRC",
+        "Tabular navigation case for RAG-Anything performance analysis (image)"
+      ],
+      [
+        "Ehsaneddin Asgari",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Bernal Jimenez Gutierrez",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "RAG-Anything",
+        "Technological Contributions"
+      ],
+      [
+        "Header Content Analysis",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "DocBench Performance Accuracy Table (table)",
+        "Government"
+      ],
+      [
+        "Graph-Based Approach",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Content Analysis",
+        "Multimodal Prompting Strategies (page_number)"
+      ],
+      [
+        "Financial Table Analysis in RAG-Anything Context (image)",
+        "Wages and Salaries"
+      ],
+      [
+        "Accuracy",
+        "Accuracy Performance on MMLongBench (table)"
+      ],
+      [
+        "Comprehensive Entity Relation Set in Multimodal Graphs (equation)",
+        "Variable j"
+      ],
+      [
+        "Cross-Modal Misalignment",
+        "Multimodal RAG Architecture Diagram (image)"
+      ],
+      [
+        "Data Points",
+        "Performance Comparison Visualization of RAG Frameworks (image)"
+      ],
+      [
+        "RAG Systems",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Image Content Analysis",
+        "Multimodal RAG Architecture Diagram (image)"
+      ],
+      [
+        "Ablation Study",
+        "w/o Reranker"
+      ],
+      [
+        "Equation",
+        "Mathematical Equation Analysis"
+      ],
+      [
+        "Cross-Modal Noise Case",
+        "Figure 11"
+      ],
+      [
+        "Page 0",
+        "Page Number"
+      ],
+      [
+        "14 Oct 2025",
+        "arXiv Citation for RAG-Anything Framework (aside_text)"
+      ],
+      [
+        "Bar Charts",
+        "Image Content Analysis"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval",
+        "Document"
+      ],
+      [
+        "Dual-Graph Construction",
+        "Unified Knowledge Graph"
+      ],
+      [
+        "GPT-4o-mini",
+        "LightRAG"
+      ],
+      [
+        "Figure 3: Multi-Panel Figure Interpretation Case",
+        "Multi-panel Figure Interpretation for RAG-Anything (image)"
+      ],
+      [
+        "Appendix A: Supporting Materials for RAG-Anything (page_number)",
+        "Section A.2"
+      ],
+      [
+        "Average Pages",
+        "Document Type Distribution for DocBench (table)"
+      ],
+      [
+        "Dual-Graph Construction",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Academic Paper",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Multi-Panel t-SNE Visualization (image)",
+        "Scatter Plots"
+      ],
+      [
+        "Multimodal Knowledge Retrieval",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Code Content Analysis",
+        "Multimodal Prompts"
+      ],
+      [
+        "Comprehensive Entity Relation Set in Multimodal Graphs (equation)",
+        "Entity v_j"
+      ],
+      [
+        "Model Performance Bar Chart on Twitter15 Dataset (image)",
+        "Twitter15 Dataset"
+      ],
+      [
+        "Cross-Modal Noise Case",
+        "Structured Table"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Structural Noise"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Spatial Reasoning"
+      ],
+      [
+        "Appendix A: Supporting Materials for RAG-Anything (page_number)",
+        "DocBench"
+      ],
+      [
+        "Multi-Signal Fusion Scoring",
+        "Query Preferences"
+      ],
+      [
+        "Hybrid Retrieval Mechanism Overview (list)",
+        "Response Generation"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism",
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)"
+      ],
+      [
+        "Applications",
+        "Vision-Language Model Response Generation (equation)"
+      ],
+      [
+        "Academic Literature",
+        "Multi-Panel Figure"
+      ],
+      [
+        "Cross-Modal Misalignment",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Enhanced Visual Processing Capabilities",
+        "Layout-Aware Parsing Mechanisms"
+      ],
+      [
+        "GPT-4o-mini",
+        "RAG-Anything"
+      ],
+      [
+        "Accuracy Evaluation Prompt for RAG Systems (code)",
+        "Evaluation Criteria"
+      ],
+      [
+        "Financial Table Navigation Case (image)",
+        "Image Path"
+      ],
+      [
+        "Hybrid Retrieval",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Context",
+        "Vision-Language Model Response Generation (equation)"
+      ],
+      [
+        "RAG-Anything: All-In-One RAG Framework",
+        "Retrieval-Augmented Generation"
+      ],
+      [
+        "Model Performance Bar Chart on Twitter15 Dataset (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Multimodal Knowledge Retrieval",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Image Content Analysis",
+        "Scatter Plots"
+      ],
+      [
+        "Grid Format",
+        "Multi-Panel Figure"
+      ],
+      [
+        "Dual-Graph Construction",
+        "RAG"
+      ],
+      [
+        "Financial Metrics Table for 2020 Analysis (image)",
+        "Wages and Salaries"
+      ],
+      [
+        "Charts and Graphs",
+        "Complex Data Structure"
+      ],
+      [
+        "Entity extraction and relation mapping in multimodal graphs (equation)",
+        "Graph Theory"
+      ],
+      [
+        "Multimodal Entities",
+        "Multimodal Entity Set Representation (equation)"
+      ],
+      [
+        "Multi-Panel Visualization of Experimental Results (image)",
+        "Multimodal Frameworks"
+      ],
+      [
+        "Accuracy Percentages",
+        "Model Performance Bar Chart on Twitter15 Dataset (image)"
+      ],
+      [
+        "Figure 4",
+        "Image Path"
+      ],
+      [
+        "Document",
+        "Header Content Analysis"
+      ],
+      [
+        "Heterogeneous Multimodal Data",
+        "RAG-ANYTHING Framework Introduction (header)"
+      ],
+      [
+        "Multimodal Documents",
+        "RAG-Anything"
+      ],
+      [
+        "Multimodal Retrieval-Augmented Generation (RAG)",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Data Elements",
+        "Table Structure"
+      ],
+      [
+        "Kevin Lin",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Context-Aware Multimodal Prompting Overview (page_number)",
+        "Page 14"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Failure Cases"
+      ],
+      [
+        "Architectural Fragmentation",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Multi-Modal Chart",
+        "Twitter15 Dataset"
+      ],
+      [
+        "LightRAG",
+        "Multimodal Language Models and Frameworks (list)"
+      ],
+      [
+        "Advanced Analysis Prompts",
+        "Context-Aware Multimodal Prompting Overview (page_number)"
+      ],
+      [
+        "Performance Percentages",
+        "RAG-Anything"
+      ],
+      [
+        "Page 9",
+        "Theoretical Discussions"
+      ],
+      [
+        "Accuracy Performance",
+        "MMGraphRAG"
+      ],
+      [
+        "Page 8",
+        "RAG-Anything"
+      ],
+      [
+        "Ablation Study",
+        "Ablation Study Results on Document Processing Methods (table)"
+      ],
+      [
+        "RAG-ANYTHING",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Color Scheme",
+        "Diagram or Flowchart"
+      ],
+      [
+        "Data Visualization Panels",
+        "Multi-Panel Figure"
+      ],
+      [
+        "Multi-Panel Figure",
+        "RAG-Anything"
+      ],
+      [
+        "Mathematical Equation",
+        "Multimodal Knowledge Graph"
+      ],
+      [
+        "RAG-Anything Framework",
+        "Structured Graph Entities"
+      ],
+      [
+        "Accuracy Evaluation Prompt",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Performance Evaluation Graph for RAG-Anything vs. MMGraphRAG (image)",
+        "RAG-Anything"
+      ],
+      [
+        "Document Type Distribution for MMLongBench (table)",
+        "MMLongBench"
+      ],
+      [
+        "Adaptive Parsing Mechanisms",
+        "Current RAG Systems"
+      ],
+      [
+        "Financial Table Navigation Case (image)",
+        "Wages and Salaries"
+      ],
+      [
+        "Dense Representation Generation",
+        "Embedding Table"
+      ],
+      [
+        "Header",
+        "RAG-Anything Framework Overview (header)"
+      ],
+      [
+        "Hybrid Auto",
+        "Multi-Panel Figure of Long-Document Reasoning Results (image)"
+      ],
+      [
+        "Case Studies",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Holistic Nature of the Framework",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Multimodal Knowledge Graphs",
+        "RAG-ANYTHING Framework Introduction (header)"
+      ],
+      [
+        "Ablation Study",
+        "Chunk-Only"
+      ],
+      [
+        "Context-Aware Multimodal Prompting Overview (page_number)",
+        "Table Analysis"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Yiheng Shu"
+      ],
+      [
+        "Financial Table",
+        "RAG-Anything System"
+      ],
+      [
+        "Multimodal Data",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Comparative Analysis",
+        "Multi-panel Figure Interpretation for RAG-Anything (image)"
+      ],
+      [
+        "Mathematical Equation Analysis Prompt (image)",
+        "Technical Document"
+      ],
+      [
+        "Hybrid Retrieval Architecture",
+        "Page 7 Marker (page_number)"
+      ],
+      [
+        "Corresponding Author Information (page_footnote)",
+        "Page Footnote"
+      ],
+      [
+        "RAG-Anything Visual Reasoning Case Study (image)",
+        "Twitter15 Dataset"
+      ],
+      [
+        "Experimental Evaluation",
+        "Page 12"
+      ],
+      [
+        "Contextual Relationships",
+        "Knowledge Graph Framework"
+      ],
+      [
+        "Ablation Study Results on Document Processing Methods (table)",
+        "Unannotated Type"
+      ],
+      [
+        "Appendix A: Supporting Materials for RAG-Anything (page_number)",
+        "Empirical Data"
+      ],
+      [
+        "Hybrid Retrieval Mechanism Overview (list)",
+        "Query Preferences"
+      ],
+      [
+        "DocBench Performance Accuracy Table (table)",
+        "Law"
+      ],
+      [
+        "Figure 12: Ambiguous Table Structure Case",
+        "Slot"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Rigidity in Spatial Processing Patterns"
+      ],
+      [
+        "Cross-Modal Misalignment Flowchart (image)",
+        "Rigid Spatial Processing Patterns"
+      ],
+      [
+        "Arrows",
+        "Diagram"
+      ],
+      [
+        "Model Configurations",
+        "Tabular navigation case for RAG-Anything performance analysis (image)"
+      ],
+      [
+        "Technical Details",
+        "Vision Analysis Prompt (code)"
+      ],
+      [
+        "Performance Evaluation Graph for RAG-Anything vs. MMGraphRAG (image)",
+        "Performance Percentages"
+      ],
+      [
+        "Document",
+        "Page Number"
+      ],
+      [
+        "Accuracy Performance on MMLongBench (table)",
+        "Financial Reports"
+      ],
+      [
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Biases Towards Textual Information",
+        "Systemic Issues"
+      ],
+      [
+        "MMGraphRAG",
+        "MMLongBench"
+      ],
+      [
+        "DocBench Performance Accuracy Table (table)",
+        "Finance"
+      ],
+      [
+        "Multimodal RAG System Failure Patterns (list)",
+        "Multimodal Retrieval-Augmented Generation (RAG) Systems"
+      ],
+      [
+        "Accuracy Performance",
+        "LightRAG"
+      ],
+      [
+        "Document",
+        "RAG Systems"
+      ],
+      [
+        "Multi-Panel t-SNE Visualization of Data (image)",
+        "Scatter Plots"
+      ],
+      [
+        "RAG-Anything Framework",
+        "Semantic Similarity Matching"
+      ],
+      [
+        "Knowledge Graph Framework",
+        "Mathematical Equation"
+      ],
+      [
+        "Architectural Validation",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Multimodal RAG System Architecture Diagram (image)",
+        "Text Encoder"
+      ],
+      [
+        "Knowledge Retrieval",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "RAG-Anything",
+        "Unannotated Type"
+      ],
+      [
+        "Ablation Study Results on Document Processing Methods (table)",
+        "Financial Domain"
+      ],
+      [
+        "Domains",
+        "RAG-Anything"
+      ],
+      [
+        "Financial Table Navigation Case",
+        "Financial Table Navigation Case (image)"
+      ],
+      [
+        "Graph Fusion",
+        "Index Creation"
+      ],
+      [
+        "2020",
+        "Financial Table"
+      ],
+      [
+        "Table Analysis Prompt (code)",
+        "Table Information"
+      ],
+      [
+        "Multi-Panel Figure Visualization",
+        "RAG-Anything Model"
+      ],
+      [
+        "Multimodal Integration",
+        "Vision-Language Model Response Generation (equation)"
+      ],
+      [
+        "Cross-Modal Integration",
+        "Cross-Modal Misalignment"
+      ],
+      [
+        "Figure 12",
+        "Monochromatic Color Palette"
+      ],
+      [
+        "Performance Comparisons",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "AI Evaluations",
+        "JSON Response Format"
+      ],
+      [
+        "Diagram",
+        "Flowchart Format"
+      ],
+      [
+        "Figure 3: Multi-Panel Figure Interpretation Case",
+        "Style-Space Panel"
+      ],
+      [
+        "Image",
+        "Mathematical Concept"
+      ],
+      [
+        "Academic Documents",
+        "Number of Questions"
+      ],
+      [
+        "Image Encoder",
+        "Multimodal RAG System Architecture Diagram (image)"
+      ],
+      [
+        "Dual-Graph Construction Processes (list)",
+        "Entity Alignment and Graph Fusion"
+      ],
+      [
+        "Architectural Validation of RAG-Anything (page_number)",
+        "Case Study References"
+      ],
+      [
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)",
+        "RAG-Anything"
+      ],
+      [
+        "Framework Architecture",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Figure 12",
+        "GEM Row"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism",
+        "Knowledge Retrieval"
+      ],
+      [
+        "Cross-Modal Reranker",
+        "RAG-Anything"
+      ],
+      [
+        "Graphical Representation of Data",
+        "Semantic Relationships"
+      ],
+      [
+        "Directed Relationships",
+        "Set of Relationships"
+      ],
+      [
+        "Page 18 - Analysis of Multimodal RAG Limitations (page_number)",
+        "Rigid Spatial Processing Patterns"
+      ],
+      [
+        "Interconnected Boxes and Arrows",
+        "Multi-Modal RAG System Architecture Diagram (image)"
+      ],
+      [
+        "Multimodal Analysis Results",
+        "Performance Comparison of Multimodal Models (image)"
+      ],
+      [
+        "Multi-Panel t-SNE Visualization (image)",
+        "RAG-Anything"
+      ],
+      [
+        "Entity extraction and relation mapping in multimodal graphs (equation)",
+        "Multimodal Environment"
+      ],
+      [
+        "Bar Chart",
+        "Visual Analysis"
+      ],
+      [
+        "Page 15 (page_number)",
+        "Section A.4"
+      ],
+      [
+        "Multi-Panel Figure Interpretation",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Document Processing and Reasoning Tasks",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Legal Documents",
+        "Number of Questions"
+      ],
+      [
+        "Case Studies in RAG-Anything Framework (page_number)",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Cross-Modal Misalignment",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Experimental Data",
+        "Image Content Analysis"
+      ],
+      [
+        "Document",
+        "Page 11"
+      ],
+      [
+        "Future Directions for Research",
+        "Multimodal Retrieval-Augmented Generation Systems"
+      ],
+      [
+        "DocBench",
+        "Table 1"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval",
+        "RAG-Anything Architecture Diagram (image)"
+      ],
+      [
+        "Multi-Panel Visualization of Experimental Results (image)",
+        "Visual Analysis"
+      ],
+      [
+        "2020",
+        "26,778 Million"
+      ],
+      [
+        "Multi-Modal RAG System Architecture Diagram (image)",
+        "Output Generation"
+      ],
+      [
+        "Multimodal RAG System",
+        "Retrieval Bias Toward Text"
+      ],
+      [
+        "Multimodal Retrieval Index Construction (equation)",
+        "Vertices"
+      ],
+      [
+        "Detailed Description",
+        "Vision Analysis Prompt (code)"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval",
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)"
+      ],
+      [
+        "Knowledge Graphs",
+        "Multimodal Knowledge"
+      ],
+      [
+        "Accuracy Performance",
+        "GCAN Model Configuration Accuracy Bar Chart (image)"
+      ],
+      [
+        "Architectural Validation of RAG-Anything (page_number)",
+        "Quantitative Results"
+      ],
+      [
+        "RAG-Anything",
+        "RAG-Anything Architecture Diagram (image)"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Dual-Graph Construction"
+      ],
+      [
+        "Figure 6",
+        "RAG-Anything"
+      ],
+      [
+        "Entity extraction and relation mapping in multimodal graphs (equation)",
+        "Mathematical Equation Analysis"
+      ],
+      [
+        "Figure 5",
+        "RAG-Anything Visual Reasoning Case Study (image)"
+      ],
+      [
+        "Accuracy Assessment",
+        "Diagram of Evaluation Criteria for Multimodal RAG Systems (image)"
+      ],
+      [
+        "News Documents",
+        "Number of Questions"
+      ],
+      [
+        "Architectural Validation",
+        "Architectural Validation of RAG-Anything (page_number)"
+      ],
+      [
+        "Scatter Plots",
+        "Subpanels"
+      ],
+      [
+        "RAG",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Data Structures",
+        "RAG-Anything: All-in-One RAG Framework (header)"
+      ],
+      [
+        "Image Content Analysis",
+        "RAG-Anything"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Shirui Pan"
+      ],
+      [
+        "Experimental Results",
+        "Multi-Panel Figure"
+      ],
+      [
+        "Multimodal Analysis",
+        "RAG-Anything: All-in-One RAG Framework (header)"
+      ],
+      [
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)",
+        "Related Work"
+      ],
+      [
+        "Image Content Analysis",
+        "Multimodal Analysis Results"
+      ],
+      [
+        "Diagram",
+        "Multi-Modal RAG System Architecture Diagram (image)"
+      ],
+      [
+        "Hybrid Retrieval",
+        "RAG-ANYTHING Framework Introduction (header)"
+      ],
+      [
+        "Artificial Intelligence",
+        "arXiv Citation for RAG-Anything Framework (aside_text)"
+      ],
+      [
+        "Knowledge Retrieval Process",
+        "RAG-ANYTHING Framework Introduction (header)"
+      ],
+      [
+        "Knowledge Decomposition Equation (equation)",
+        "k_i"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Cross-Modal Information Integration"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Structural Reasoning"
+      ],
+      [
+        "Color Scheme",
+        "Diagram of Evaluation Criteria for Multimodal RAG Systems (image)"
+      ],
+      [
+        "Context-Aware Multimodal Prompting Overview (page_number)",
+        "Equation Analysis"
+      ],
+      [
+        "Comprehensive Entity Relation Set in Multimodal Graphs (equation)",
+        "Set of Relationships"
+      ],
+      [
+        "Multi-Modal RAG System Architecture Diagram (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Mathematical Equation",
+        "n_i"
+      ],
+      [
+        "Page 13",
+        "Vision Analysis"
+      ],
+      [
+        "Accuracy Performance on MMLongBench (table)",
+        "MMLongBench"
+      ],
+      [
+        "Lianghao Xia",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Document Type Distribution for MMLongBench (table)",
+        "RAG-Anything"
+      ],
+      [
+        "RAG-Anything: All-In-One RAG Framework",
+        "Systemic Issues"
+      ],
+      [
+        "Code Content Analysis",
+        "Table Analysis Prompt"
+      ],
+      [
+        "Average Pages",
+        "Number of Documents"
+      ],
+      [
+        "Multimodal Retrieval-Augmented Generation (RAG) Systems",
+        "Text-Centric Retrieval Bias"
+      ],
+      [
+        "Accuracy Evaluation Prompt Diagram (image)",
+        "Image Content Analysis"
+      ],
+      [
+        "Retrieval Bias",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Dataset Characteristics",
+        "RAG-Anything Framework Overview (header)"
+      ],
+      [
+        "Multi-Panel Visualization of Experimental Results (image)",
+        "Scatter Plots"
+      ],
+      [
+        "Ablation Studies",
+        "RAG-Anything"
+      ],
+      [
+        "RAG-Anything",
+        "Researchers"
+      ],
+      [
+        "Accuracy Evaluation Prompt",
+        "JSON Object"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Information Extraction"
+      ],
+      [
+        "Mathematical Equation",
+        "Multimodal Knowledge Representation"
+      ],
+      [
+        "Bullet-Point Format",
+        "List Content Analysis"
+      ],
+      [
+        "Monochromatic Color Palette",
+        "Structural Ambiguities in Table Layout (image)"
+      ],
+      [
+        "Cross-Modal Misalignment",
+        "Multimodal Retrieval-Augmented Generation Systems"
+      ],
+      [
+        "Page 10",
+        "RAG-Anything"
+      ],
+      [
+        "Mathematical Equation",
+        "t_j"
+      ],
+      [
+        "Image Content Analysis",
+        "Multimodal Retrieval-Augmented Generation Systems"
+      ],
+      [
+        "Page 7 Marker (page_number)",
+        "RAG-Anything"
+      ],
+      [
+        "RAG-Anything Framework Overview (header)",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Comparative Analysis",
+        "Style-Space Panel"
+      ],
+      [
+        "Accuracy Evaluation Prompt",
+        "Accuracy Evaluation Prompt for RAG Systems (code)"
+      ],
+      [
+        "Multi-Modal Retrieval-Augmented Generation (RAG) System",
+        "Processing Module"
+      ],
+      [
+        "GPT-4o-mini",
+        "Overall"
+      ],
+      [
+        "Complex Data Structure",
+        "Performance Comparison Visualization of RAG Frameworks (image)"
+      ],
+      [
+        "Limitations of Current Multimodal Systems",
+        "Page Number 18"
+      ],
+      [
+        "Color Gradients",
+        "Subpanels"
+      ],
+      [
+        "Ambiguous Table Structure Case (image)",
+        "Figure 12: Ambiguous Table Structure Case"
+      ],
+      [
+        "Intra-Chunk Entities",
+        "Relationships"
+      ],
+      [
+        "Multimodal Context",
+        "Multimodal Entity Set Representation (equation)"
+      ],
+      [
+        "Page 7",
+        "Performance Evaluation Graph for RAG-Anything vs. MMGraphRAG (image)"
+      ],
+      [
+        "Cross-Modal Misalignment Flowchart (image)",
+        "Diagrammatic Flowchart"
+      ],
+      [
+        "Multimodal Question Answering",
+        "Vision-Language Model"
+      ],
+      [
+        "2020",
+        "Wages and Salaries"
+      ],
+      [
+        "Content Extraction",
+        "Structured Outputs"
+      ],
+      [
+        "Components Set",
+        "Multimodal Retrieval Index Construction (equation)"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Siwen Wang"
+      ],
+      [
+        "MMGraphRAG",
+        "RAG-Anything"
+      ],
+      [
+        "DocBench Benchmark",
+        "Table 5"
+      ],
+      [
+        "Dual-Graph Construction for Multimodal Knowledge (page_number)",
+        "Multimodal Integration"
+      ],
+      [
+        "Financial Table Analysis in RAG-Anything Context (image)",
+        "RAG-Anything System"
+      ],
+      [
+        "Ablation Study Results on Document Processing Methods (table)",
+        "News Domain"
+      ],
+      [
+        "Cross-Modal Noise Case in Multimodal Retrieval Systems (image)",
+        "GEM"
+      ],
+      [
+        "Accuracy Performance on MMLongBench (table)",
+        "MMGraphRAG"
+      ],
+      [
+        "Knowledge Base",
+        "RAG Architecture"
+      ],
+      [
+        "Multimodal Analysis",
+        "Vision Analysis Prompt (code)"
+      ],
+      [
+        "Cross-Modal Misalignment",
+        "Multimodal RAG System"
+      ],
+      [
+        "Case Studies in RAG-Anything Framework (page_number)",
+        "Financial Table Navigation"
+      ],
+      [
+        "Even Lighting",
+        "Structural Ambiguities in Table Layout (image)"
+      ],
+      [
+        "Contextual Relationships",
+        "Multimodal Knowledge Graph"
+      ],
+      [
+        "AI Evaluations",
+        "Equation Analysis Prompt (code)"
+      ],
+      [
+        "Hybrid Retrieval Mechanisms",
+        "RAG-Anything"
+      ],
+      [
+        "Multi-Panel t-SNE Visualization of Data (image)",
+        "RAG-Anything"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Modality-Aware Query Encoding"
+      ],
+      [
+        "Document Type Distribution for MMLongBench (table)",
+        "Table 6"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval",
+        "RAG-Anything"
+      ],
+      [
+        "Function R",
+        "Textual Description"
+      ],
+      [
+        "Multimodal Analysis Capabilities",
+        "RAG-Anything Visual Reasoning Case Study (image)"
+      ],
+      [
+        "JSON Format",
+        "Visual Analysis Prompt"
+      ],
+      [
+        "Accuracy Evaluation Prompt Diagram (image)",
+        "Multi-Modal Retrieval-Augmented Generation System"
+      ],
+      [
+        "Accuracy Evaluation Prompt",
+        "Diagram"
+      ],
+      [
+        "Chung-Ching Lin",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Content-Space Panel",
+        "Multi-panel Figure Interpretation for RAG-Anything (image)"
+      ],
+      [
+        "Image Content Analysis",
+        "Mathematical Equation Analysis Prompt (image)"
+      ],
+      [
+        "RAG-ANYTHING Framework Overview (header)",
+        "Retrieval Bias"
+      ],
+      [
+        "Empirical Evidence",
+        "Multimodal Retrieval-Augmented Generation Systems"
+      ],
+      [
+        "Conclusion and Challenges of RAG-Anything (page_number)",
+        "Dual-Graph Construction"
+      ],
+      [
+        "Atomic Content Units",
+        "t_j"
+      ],
+      [
+        "Diagram of Evaluation Criteria for Multimodal RAG Systems (image)",
+        "Image Content Analysis"
+      ],
+      [
+        "Appendix",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Accuracy Evaluation Prompt Diagram (image)",
+        "Evaluation Criteria"
+      ],
+      [
+        "RAG-ANYTHING Framework Introduction (header)",
+        "Synthesis"
+      ],
+      [
+        "Financial Metrics Table for 2020 Analysis (image)",
+        "Revenue"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Systemic Issues"
+      ],
+      [
+        "RAG-Anything Framework",
+        "arXiv:2510.12323v1"
+      ],
+      [
+        "Header Content Analysis",
+        "RAG-ANYTHING Framework Overview (header)"
+      ],
+      [
+        "Multimodal RAG Systems",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Output Generation",
+        "RAG Architecture"
+      ],
+      [
+        "Artificial Intelligence",
+        "Mathematical Equation"
+      ],
+      [
+        "RAG-Anything System",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Data Points",
+        "Evaluation Metrics"
+      ],
+      [
+        "Baseline",
+        "GCAN Model Configuration Accuracy Bar Chart (image)"
+      ],
+      [
+        "Appendix A: Supporting Materials for RAG-Anything (page_number)",
+        "MMLongBench"
+      ],
+      [
+        "Image",
+        "Mathematical Equation Analysis Prompt (image)"
+      ],
+      [
+        "Model Performance Metrics Chart for Twitter15 Dataset (image)",
+        "Visual Reasoning Analysis"
+      ],
+      [
+        "Equation",
+        "Mathematical Equation"
+      ],
+      [
+        "Financial Domain",
+        "RAG-Anything"
+      ],
+      [
+        "Graph Theory",
+        "Knowledge Representation"
+      ],
+      [
+        "Administrative Documents",
+        "Table 6"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Page 16"
+      ],
+      [
+        "Architectural Validation of RAG-Anything (page_number)",
+        "Future Research Implications"
+      ],
+      [
+        "Diagram or Flowchart",
+        "Evaluation Framework"
+      ],
+      [
+        "Amirhosein Zobeiri",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Multi-Panel Experimental Results Visualization (image)",
+        "RAG-Anything"
+      ],
+      [
+        "Academic Literature",
+        "Multi-Panel Experimental Results Visualization (image)"
+      ],
+      [
+        "Evaluation Metrics",
+        "Performance Comparison Visualization of RAG Frameworks (image)"
+      ],
+      [
+        "Accuracy Performance on MMLongBench (table)",
+        "LightRAG"
+      ],
+      [
+        "Multimodal Knowledge Representation",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "RAG-Anything Framework Overview (image)",
+        "Universal Indexing"
+      ],
+      [
+        "GCAN Model Configuration Accuracy Bar Chart (image)",
+        "MMGraphRAG"
+      ],
+      [
+        "Document Type Distribution for MMLongBench (table)",
+        "Educational Materials"
+      ],
+      [
+        "Future Research Implications",
+        "RAG-Anything"
+      ],
+      [
+        "Chao Huang",
+        "Corresponding Author Information (page_footnote)"
+      ],
+      [
+        "Annotations",
+        "Mathematical Equation Analysis Prompt (image)"
+      ],
+      [
+        "Complex Data Structure",
+        "Image Content Analysis"
+      ],
+      [
+        "Academic Documents",
+        "Number of Documents"
+      ],
+      [
+        "Financial Metrics Table for 2020 Analysis (image)",
+        "Financial Table"
+      ],
+      [
+        "Cross-Modal Integration",
+        "RAG-ANYTHING Framework Overview (header)"
+      ],
+      [
+        "Appendix",
+        "Context-Aware Multimodal Prompting Overview (page_number)"
+      ],
+      [
+        "Hybrid Retrieval Integration",
+        "Hybrid Retrieval Mechanism Overview (list)"
+      ],
+      [
+        "Grid Format",
+        "Multi-Panel Experimental Results Visualization (image)"
+      ],
+      [
+        "Multimodal Information",
+        "Research Paper"
+      ],
+      [
+        "Figure 4",
+        "Financial Table Navigation Case (image)"
+      ],
+      [
+        "Knowledge Representation",
+        "Multimodal Knowledge Graph"
+      ],
+      [
+        "Page 14",
+        "Table Analysis"
+      ],
+      [
+        "Column Headers",
+        "Table Structure"
+      ],
+      [
+        "Knowledge Source",
+        "k_i"
+      ],
+      [
+        "Page 6",
+        "Page Number Indicator (page_number)"
+      ],
+      [
+        "Multimodal Retrieval Systems",
+        "References and Conclusion (page_number)"
+      ],
+      [
+        "RAG-Anything",
+        "Tabular navigation case for RAG-Anything performance analysis (image)"
+      ],
+      [
+        "RAG-ANYTHING Framework Introduction (header)",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Multimodal Information",
+        "RAG-Anything Framework Title (header)"
+      ],
+      [
+        "Figure 2",
+        "Performance Evaluation Graph for RAG-Anything vs. MMGraphRAG (image)"
+      ],
+      [
+        "Multimodal RAG System Architecture Diagram (image)",
+        "Output Generation"
+      ],
+      [
+        "Legal Documents",
+        "Number of Documents"
+      ],
+      [
+        "Cross-Modal Noise Case in Multimodal Retrieval Systems (image)",
+        "Figure 11"
+      ],
+      [
+        "Bar Plot",
+        "RAG-Anything Visual Reasoning Case Study (image)"
+      ],
+      [
+        "Financial Table",
+        "RAG-Anything"
+      ],
+      [
+        "Accuracy Performance on MMLongBench (table)",
+        "RAG-Anything"
+      ],
+      [
+        "Cross-Modal Misalignment Flowchart (image)",
+        "Retrieval Bias Toward Text"
+      ],
+      [
+        "Chunk-Only",
+        "DocBench"
+      ],
+      [
+        "Appendix A: Supporting Materials for RAG-Anything (page_number)",
+        "Page 12"
+      ],
+      [
+        "Financial Table Navigation Case (image)",
+        "RAG-Anything System"
+      ],
+      [
+        "Entity extraction and relation mapping in multimodal graphs (equation)",
+        "Equation"
+      ],
+      [
+        "Entity extraction and relation mapping in multimodal graphs (equation)",
+        "Textual Description"
+      ],
+      [
+        "Multimodal Frameworks",
+        "RAG-Anything"
+      ],
+      [
+        "Color Scheme",
+        "Multi-Panel Figure"
+      ],
+      [
+        "26,778 Million",
+        "Financial Table Navigation Case (image)"
+      ],
+      [
+        "Page 18 - Analysis of Multimodal RAG Limitations (page_number)",
+        "Page Number 18"
+      ],
+      [
+        "Cross-Modal Noise Case in Multimodal Retrieval Systems (image)",
+        "Structured Table"
+      ],
+      [
+        "Header Content Analysis",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Governmental Documents",
+        "Number of Questions"
+      ],
+      [
+        "Data Series",
+        "Multi-Panel Figure of Long-Document Reasoning Results (image)"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Query Encoding"
+      ],
+      [
+        "Accuracy Performance",
+        "S-A"
+      ],
+      [
+        "Diagram of Evaluation Criteria for Multimodal RAG Systems (image)",
+        "Evaluation Criteria"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Zhengyuan Yang"
+      ],
+      [
+        "Long-Document Reasoning Tasks",
+        "RAG-Anything Model"
+      ],
+      [
+        "Multi-Panel t-SNE Visualization of Data (image)",
+        "Subpanels"
+      ],
+      [
+        "Multi-Panel Visualization of Experimental Results (image)",
+        "RAG-Anything"
+      ],
+      [
+        "Multimodal RAG System Failure Patterns (list)",
+        "Text-Centric Retrieval Bias"
+      ],
+      [
+        "Spatial Reasoning",
+        "Systemic Issues"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval",
+        "Page Number Indicator (page_number)"
+      ],
+      [
+        "Axis Labels",
+        "Bars"
+      ],
+      [
+        "Computer Science",
+        "arXiv Citation for RAG-Anything Framework (aside_text)"
+      ],
+      [
+        "Multimodal Entity Set Representation (equation)",
+        "Set Theory"
+      ],
+      [
+        "Document Processing and Reasoning Tasks",
+        "Multimodal Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Page 13",
+        "RAG-Anything Framework Overview (header)"
+      ],
+      [
+        "Document Categories",
+        "Document Type Distribution for MMLongBench (table)"
+      ],
+      [
+        "Document Structure Processing Challenges",
+        "Multimodal RAG System Failure Patterns (list)"
+      ],
+      [
+        "AUPRC",
+        "Model Configurations"
+      ],
+      [
+        "Entity u",
+        "Entity v_j"
+      ],
+      [
+        "Michihiro Yasunaga",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Statistics of Experimental Datasets",
+        "Statistics of Experimental Datasets (table)"
+      ],
+      [
+        "Conclusion and Challenges of RAG-Anything (page_number)",
+        "Multimodal Retrieval Systems"
+      ],
+      [
+        "Hybrid Retrieval Architecture",
+        "RAG-Anything"
+      ],
+      [
+        "Experimental Data",
+        "Multi-Panel Visualization of Experimental Results (image)"
+      ],
+      [
+        "DocBench",
+        "w/o Reranker"
+      ],
+      [
+        "Multimodal Document Understanding",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Dense Representation Generation",
+        "Dual-Graph Construction Processes (list)"
+      ],
+      [
+        "Multimodal Knowledge Retrieval",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "GCAN Model Configuration Accuracy Bar Chart (image)",
+        "LightRAG"
+      ],
+      [
+        "Context",
+        "Vision-Language Model"
+      ],
+      [
+        "Multimodal RAG System Architecture Diagram (image)",
+        "RAG Architecture"
+      ],
+      [
+        "Data Visualization Panels",
+        "t-SNE Visualization"
+      ],
+      [
+        "Architectural Validation of RAG-Anything (page_number)",
+        "Cross-Modal Reranking"
+      ],
+      [
+        "Multimodal Prompting Strategies (page_number)",
+        "Vision Analysis"
+      ],
+      [
+        "Multi-Modal RAG System Architecture Diagram (image)",
+        "Processing Module"
+      ],
+      [
+        "RAG-Anything: All-In-One RAG Framework",
+        "RAG-Anything: All-in-One RAG Framework (header)"
+      ],
+      [
+        "Multimodal Content Understanding",
+        "RAG-Anything Framework Overview (header)"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Multimodal RAG Systems"
+      ],
+      [
+        "Ablation Study Results on Document Processing Methods (table)",
+        "Multimodal Type"
+      ],
+      [
+        "Table Information",
+        "Tabular Data"
+      ],
+      [
+        "Image Content Analysis",
+        "Visual Analysis"
+      ],
+      [
+        "Multimodal Analysis",
+        "RAG-Anything"
+      ],
+      [
+        "Artificial Intelligence",
+        "Multimodal Retrieval Index Construction (equation)"
+      ],
+      [
+        "Financial Metrics Table for 2020 Analysis (image)",
+        "Image Path"
+      ],
+      [
+        "Multi-panel Figure Interpretation for RAG-Anything (image)",
+        "Style-Space Panel"
+      ],
+      [
+        "Bar Chart",
+        "Model Configurations"
+      ],
+      [
+        "RAG-Anything Framework",
+        "Retrieval-Augmented Generation"
+      ],
+      [
+        "Accuracy Evaluation Prompt for RAG Systems (code)",
+        "Code Content Analysis"
+      ],
+      [
+        "Cross-Modal Misalignment",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Entity extraction and relation mapping in multimodal graphs (equation)",
+        "Relationships"
+      ],
+      [
+        "Data Cells",
+        "Financial Metrics Table for 2020 Analysis (image)"
+      ],
+      [
+        "Multimodal Prompting Strategies (page_number)",
+        "RAG-Anything"
+      ],
+      [
+        "Page Number 1 (page_number)",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Interconnected Boxes and Arrows",
+        "Processing Module"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Yanhua Yu"
+      ],
+      [
+        "Contextual Relationships",
+        "Multimodal Entity Set Representation (equation)"
+      ],
+      [
+        "Cross-Modal Retrieval",
+        "Multimodal Environment"
+      ],
+      [
+        "Machine Learning Frameworks",
+        "Multimodal Knowledge Representation"
+      ],
+      [
+        "Image",
+        "Visual Analysis"
+      ],
+      [
+        "Multi-Panel Figure Visualization for Comparative Data Analysis (image)",
+        "RAG-Anything Model"
+      ],
+      [
+        "Alex Chao",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Accuracy Evaluation Prompt",
+        "Code Content Analysis"
+      ],
+      [
+        "LightRAG",
+        "MMLongBench"
+      ],
+      [
+        "AI Systems",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "MMLongBench",
+        "Table 1"
+      ],
+      [
+        "Evaluation Phase",
+        "Page Number Indicator (page_number)"
+      ],
+      [
+        "Page 12",
+        "RAG-Anything"
+      ],
+      [
+        "Multimodal Document Processing",
+        "RAG-Anything System"
+      ],
+      [
+        "Multimodal Retrieval-Augmented Generation Systems",
+        "Rigid Spatial Processing Patterns"
+      ],
+      [
+        "News Domain",
+        "RAG-Anything"
+      ],
+      [
+        "Newman Cheng",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Comprehensive Entity Relation Set in Multimodal Graphs (equation)",
+        "Contextual Relationships"
+      ],
+      [
+        "Data Series",
+        "Multi-Panel Figure"
+      ],
+      [
+        "Case Studies in RAG-Anything Framework (page_number)",
+        "Semantic Relationships"
+      ],
+      [
+        "Failure Patterns",
+        "Multimodal RAG Architecture Diagram (image)"
+      ],
+      [
+        "Document",
+        "Multimodal Retrieval Systems"
+      ],
+      [
+        "Slot Column",
+        "Structural Ambiguities in Table Layout (image)"
+      ],
+      [
+        "Accuracy Performance on MMLongBench (table)",
+        "Research Reports"
+      ],
+      [
+        "MMGraphRAG",
+        "Performance Comparison Visualization of RAG Frameworks (image)"
+      ],
+      [
+        "Conclusion and Challenges of RAG-Anything (page_number)",
+        "Research on RAG-Anything"
+      ],
+      [
+        "Cross-Modal Reranker",
+        "RAG-Anything Architecture Diagram (image)"
+      ],
+      [
+        "Data Sources",
+        "Multi-Modal Retrieval-Augmented Generation (RAG) System"
+      ],
+      [
+        "Appendix A: Supporting Materials for RAG-Anything (page_number)",
+        "RAG-Anything"
+      ],
+      [
+        "High Resolution",
+        "t-SNE Plot"
+      ],
+      [
+        "Model Configurations",
+        "Model Performance Metrics Chart for Twitter15 Dataset (image)"
+      ],
+      [
+        "Accuracy Evaluation Prompt for RAG Systems (code)",
+        "Cross-Modal Misalignment"
+      ],
+      [
+        "Accuracy Evaluation Prompt",
+        "Evaluation Criteria"
+      ],
+      [
+        "Graph Theory",
+        "Knowledge Graph Framework"
+      ],
+      [
+        "Data Visualizations",
+        "Multi-Panel Visualization of Experimental Results (image)"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism",
+        "Page Number"
+      ],
+      [
+        "Diagram or Flowchart",
+        "Lighting"
+      ],
+      [
+        "RAG-Anything",
+        "Traditional Text-Centric Methods"
+      ],
+      [
+        "Components Set",
+        "Edges"
+      ],
+      [
+        "Multimodal Knowledge Representation",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Academic Paper",
+        "Page Number 1 (page_number)"
+      ],
+      [
+        "Ablation Study",
+        "RAG-Anything"
+      ],
+      [
+        "MMGraphRAG",
+        "Overall"
+      ],
+      [
+        "LightRAG",
+        "MMGraphRAG"
+      ],
+      [
+        "DocBench Performance Accuracy Table (table)",
+        "MMGraphRAG"
+      ],
+      [
+        "References Section",
+        "References and Conclusion (page_number)"
+      ],
+      [
+        "Diagram of Evaluation Criteria for Multimodal RAG Systems (image)",
+        "Multimodal Retrieval-Augmented Generation Systems"
+      ],
+      [
+        "Holistic Nature of the Framework",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Ce Liu",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "RAG-Anything Framework Title (header)",
+        "Retrieval-Augmented Generation"
+      ],
+      [
+        "Multi-Signal Fusion Scoring",
+        "Structural Importance"
+      ],
+      [
+        "RAG-Anything Framework",
+        "Research Paper"
+      ],
+      [
+        "Hao Chen",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Faisal Ahmed",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Page 10",
+        "Research on RAG-Anything"
+      ],
+      [
+        "Hybrid Retrieval Architectures",
+        "Vision-Language Model Response Generation (equation)"
+      ],
+      [
+        "Multimodal Data",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Page Number 5",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Appendix",
+        "Page 14"
+      ],
+      [
+        "2020",
+        "Financial Table Navigation Case (image)"
+      ],
+      [
+        "RAG-Anything Framework",
+        "RAG-Anything Framework Title (header)"
+      ],
+      [
+        "Image",
+        "Vision Analysis Prompt (code)"
+      ],
+      [
+        "Overall",
+        "RAG-Anything"
+      ],
+      [
+        "Experimental Results",
+        "Multi-Panel Experimental Results Visualization (image)"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Multimodal Retrieval-Augmented Generation (RAG) Systems"
+      ],
+      [
+        "Image Content Analysis",
+        "Image Path"
+      ],
+      [
+        "RAG-Anything",
+        "Unified Knowledge Graph"
+      ],
+      [
+        "Case Studies in RAG-Anything Framework (page_number)",
+        "Page 9"
+      ],
+      [
+        "Embedding Function",
+        "Multimodal Retrieval Index Construction (equation)"
+      ],
+      [
+        "Accuracy Performance",
+        "Baseline"
+      ],
+      [
+        "Multimodal Prompts",
+        "Table Analysis Prompt (code)"
+      ],
+      [
+        "Multi-Panel t-SNE Visualization (image)",
+        "Researchers"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Structural Knowledge Navigation"
+      ],
+      [
+        "Multimodal Knowledge Retrieval",
+        "Page Number 1 (page_number)"
+      ],
+      [
+        "RAG-Anything Visual Reasoning Case Study (image)",
+        "Structured Representations"
+      ],
+      [
+        "Page Number",
+        "RAG-Anything"
+      ],
+      [
+        "RAG",
+        "RAG-Anything Framework Overview (header)"
+      ],
+      [
+        "Conclusion and Challenges of RAG-Anything (page_number)",
+        "Page 10"
+      ],
+      [
+        "Figure 3: Multi-Panel Figure Interpretation Case",
+        "Visual Analysis"
+      ],
+      [
+        "Knowledge Retrieval",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Diagram",
+        "RAG Architecture"
+      ],
+      [
+        "Statistical Insights",
+        "Table Analysis Prompt (code)"
+      ],
+      [
+        "Data Clusters",
+        "Multi-Panel t-SNE Visualization (image)"
+      ],
+      [
+        "Academic Documents",
+        "Average Pages"
+      ],
+      [
+        "Vision-Language Model",
+        "Visual Content"
+      ],
+      [
+        "Accuracy Evaluation",
+        "RAG-ANYTHING Framework Overview (header)"
+      ],
+      [
+        "Statistics of Experimental Datasets (table)",
+        "Table 1"
+      ],
+      [
+        "JSON Format",
+        "Vision Analysis Prompt (code)"
+      ],
+      [
+        "Equation Analysis Prompt (code)",
+        "Multi-Modal RAG Systems"
+      ],
+      [
+        "Model Configurations",
+        "Multi-Modal Chart"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Knowledge Retrieval"
+      ],
+      [
+        "Bar Chart",
+        "Model Performance Bar Chart on Twitter15 Dataset (image)"
+      ],
+      [
+        "Cross-Modal Noise Case in Multimodal Retrieval Systems (image)",
+        "Image Path"
+      ],
+      [
+        "Content Analysis",
+        "Page 15 (page_number)"
+      ],
+      [
+        "Equation Analysis Prompt",
+        "Mathematical Equation"
+      ],
+      [
+        "Architectural Innovations",
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)"
+      ],
+      [
+        "RAG-Anything Framework",
+        "Transition Page for RAG-Anything Framework (page_number)"
+      ],
+      [
+        "Multimodal Type",
+        "RAG-Anything"
+      ],
+      [
+        "Experimental Results",
+        "Multi-Panel Figure of Long-Document Reasoning Results (image)"
+      ],
+      [
+        "DocBench Performance Accuracy Table (table)",
+        "LightRAG"
+      ],
+      [
+        "RAG-Anything Visual Reasoning Case Study (image)",
+        "Spatial Relationships"
+      ],
+      [
+        "Knowledge Decomposition Equation (equation)",
+        "Raw Content"
+      ],
+      [
+        "Bar Chart",
+        "Twitter15 Dataset"
+      ],
+      [
+        "Ambiguous Table Structure Case (image)",
+        "GEM"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Index Creation"
+      ],
+      [
+        "Dense Representations",
+        "Hybrid Retrieval Integration"
+      ],
+      [
+        "Accuracy Evaluation Prompt Diagram (image)",
+        "Diagram"
+      ],
+      [
+        "Hybrid Retrieval Techniques",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "RAG-Anything",
+        "overall accuracy"
+      ],
+      [
+        "Evaluation Metrics",
+        "RAG-Anything"
+      ],
+      [
+        "RAG-Anything Framework Title (header)",
+        "Research Paper"
+      ],
+      [
+        "Figure 12",
+        "Joint Column"
+      ],
+      [
+        "Data Visualizations",
+        "Multi-panel Figure Interpretation for RAG-Anything (image)"
+      ],
+      [
+        "Appendix A: Supporting Materials for RAG-Anything (page_number)",
+        "Evaluation Metrics"
+      ],
+      [
+        "Accuracy Assessment",
+        "Failure Cases"
+      ],
+      [
+        "Entity Alignment and Graph Fusion",
+        "Unified Knowledge Graph"
+      ],
+      [
+        "Case Studies in RAG-Anything Framework (page_number)",
+        "Theoretical Discussions"
+      ],
+      [
+        "Equation Analysis Prompt (code)",
+        "Mathematical Equation"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Semantic Similarity Matching"
+      ],
+      [
+        "RAG-Anything System",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Multimodal RAG System",
+        "Textual Data"
+      ],
+      [
+        "Hybrid Retrieval Integration",
+        "Knowledge Graphs"
+      ],
+      [
+        "Multi-Panel Figure of Long-Document Reasoning Results (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Document Length Categories",
+        "MMGraphRAG"
+      ],
+      [
+        "Cross-Modal Knowledge Graph",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Financial Table",
+        "Visual Analysis"
+      ],
+      [
+        "Governmental Documents",
+        "Number of Documents"
+      ],
+      [
+        "Hybrid Retrieval Techniques",
+        "RAG"
+      ],
+      [
+        "Page Footnote",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Data Visualizations",
+        "Figure 3: Multi-Panel Figure Interpretation Case"
+      ],
+      [
+        "Figure 12: Ambiguous Table Structure Case",
+        "GEM"
+      ],
+      [
+        "Financial Table Navigation",
+        "RAG-Anything Framework"
+      ],
+      [
+        "LightRAG",
+        "RAG-Anything"
+      ],
+      [
+        "DocBench Performance Accuracy Table (table)",
+        "RAG-Anything"
+      ],
+      [
+        "Hybrid Retrieval Mechanism Overview (list)",
+        "Structural Importance"
+      ],
+      [
+        "Joint Column",
+        "Structural Ambiguities in Table Layout (image)"
+      ],
+      [
+        "Multimodal Knowledge Graphs",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Multi-panel Figure Interpretation for RAG-Anything (image)",
+        "RAG-Anything"
+      ],
+      [
+        "Hybrid Retrieval Mechanism Overview (list)",
+        "Knowledge Graphs"
+      ],
+      [
+        "RAG-Anything: All-In-One RAG Framework",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Header",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Cross-Modal Information Integration",
+        "Failure Cases"
+      ],
+      [
+        "Dual-Graph Construction Processes (list)",
+        "Unified Knowledge Graph"
+      ],
+      [
+        "Jiajun Bu",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "RAG",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Multimodal RAG Architectures",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Dual-Graph Construction Processes (list)",
+        "Embedding Table"
+      ],
+      [
+        "Financial Table Navigation Case",
+        "RAG-Anything System"
+      ],
+      [
+        "Dual-Graph Construction",
+        "RAG-ANYTHING Framework Introduction (header)"
+      ],
+      [
+        "Mathematical Equation",
+        "Retrieval Index"
+      ],
+      [
+        "Architectural Validation of RAG-Anything (page_number)",
+        "Page 8"
+      ],
+      [
+        "Code Content Analysis",
+        "Visual Analysis Prompt"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Yu Gu"
+      ],
+      [
+        "Document Type Distribution for DocBench (table)",
+        "Table 5"
+      ],
+      [
+        "Data Visualization Panels",
+        "Multi-Panel t-SNE Visualization (image)"
+      ],
+      [
+        "RAG-Anything Framework",
+        "arXiv Citation for RAG-Anything Framework (aside_text)"
+      ],
+      [
+        "GCAN Submodel",
+        "Image Content Analysis"
+      ],
+      [
+        "Context-Aware Multimodal Prompting Overview (page_number)",
+        "Multimodal Document Understanding"
+      ],
+      [
+        "Context-Aware Prompting Strategies",
+        "RAG-Anything Framework Overview (header)"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Yong Li"
+      ],
+      [
+        "Figure 11",
+        "Image Content Analysis"
+      ],
+      [
+        "Accuracy",
+        "Model Configurations"
+      ],
+      [
+        "RAG-ANYTHING Framework Overview (header)",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Page Number",
+        "Page Number Indicator (page_number)"
+      ],
+      [
+        "Aside_Text Content Analysis",
+        "arXiv Citation for RAG-Anything Framework (aside_text)"
+      ],
+      [
+        "14 Oct 2025",
+        "arXiv:2510.12323v1"
+      ],
+      [
+        "Rigidity in Spatial Processing Patterns",
+        "Systemic Issues"
+      ],
+      [
+        "Diagram of Evaluation Criteria for Multimodal RAG Systems (image)",
+        "Diagram or Flowchart"
+      ],
+      [
+        "Bright Lighting",
+        "Financial Metrics Table for 2020 Analysis (image)"
+      ],
+      [
+        "Mathematical Equation",
+        "Multimodal Retrieval Index Construction (equation)"
+      ],
+      [
+        "Model Performance Metrics Chart for Twitter15 Dataset (image)",
+        "Twitter15 Dataset"
+      ],
+      [
+        "Cluster Representations",
+        "Multi-Panel t-SNE Visualization (image)"
+      ],
+      [
+        "Dual-Graph Construction for Multimodal Knowledge (page_number)",
+        "Page 3"
+      ],
+      [
+        "Image Content Analysis",
+        "t-SNE Plot"
+      ],
+      [
+        "Surrounding Context",
+        "Table Analysis Prompt (code)"
+      ],
+      [
+        "Mahdi Dehghani",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Conclusion and Challenges of RAG-Anything (page_number)",
+        "RAG-Anything"
+      ],
+      [
+        "Arrows",
+        "Multimodal RAG Architecture Diagram (image)"
+      ],
+      [
+        "Long-Document Reasoning Tasks",
+        "Multi-Panel Figure of Long-Document Reasoning Results (image)"
+      ],
+      [
+        "Knowledge-Enhanced Response Generation",
+        "RAG-Anything Framework Overview (image)"
+      ],
+      [
+        "RAG-Anything",
+        "Retrieval-Augmented Generation"
+      ],
+      [
+        "Ablation Studies",
+        "Model Performance Metrics Chart for Twitter15 Dataset (image)"
+      ],
+      [
+        "Bar Charts",
+        "Multi-Panel Visualization of Experimental Results (image)"
+      ],
+      [
+        "Mathematical Equation",
+        "Multimodal Entity Set Representation (equation)"
+      ],
+      [
+        "Multimodal Retrieval Systems",
+        "RAG-Anything"
+      ],
+      [
+        "Architectural Validation",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Yizhou Yu"
+      ],
+      [
+        "Page 3",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Accuracy Evaluation Methodologies",
+        "Page 15 (page_number)"
+      ],
+      [
+        "RAG-Anything Framework",
+        "Semantic Relationships"
+      ],
+      [
+        "RAG Systems",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Hybrid Retrieval",
+        "Synthesis"
+      ],
+      [
+        "Diagrams",
+        "Mathematical Equation Analysis Prompt (image)"
+      ],
+      [
+        "GCAN Model Configuration Accuracy Bar Chart (image)",
+        "S-A"
+      ],
+      [
+        "Model Configurations",
+        "Model Performance Bar Chart on Twitter15 Dataset (image)"
+      ],
+      [
+        "DocBench Dataset",
+        "DocBench Performance Accuracy Table (table)"
+      ],
+      [
+        "Multi-Modal RAG System Architecture Diagram (image)",
+        "Multi-Modal Retrieval-Augmented Generation (RAG) System"
+      ],
+      [
+        "Multimodal Analysis",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Accuracy Evaluation Prompt for RAG Systems (code)",
+        "Retrieval Bias"
+      ],
+      [
+        "Entity extraction and relation mapping in multimodal graphs (equation)",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Page 7 Marker (page_number)",
+        "Performance Evaluation"
+      ],
+      [
+        "Figure 6",
+        "Tabular navigation case for RAG-Anything performance analysis (image)"
+      ],
+      [
+        "Page 1",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Content Structure",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Multimodal Retrieval-Augmented Generation Systems",
+        "Page Number 18"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Yu Su"
+      ],
+      [
+        "Document Length Categories",
+        "RAG-Anything"
+      ],
+      [
+        "RAG-Anything: All-In-One RAG Framework",
+        "Related Work"
+      ],
+      [
+        "Legends",
+        "Subpanels"
+      ],
+      [
+        "Adaptive Parsing Mechanisms",
+        "Structural Ambiguities in Table Layout (image)"
+      ],
+      [
+        "Page 15 (page_number)",
+        "Page Number"
+      ],
+      [
+        "Vision-Language Model",
+        "Vision-Language Model Response Generation (equation)"
+      ],
+      [
+        "Cross-Modal Retrieval",
+        "RAG-Anything Framework Overview (image)"
+      ],
+      [
+        "MMGraphRAG",
+        "Performance Evaluation Graph for RAG-Anything vs. MMGraphRAG (image)"
+      ],
+      [
+        "Diagrammatic Flowchart",
+        "Multimodal RAG System"
+      ],
+      [
+        "DocBench Performance Accuracy Table (table)",
+        "Multimodal"
+      ],
+      [
+        "Evaluation Datasets",
+        "Page 7 Marker (page_number)"
+      ],
+      [
+        "Chart or Diagram",
+        "Performance Comparison of Multimodal Models (image)"
+      ],
+      [
+        "Accuracy Evaluation Prompts",
+        "Page 15 (page_number)"
+      ],
+      [
+        "Image Content Analysis",
+        "Multi-Panel Figure"
+      ],
+      [
+        "Color Scheme",
+        "Multi-Panel Experimental Results Visualization (image)"
+      ],
+      [
+        "Mathematical Concept",
+        "Mathematical Equation Analysis Prompt (image)"
+      ],
+      [
+        "Clusters",
+        "Subpanels"
+      ],
+      [
+        "Knowledge Base",
+        "Multimodal RAG System Architecture Diagram (image)"
+      ],
+      [
+        "Performance Comparison of Multimodal Models (image)",
+        "Performance Metrics"
+      ],
+      [
+        "Output Generation",
+        "Processing Module"
+      ],
+      [
+        "Dual-Graph Construction",
+        "RAG-Anything"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Layout-Aware Parsing Mechanisms"
+      ],
+      [
+        "Multimodal RAG Architecture Diagram (image)",
+        "Nodes"
+      ],
+      [
+        "Figure 5",
+        "RAG-Anything"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Weizhi Chen"
+      ],
+      [
+        "RAG-Anything: All-In-One RAG Framework",
+        "Specific Case Studies"
+      ],
+      [
+        "Ablation Study Results on Document Processing Methods (table)",
+        "w/o Reranker"
+      ],
+      [
+        "Adaptive Spatial Reasoning",
+        "Multimodal RAG Architecture Diagram (image)"
+      ],
+      [
+        "Knowledge Retrieval Process",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Figure 2",
+        "Page 7"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Yuhang Zang"
+      ],
+      [
+        "Architectural Validation of RAG-Anything (page_number)",
+        "Dual-Graph Construction"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Yuanchen Bei"
+      ],
+      [
+        "Color Palette",
+        "Multimodal RAG Architecture Diagram (image)"
+      ],
+      [
+        "Conclusion and Challenges of RAG-Anything (page_number)",
+        "Page_Number"
+      ],
+      [
+        "Bars",
+        "Performance Comparison of Multimodal Models (image)"
+      ],
+      [
+        "Data Retrieval Techniques",
+        "RAG-Anything Framework"
+      ],
+      [
+        "RAG-Anything Framework",
+        "Universal Indexing"
+      ],
+      [
+        "Image Content Analysis",
+        "Multi-Panel Visualization of Experimental Results (image)"
+      ],
+      [
+        "Chunk-Only Retrieval",
+        "RAG-Anything"
+      ],
+      [
+        "Ablation Studies",
+        "Multi-Modal Chart"
+      ],
+      [
+        "RAG-Anything",
+        "RAG-Anything Visual Reasoning Case Study (image)"
+      ],
+      [
+        "Tabular Navigation Case",
+        "Tabular navigation case for RAG-Anything performance analysis (image)"
+      ],
+      [
+        "Multimodal RAG Systems",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "RAG-Anything",
+        "Structural Ambiguity"
+      ],
+      [
+        "Figure 12",
+        "Slot Column"
+      ],
+      [
+        "Knowledge Decomposition Equation (equation)",
+        "n_i"
+      ],
+      [
+        "Government Domain",
+        "RAG-Anything"
+      ],
+      [
+        "Multi-Panel t-SNE Visualization of Data (image)",
+        "t-SNE Plot"
+      ],
+      [
+        "Multimodal Knowledge Representation",
+        "Unified Knowledge Graph"
+      ],
+      [
+        "Diagram",
+        "Multimodal RAG Architecture Diagram (image)"
+      ],
+      [
+        "Code Content Analysis",
+        "Multimodal Analysis"
+      ],
+      [
+        "GCAN Model Configuration Accuracy Bar Chart (image)",
+        "Image Content Analysis"
+      ],
+      [
+        "Diagram",
+        "Visual Analysis"
+      ],
+      [
+        "Conclusion and Challenges of RAG-Anything (page_number)",
+        "Hybrid Retrieval Mechanisms"
+      ],
+      [
+        "Mohammadali Mohammadkhani",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "MMGraphRAG",
+        "Performance Percentages"
+      ],
+      [
+        "Document Type Distribution for DocBench (table)",
+        "Table"
+      ],
+      [
+        "Accuracy Evaluation Prompt",
+        "Accuracy Evaluation Prompt Diagram (image)"
+      ],
+      [
+        "List Content Analysis",
+        "Multimodal Retrieval-Augmented Generation (RAG) Systems"
+      ],
+      [
+        "Dual-Graph Construction Processes (list)",
+        "Multimodal Knowledge Representation"
+      ],
+      [
+        "Table Analysis Prompt",
+        "Table Analysis Prompt (code)"
+      ],
+      [
+        "Image Content Analysis",
+        "Structural Ambiguities in Table Layout (image)"
+      ],
+      [
+        "Image",
+        "Multi-Panel Visualization of Experimental Results (image)"
+      ],
+      [
+        "Architectural Innovations",
+        "Page 16"
+      ],
+      [
+        "Multimodal Knowledge Representation",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Content-Space Panel",
+        "Figure 3: Multi-Panel Figure Interpretation Case"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Unified Knowledge Graph"
+      ],
+      [
+        "Financial Table",
+        "Wages and Salaries"
+      ],
+      [
+        "Figure 3: Multi-Panel Figure Interpretation Case",
+        "RAG-Anything"
+      ],
+      [
+        "Ambiguous Table Structure Case (image)",
+        "Image Content Analysis"
+      ],
+      [
+        "Dataset Characteristics",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Comprehensive Entity Relation Set in Multimodal Graphs (equation)",
+        "Mathematical Equation"
+      ],
+      [
+        "Knowledge Decomposition Equation (equation)",
+        "t_j"
+      ],
+      [
+        "Hybrid Retrieval Architectures",
+        "Multimodal Integration"
+      ],
+      [
+        "Document Type Distribution for DocBench (table)",
+        "Number of Questions"
+      ],
+      [
+        "Set of Relationships",
+        "Variable j"
+      ],
+      [
+        "Financial Table Analysis in RAG-Anything Context (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Header Content",
+        "RAG-Anything Framework"
+      ],
+      [
+        "2020",
+        "Financial Table Analysis in RAG-Anything Context (image)"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Multimodal Retrieval-Augmented Generation Systems"
+      ],
+      [
+        "Knowledge Representation Systems",
+        "Mathematical Equation"
+      ],
+      [
+        "RAG-Anything",
+        "Section A.2"
+      ],
+      [
+        "Cross-Modal Integration",
+        "Retrieval Bias"
+      ],
+      [
+        "DocBench",
+        "MMLongBench"
+      ],
+      [
+        "Mathematical Equation",
+        "Response"
+      ],
+      [
+        "Diagram",
+        "Nodes"
+      ],
+      [
+        "Ambiguous Table Structure Case (image)",
+        "Multimodal RAG Systems"
+      ],
+      [
+        "Financial Documents",
+        "Table 6"
+      ],
+      [
+        "Financial Reports",
+        "RAG-Anything"
+      ],
+      [
+        "Data Series",
+        "Multi-Panel Figure Visualization for Comparative Data Analysis (image)"
+      ],
+      [
+        "Evaluation Framework",
+        "Multimodal Retrieval-Augmented Generation Systems"
+      ],
+      [
+        "Color Gradients",
+        "Multi-Panel t-SNE Visualization of Data (image)"
+      ],
+      [
+        "LightRAG",
+        "Performance Comparison Visualization of RAG Frameworks (image)"
+      ],
+      [
+        "Multi-Panel Figure Visualization",
+        "Multi-Panel Figure Visualization for Comparative Data Analysis (image)"
+      ],
+      [
+        "Multimodal Entity Set Representation (equation)",
+        "Non-Textual Content"
+      ],
+      [
+        "Page Number",
+        "Section A.4"
+      ],
+      [
+        "Multimodal Entity Set Representation (equation)",
+        "Multimodal Information Retrieval Systems"
+      ],
+      [
+        "Statistical Insights",
+        "Tabular Data"
+      ],
+      [
+        "Cross-Modal Misalignment",
+        "RAG-ANYTHING Framework Overview (header)"
+      ],
+      [
+        "Document",
+        "Page Number Indicator (page_number)"
+      ],
+      [
+        "Case Study",
+        "RAG-Anything Model"
+      ],
+      [
+        "Data Retrieval Techniques",
+        "Knowledge Decomposition Equation (equation)"
+      ],
+      [
+        "Technical Details",
+        "Visual Analysis Prompt"
+      ],
+      [
+        "Model Configurations",
+        "Performance Comparison of Multimodal Models (image)"
+      ],
+      [
+        "Cross-Modal Misalignment",
+        "Page 18 - Analysis of Multimodal RAG Limitations (page_number)"
+      ],
+      [
+        "Page 14",
+        "Vision Analysis"
+      ],
+      [
+        "Case Study References",
+        "RAG-Anything"
+      ],
+      [
+        "Document Type Distribution for DocBench (table)",
+        "News Documents"
+      ],
+      [
+        "Current RAG Systems",
+        "Structural Ambiguities in Table Layout (image)"
+      ],
+      [
+        "Entity extraction and relation mapping in multimodal graphs (equation)",
+        "Information Retrieval"
+      ],
+      [
+        "Ablation Study",
+        "RAG-Anything Architecture Diagram (image)"
+      ],
+      [
+        "Heterogeneous Multimodal Data",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Bardia Mohammadi",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Graph Theory",
+        "Multimodal Entity Set Representation (equation)"
+      ],
+      [
+        "Multimodal Document Understanding",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Multimodal Knowledge Retrieval",
+        "Page 7 Marker (page_number)"
+      ],
+      [
+        "Figure 5",
+        "Structured Representations"
+      ],
+      [
+        "Atomic Content Units",
+        "Modality Type"
+      ],
+      [
+        "Multi-panel Figure Interpretation for RAG-Anything (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Cross-Modal Misalignment",
+        "Cross-Modal Misalignment Flowchart (image)"
+      ],
+      [
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)",
+        "RAG-Anything System"
+      ],
+      [
+        "Data Series",
+        "Graphical Representations"
+      ],
+      [
+        "Limitations of Current Multimodal Systems",
+        "Page 18 - Analysis of Multimodal RAG Limitations (page_number)"
+      ],
+      [
+        "Image Content Analysis",
+        "Multi-panel Figure Interpretation for RAG-Anything (image)"
+      ],
+      [
+        "MMLongBench",
+        "Table 6"
+      ],
+      [
+        "Accuracy Performance on MMLongBench (table)",
+        "Domains"
+      ],
+      [
+        "Comprehensive Descriptions",
+        "Context-Aware Multimodal Prompting Overview (page_number)"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Page Number",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Graph-Based Approach",
+        "RAG-Anything System"
+      ],
+      [
+        "Ablation Study Results on Document Processing Methods (table)",
+        "Chunk-Only"
+      ],
+      [
+        "Atomic Content Units",
+        "Knowledge Decomposition Equation (equation)"
+      ],
+      [
+        "Lijuan Wang",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Machine Learning Frameworks",
+        "Multimodal Retrieval Index Construction (equation)"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Enhanced Visual Processing Capabilities"
+      ],
+      [
+        "Page Number 1 (page_number)",
+        "Pagination Information"
+      ],
+      [
+        "Knowledge Decomposition Equation (equation)",
+        "Modality Type"
+      ],
+      [
+        "List Content Analysis",
+        "Multimodal RAG System Failure Patterns (list)"
+      ],
+      [
+        "Architectural Validation of RAG-Anything (page_number)",
+        "Performance Metrics"
+      ],
+      [
+        "Header",
+        "Page 13"
+      ],
+      [
+        "Multi-Panel Experimental Results Visualization (image)",
+        "Multi-Panel Figure"
+      ],
+      [
+        "Financial Table Analysis in RAG-Anything Context (image)",
+        "Image Content Analysis"
+      ],
+      [
+        "Data Cells",
+        "Financial Table"
+      ],
+      [
+        "Grid-like Structure",
+        "Structural Ambiguities in Table Layout (image)"
+      ],
+      [
+        "Corresponding Author Information (page_footnote)",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Architectural Validation",
+        "RAG-Anything"
+      ],
+      [
+        "Accuracy Percentages",
+        "GCAN Model Configuration Accuracy Bar Chart (image)"
+      ],
+      [
+        "Entity extraction and relation mapping in multimodal graphs (equation)",
+        "Intra-Chunk Entities"
+      ],
+      [
+        "Contextual Relationships",
+        "Multimodal Retrieval Index Construction (equation)"
+      ],
+      [
+        "Multi-Modal RAG System Architecture Diagram (image)",
+        "Response Generation"
+      ],
+      [
+        "Figure 11",
+        "Multimodal RAG System"
+      ],
+      [
+        "Multimodal Knowledge Graph",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Graphs and Charts",
+        "Mathematical Equation Analysis Prompt (image)"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Yubo Ma"
+      ],
+      [
+        "Cross-Modal Knowledge Graph",
+        "Dual-Graph Construction for Multimodal Knowledge (page_number)"
+      ],
+      [
+        "Accuracy Performance",
+        "Bar Chart"
+      ],
+      [
+        "Dual-Graph Model",
+        "Multimodal Entities"
+      ],
+      [
+        "Context-Aware Multimodal Prompting Overview (page_number)",
+        "Structured Outputs"
+      ],
+      [
+        "Artificial Intelligence",
+        "arXiv:2510.12323v1"
+      ],
+      [
+        "Multimodal RAG System",
+        "Rigid Spatial Processing Patterns"
+      ],
+      [
+        "Embedding Function",
+        "Mathematical Equation"
+      ],
+      [
+        "Multi-Signal Fusion Scoring",
+        "Semantic Similarity"
+      ],
+      [
+        "Knowledge Representation Systems",
+        "Multimodal Retrieval Index Construction (equation)"
+      ],
+      [
+        "Hybrid Retrieval Architectures",
+        "Structural Navigation"
+      ],
+      [
+        "Hybrid Retrieval Mechanism Overview (list)",
+        "Multimodal Knowledge"
+      ],
+      [
+        "Document Type Distribution for DocBench (table)",
+        "Legal Documents"
+      ],
+      [
+        "Query",
+        "Vision-Language Model Response Generation (equation)"
+      ],
+      [
+        "Page 1",
+        "Transition Page for RAG-Anything Framework (page_number)"
+      ],
+      [
+        "Detailed Description",
+        "Visual Analysis Prompt"
+      ],
+      [
+        "GPT-4o-mini",
+        "Multimodal Language Models and Frameworks (list)"
+      ],
+      [
+        "Graphs",
+        "Multi-Panel Visualization of Experimental Results (image)"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Page Number 5"
+      ],
+      [
+        "Image Path",
+        "Model Performance Metrics Chart for Twitter15 Dataset (image)"
+      ],
+      [
+        "DocBench Performance Accuracy Table (table)",
+        "Text-only"
+      ],
+      [
+        "Comprehensive Entity Relation Set in Multimodal Graphs (equation)",
+        "Dual-Graph Construction Strategy"
+      ],
+      [
+        "Binary Accuracy Assessment",
+        "Evaluation Criteria"
+      ],
+      [
+        "Information Extraction",
+        "Systemic Issues"
+      ],
+      [
+        "Knowledge Retrieval Architectures",
+        "Multimodal Language Models and Frameworks (list)"
+      ],
+      [
+        "Ablation Study Results on Document Processing Methods (table)",
+        "Textual Type"
+      ],
+      [
+        "Multimodal Retrieval-Augmented Generation Systems",
+        "Page 17"
+      ],
+      [
+        "Dual-Graph Construction Strategy",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Chao Huang",
+        "Page Footnote"
+      ],
+      [
+        "Evidence Inference Dataset",
+        "Figure 6"
+      ],
+      [
+        "Jianfeng Wang",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Multimodal Integration",
+        "RAG-Anything Framework"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Sheng Zhou"
+      ],
+      [
+        "Hybrid Auto",
+        "Image Content Analysis"
+      ],
+      [
+        "Legends",
+        "Performance Comparison of Multimodal Models (image)"
+      ],
+      [
+        "Comprehensive Entity Relation Set in Multimodal Graphs (equation)",
+        "Knowledge Representation"
+      ],
+      [
+        "Multimodal Retrieval-Augmented Generation (RAG) System",
+        "RAG Architecture"
+      ],
+      [
+        "RAG-Anything",
+        "Research Reports"
+      ],
+      [
+        "RAG-Anything",
+        "Textual Type"
+      ],
+      [
+        "Accuracy Evaluation Prompt",
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)"
+      ],
+      [
+        "DocBench",
+        "Statistics of Experimental Datasets (table)"
+      ],
+      [
+        "Long-Context Document Processing",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Dual-Graph Construction for Multimodal Knowledge (page_number)",
+        "Structured Graph Entities"
+      ],
+      [
+        "Diagram of Evaluation Criteria for Multimodal RAG Systems (image)",
+        "Evaluation Framework"
+      ],
+      [
+        "DocBench",
+        "RAG-Anything"
+      ],
+      [
+        "Accuracy Evaluation Prompt for RAG Systems (code)",
+        "Binary Accuracy Assessment"
+      ],
+      [
+        "Knowledge-Enhanced Response Generation",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Annotations",
+        "Image"
+      ],
+      [
+        "Multimodal Retrieval Systems",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Experimental Settings",
+        "Page Number Indicator (page_number)"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism",
+        "Query Encoding"
+      ],
+      [
+        "Multimodal Content Understanding",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Financial Table Analysis in RAG-Anything Context (image)",
+        "Numerical Data"
+      ],
+      [
+        "Architectural Validation of RAG-Anything (page_number)",
+        "Multimodal Documents"
+      ],
+      [
+        "Vision Analysis Prompt (code)",
+        "Visual Analysis Prompt"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Graph Fusion"
+      ],
+      [
+        "Academic Paper",
+        "Page Number"
+      ],
+      [
+        "Multi-Panel Figure",
+        "Multi-Panel Figure of Long-Document Reasoning Results (image)"
+      ],
+      [
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)",
+        "Retrieval-Augmented Generation"
+      ],
+      [
+        "Document Understanding",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Multimodal RAG Architecture Diagram (image)",
+        "Multimodal Retrieval-Augmented Generation Systems"
+      ],
+      [
+        "Performance Comparison of Multimodal Models (image)",
+        "RAG-Anything"
+      ],
+      [
+        "Surrounding Context",
+        "Vision Analysis Prompt (code)"
+      ],
+      [
+        "Key Data Points",
+        "Table Analysis Prompt (code)"
+      ],
+      [
+        "Model Performance Metrics Chart for Twitter15 Dataset (image)",
+        "Multi-Modal Chart"
+      ],
+      [
+        "Even Lighting",
+        "Figure 12"
+      ],
+      [
+        "Accuracy Evaluation Prompt Diagram (image)",
+        "Evaluation Process"
+      ],
+      [
+        "Mathematical Equation",
+        "Multi-Modal RAG Systems"
+      ],
+      [
+        "Table Analysis Prompt (code)",
+        "Tabular Data"
+      ],
+      [
+        "Content Analysis",
+        "References and Conclusion (page_number)"
+      ],
+      [
+        "Data Visualization Panels",
+        "RAG-Anything"
+      ],
+      [
+        "Dual-Graph Construction for Multimodal Knowledge (page_number)",
+        "Text-Based Knowledge Graph"
+      ],
+      [
+        "Chunk-Based Retrieval",
+        "RAG-Anything"
+      ],
+      [
+        "Bars",
+        "Legends"
+      ],
+      [
+        "Document Type Distribution for DocBench (table)",
+        "Governmental Documents"
+      ],
+      [
+        "RAG-Anything",
+        "Spatial Relationships"
+      ],
+      [
+        "Image Content Analysis",
+        "Performance Comparison of Multimodal Models (image)"
+      ],
+      [
+        "Linjie Li",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Hybrid Retrieval Mechanisms",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "RAG Systems",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Mahdieh Soleymani Baghshah",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "References for Multimodal Retrieval-Augmented Generation (list)",
+        "Tu Ao"
+      ],
+      [
+        "Hybrid Retrieval Mechanism Overview (list)",
+        "Semantic Similarity"
+      ],
+      [
+        "Cross-Modal Retrieval",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Expenses",
+        "Financial Table"
+      ],
+      [
+        "Evaluation Criteria",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Page Number",
+        "Performance Evaluation"
+      ],
+      [
+        "Document Type Distribution for DocBench (table)",
+        "Number of Documents"
+      ],
+      [
+        "AI Systems",
+        "Multimodal Retrieval-Augmented Generation (RAG) Systems"
+      ],
+      [
+        "Document",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Page 17"
+      ],
+      [
+        "Page 11",
+        "References Section"
+      ],
+      [
+        "Entity extraction and relation mapping in multimodal graphs (equation)",
+        "Natural Language Processing"
+      ],
+      [
+        "Dual-Graph Construction",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Multi-Panel Figure of Long-Document Reasoning Results (image)",
+        "RAG-Anything Model"
+      ],
+      [
+        "Quantitative Results",
+        "RAG-Anything"
+      ],
+      [
+        "Diagram",
+        "Multimodal RAG System Architecture Diagram (image)"
+      ],
+      [
+        "Ablation Studies",
+        "Architectural Validation of RAG-Anything (page_number)"
+      ],
+      [
+        "Advanced Analysis Prompts",
+        "Comprehensive Descriptions"
+      ],
+      [
+        "Ambiguous Table Structure Case (image)",
+        "Joint"
+      ],
+      [
+        "Adaptive Spatial Reasoning",
+        "Multimodal Retrieval-Augmented Generation Systems"
+      ],
+      [
+        "Diagram",
+        "RAG-Anything Framework Overview (image)"
+      ],
+      [
+        "Figure 1",
+        "RAG-Anything Framework Overview (image)"
+      ],
+      [
+        "Axis Labels",
+        "Performance Comparison of Multimodal Models (image)"
+      ],
+      [
+        "AI Systems",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Context-Aware Multimodal Prompting Overview (page_number)",
+        "Vision Analysis"
+      ],
+      [
+        "Performance Comparisons",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Equation Analysis Prompt (code)",
+        "Mathematical Principles"
+      ],
+      [
+        "Multimodal Document Processing",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Equation Analysis",
+        "Page 14"
+      ],
+      [
+        "Graphs and Charts",
+        "Image"
+      ],
+      [
+        "Image",
+        "Technical Document"
+      ],
+      [
+        "RAG-ANYTHING Framework Introduction (header)",
+        "Universal Representation"
+      ],
+      [
+        "Darren Edge",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Multimodal Retrieval Mechanisms",
+        "Page Number Indicator (page_number)"
+      ],
+      [
+        "Multi-Panel Figure Visualization for Comparative Data Analysis (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Cross-Modal Misalignment Flowchart (image)",
+        "Figure 11"
+      ],
+      [
+        "Diagram",
+        "Multimodal Retrieval-Augmented Generation Systems"
+      ],
+      [
+        "RAG Architecture",
+        "Text Encoder"
+      ],
+      [
+        "Accuracy",
+        "Model Performance Metrics Chart for Twitter15 Dataset (image)"
+      ],
+      [
+        "Evaluation Datasets",
+        "RAG-Anything"
+      ],
+      [
+        "Image Path",
+        "Structural Ambiguities in Table Layout (image)"
+      ],
+      [
+        "Accuracy Evaluation Prompt for RAG Systems (code)",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Knowledge Decomposition Equation (equation)",
+        "Knowledge Source"
+      ],
+      [
+        "Figure 12: Ambiguous Table Structure Case",
+        "Joint"
+      ],
+      [
+        "Multimodal RAG System Architecture Diagram (image)",
+        "Multimodal Retrieval-Augmented Generation (RAG) System"
+      ],
+      [
+        "Multi-Panel t-SNE Visualization (image)",
+        "t-SNE Visualization"
+      ],
+      [
+        "Bullet-Point Format",
+        "Multimodal RAG System Failure Patterns (list)"
+      ],
+      [
+        "Cross-Modal Misalignment",
+        "Systemic Issues within Multimodal Frameworks"
+      ],
+      [
+        "Omid Ghahroodi",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Entity extraction and relation mapping in multimodal graphs (equation)",
+        "Multimodal Knowledge Graph"
+      ],
+      [
+        "Joshua Bradley",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Case Studies in RAG-Anything Framework (page_number)",
+        "Graphical Representation of Data"
+      ],
+      [
+        "Code Content Analysis",
+        "Table Analysis Prompt (code)"
+      ],
+      [
+        "RAG-Anything Framework",
+        "Structural Knowledge Navigation"
+      ],
+      [
+        "Page Number",
+        "Transition Page for RAG-Anything Framework (page_number)"
+      ],
+      [
+        "Data Elements",
+        "Table Analysis Prompt (code)"
+      ],
+      [
+        "Image Content Analysis",
+        "Multi-Panel Experimental Results Visualization (image)"
+      ],
+      [
+        "Multimodal Document Understanding",
+        "Page 14"
+      ],
+      [
+        "Equation Analysis",
+        "Page 13"
+      ],
+      [
+        "Chao Huang",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Multimodal RAG System",
+        "Visual Data"
+      ],
+      [
+        "Ha Trinh",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Modality-Aware Query Encoding",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Image Content Analysis",
+        "Multi-Panel Figure Visualization for Comparative Data Analysis (image)"
+      ],
+      [
+        "Case Study",
+        "Multi-Panel Figure Visualization for Comparative Data Analysis (image)"
+      ],
+      [
+        "Multimodal Retrieval-Augmented Generation (RAG)",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Artificial Intelligence",
+        "Entity extraction and relation mapping in multimodal graphs (equation)"
+      ],
+      [
+        "Graphs",
+        "Image"
+      ],
+      [
+        "Dual-Graph Construction",
+        "RAG-Anything Architecture Diagram (image)"
+      ],
+      [
+        "Figure 12",
+        "Image Content Analysis"
+      ],
+      [
+        "Administrative Documents",
+        "Document Type Distribution for MMLongBench (table)"
+      ],
+      [
+        "Ambiguous Table Structure Case (image)",
+        "Slot"
+      ],
+      [
+        "Structural Ambiguity",
+        "Tabular navigation case for RAG-Anything performance analysis (image)"
+      ],
+      [
+        "Graphical Representations",
+        "Panels"
+      ],
+      [
+        "Bar Chart",
+        "RAG-Anything"
+      ],
+      [
+        "Financial Table",
+        "Revenue"
+      ],
+      [
+        "Cross-Modal Noise Case",
+        "Cross-Modal Noise Case in Multimodal Retrieval Systems (image)"
+      ],
+      [
+        "RAG-Anything",
+        "RAG-Anything: All-in-One RAG Framework (header)"
+      ],
+      [
+        "Accuracy Performance on MMLongBench (table)",
+        "GPT-4o-mini"
+      ],
+      [
+        "Artificial Intelligence",
+        "Information Retrieval"
+      ],
+      [
+        "RAG-ANYTHING Framework Introduction (header)",
+        "Section 2"
+      ],
+      [
+        "Computer Science",
+        "arXiv:2510.12323v1"
+      ],
+      [
+        "Financial Metrics Table for 2020 Analysis (image)",
+        "RAG-Anything"
+      ],
+      [
+        "Mohammad Mahdi Abootorabi",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "RAG-Anything Framework Overview (header)",
+        "Specific Case Studies"
+      ],
+      [
+        "Comprehensive Entity Relation Set in Multimodal Graphs (equation)",
+        "Entity u"
+      ],
+      [
+        "Page 7 Marker (page_number)",
+        "Page Number"
+      ],
+      [
+        "RAG-Anything Framework",
+        "RAG-Anything Framework Overview (image)"
+      ],
+      [
+        "Knowledge Decomposition Equation (equation)",
+        "Mathematical Equation"
+      ],
+      [
+        "Chunk-Only Retrieval",
+        "RAG-Anything Architecture Diagram (image)"
+      ],
+      [
+        "AI Systems",
+        "Multimodal RAG System Failure Patterns (list)"
+      ],
+      [
+        "RAG-Anything Framework",
+        "Text-Based Knowledge Graph"
+      ],
+      [
+        "Page 6",
+        "Page Number"
+      ],
+      [
+        "Response",
+        "Vision-Language Model Response Generation (equation)"
+      ],
+      [
+        "Academic Documents",
+        "Document Type Distribution for DocBench (table)"
+      ],
+      [
+        "Architectural Validation of RAG-Anything (page_number)",
+        "RAG-Anything"
+      ],
+      [
+        "RAG-ANYTHING Framework Introduction (header)",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Page 0",
+        "Transition Page for RAG-Anything Framework (page_number)"
+      ],
+      [
+        "Multimodal Language Models",
+        "Multimodal Language Models and Frameworks (list)"
+      ],
+      [
+        "Case Studies",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Image Content Analysis",
+        "Multi-Panel Figure of Long-Document Reasoning Results (image)"
+      ],
+      [
+        "Multi-Panel Figure",
+        "Visualization"
+      ],
+      [
+        "Law Domain",
+        "RAG-Anything"
+      ],
+      [
+        "Image Content Analysis",
+        "Mathematical Concept"
+      ],
+      [
+        "Image Path",
+        "Model Performance Bar Chart on Twitter15 Dataset (image)"
+      ],
+      [
+        "Multimodal Retrieval Index Construction (equation)",
+        "c_{jj}"
+      ],
+      [
+        "Diagram of Evaluation Criteria for Multimodal RAG Systems (image)",
+        "Lighting"
+      ],
+      [
+        "Cross-Modal Hybrid Retrieval Mechanism (page_number)",
+        "Multimodal Data"
+      ],
+      [
+        "Financial Documents",
+        "Number of Questions"
+      ],
+      [
+        "Accuracy Percentages",
+        "Bar Chart"
+      ],
+      [
+        "Multimodal Prompting",
+        "Page 15 (page_number)"
+      ],
+      [
+        "Data Structures",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Dual-Graph Model",
+        "Multimodal Entity Set Representation (equation)"
+      ],
+      [
+        "Cross-Modal Retrieval",
+        "Entity extraction and relation mapping in multimodal graphs (equation)"
+      ],
+      [
+        "Document Categories",
+        "Quantitative Metrics"
+      ],
+      [
+        "Multimodal Analysis",
+        "RAG-Anything: All-In-One RAG Framework"
+      ],
+      [
+        "Lin Liang",
+        "References for Multimodal Retrieval-Augmented Generation (list)"
+      ],
+      [
+        "Ablation Study Results on Document Processing Methods (table)",
+        "Academic Domain"
+      ],
+      [
+        "Multimodal Prompting",
+        "Section A.4"
+      ],
+      [
+        "Evaluation Metrics",
+        "Multimodal RAG System"
+      ],
+      [
+        "Cross-Modal Misalignment Flowchart (image)",
+        "Image Content Analysis"
+      ],
+      [
+        "Image Encoder",
+        "RAG Architecture"
+      ],
+      [
+        "Corresponding Author Information (page_footnote)",
+        "Page Footnote Content Analysis"
+      ],
+      [
+        "Image Path",
+        "Multi-Panel t-SNE Visualization of Data (image)"
+      ],
+      [
+        "Chart or Diagram",
+        "Performance Metrics"
+      ],
+      [
+        "Multimodal Analysis",
+        "RAG-ANYTHING"
+      ],
+      [
+        "Header",
+        "RAG-Anything: All-in-One RAG Framework (header)"
+      ],
+      [
+        "Cross-Modal Integration",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      [
+        "Accuracy Evaluation Prompt",
+        "Page 16"
+      ],
+      [
+        "Knowledge Retrieval Architectures",
+        "Multimodal Language Models"
+      ],
+      [
+        "Mathematical Equation",
+        "Multimodal Context"
+      ],
+      [
+        "High Resolution",
+        "Multi-Panel t-SNE Visualization of Data (image)"
+      ],
+      [
+        "Table Analysis Prompt (code)",
+        "Table Structure"
+      ],
+      [
+        "RAG-Anything",
+        "Section A.1"
+      ],
+      [
+        "Appendix A: Supporting Materials for RAG-Anything (page_number)",
+        "Experimental Evaluation"
+      ],
+      [
+        "Challenges and Future Directions for Multi-Modal RAG (page_number)",
+        "Cross-Modal Misalignment"
+      ],
+      [
+        "Document Length Categories",
+        "Performance Evaluation Graph for RAG-Anything vs. MMGraphRAG (image)"
+      ],
+      [
+        "Equation",
+        "Equation Analysis Prompt (code)"
+      ],
+      [
+        "Cross-Modal Retrieval",
+        "Knowledge-Enhanced Response Generation"
+      ],
+      [
+        "Vision-Language Model Response Generation (equation)",
+        "Visual Content"
+      ],
+      [
+        "MMGraphRAG",
+        "Multimodal Language Models and Frameworks (list)"
+      ],
+      [
+        "Model Performance Bar Chart on Twitter15 Dataset (image)",
+        "Model Performance Metrics"
+      ],
+      [
+        "Document Understanding",
+        "RAG-ANYTHING Framework Introduction (header)"
+      ],
+      [
+        "Framework Architecture",
+        "RAG-ANYTHING: ALL-IN-ONE RAG FRAMEWORK (header)"
+      ],
+      [
+        "Mathematical Equation",
+        "RAG-Anything Framework"
+      ],
+      [
+        "Multimodal Knowledge Retrieval",
+        "RAG-Anything"
+      ]
+    ],
+    "count": 1213,
+    "update_time": 1770650300,
+    "_id": "doc-6dd8a5c56e790ae643706c64be61e835"
+  }
+}

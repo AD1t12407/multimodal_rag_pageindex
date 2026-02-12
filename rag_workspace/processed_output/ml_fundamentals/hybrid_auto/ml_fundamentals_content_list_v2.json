@@ -1,0 +1,555 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Machine Learning Fundamentals "
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                127,
+                127,
+                455,
+                143
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Introduction "
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                126,
+                196,
+                250,
+                212
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. "
+                    }
+                ]
+            },
+            "bbox": [
+                124,
+                244,
+                843,
+                272
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Key Algorithms "
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                126,
+                315,
+                278,
+                332
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Linear Regression "
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                126,
+                379,
+                280,
+                395
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Linear regression models the relationship between variables using a linear equation: "
+                    }
+                ]
+            },
+            "bbox": [
+                124,
+                426,
+                667,
+                441
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\$ \\$\\$\\mathbf{y} = \\backslash \\mathbf{beta\\_0} + \\backslash \\mathbf{beta\\_1} \\mathbf{x\\_1} + \\backslash \\mathbf{beta\\_2} \\mathbf{x\\_2} + \\ldots + \\backslash \\mathbf{beta\\_n} \\mathbf{x\\_n} + \\backslash \\mathbf{epsilon}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/9fddec1aadbc93681d135461998a3eb63f365f8392a5452e852b23f99f5dd513.jpg"
+                }
+            },
+            "bbox": [
+                124,
+                462,
+                616,
+                478
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Where: "
+                    }
+                ]
+            },
+            "bbox": [
+                126,
+                499,
+                181,
+                511
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "- $y$ is the predicted value "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "- $\\beta_0$ is the intercept "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "- $\\beta_i$ are the coefficients "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "- $x_i$ are the features "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "- "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "\\$ 123,456"
+                            },
+                            {
+                                "type": "text",
+                                "content": "is the error term "
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                126,
+                520,
+                324,
+                619
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Neural Networks "
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                126,
+                657,
+                278,
+                671
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Neural networks consist of layers of interconnected nodes. The activation function for a neuron can be expressed as: "
+                    }
+                ]
+            },
+            "bbox": [
+                124,
+                705,
+                863,
+                731
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\$ \\$\\$\\mathbf{a} = \\mathbf{f}(\\backslash \\mathbf{sum} _ {-} \\{\\mathbf{i} = 1 \\} ^ {\\wedge} \\{\\mathbf{n} \\} \\mathbf{w} _ {-} \\mathbf{i} \\mathbf{x} _ {-} \\mathbf{i} + \\mathbf{b})\\$ \\$\\$\\$",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/5d41283b8efc02f4e6fe40ef9deffdc68095b825d1a16dca04a49b9018f8e030.jpg"
+                }
+            },
+            "bbox": [
+                124,
+                755,
+                386,
+                770
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Model Performance Comparison "
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                126,
+                810,
+                435,
+                829
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "| Algorithm | Accuracy | Training Time | Complexity | "
+                    }
+                ]
+            },
+            "bbox": [
+                127,
+                859,
+                485,
+                873
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                127,
+                881,
+                455,
+                895
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "| Linear Regression | 0.72 | Fast | Low | "
+                    }
+                ]
+            },
+            "bbox": [
+                129,
+                92,
+                379,
+                107
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "| Decision Tree | 0.85 | Medium | Medium | "
+                    }
+                ]
+            },
+            "bbox": [
+                129,
+                112,
+                413,
+                128
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "| Random Forest | 0.91 | Slow | High | "
+                    }
+                ]
+            },
+            "bbox": [
+                129,
+                135,
+                376,
+                149
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "| Neural Network | 0.94 | Very Slow | Very High | "
+                    }
+                ]
+            },
+            "bbox": [
+                129,
+                156,
+                453,
+                171
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "| SVM | 0.88 | Medium | Medium | "
+                    }
+                ]
+            },
+            "bbox": [
+                129,
+                178,
+                357,
+                192
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Deep Learning Architecture "
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                126,
+                234,
+                386,
+                252
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Modern deep learning models use multiple layers: "
+                    }
+                ]
+            },
+            "bbox": [
+                126,
+                282,
+                455,
+                296
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1. "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "^ { * * }"
+                            },
+                            {
+                                "type": "text",
+                                "content": "Input Layer**: Receives raw data "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2. "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "^ { * * }"
+                            },
+                            {
+                                "type": "text",
+                                "content": "Hidden Layers**: Extract features and patterns "
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "3. **Output Layer**: Produces predictions "
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                126,
+                318,
+                462,
+                374
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "The loss function for classification tasks is often cross-entropy: "
+                    }
+                ]
+            },
+            "bbox": [
+                126,
+                397,
+                534,
+                411
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\$ \\$\\$\\mathbf{L} = -\\backslash \\mathbf{sum}_{\\{\\mathbf{i} = 1\\} ^{\\wedge}}\\{\\mathbf{n}\\} \\mathbf{y}_{\\mathbf{i}}\\backslash \\log (\\backslash \\mathbf{hat}\\{\\mathbf{y}\\}_{\\mathbf{i}})\\$\\$\\",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/538506347ce8a8b4abda7f9c98cc2a0ef29ff612b087594544802948ac2f271a.jpg"
+                }
+            },
+            "bbox": [
+                126,
+                432,
+                426,
+                445
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "Conclusion "
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                126,
+                488,
+                238,
+                504
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "Understanding these fundamentals is crucial for building effective machine learning systems. "
+                    }
+                ]
+            },
+            "bbox": [
+                126,
+                537,
+                727,
+                551
+            ]
+        }
+    ]
+]

@@ -1,0 +1,115 @@
+[
+    {
+        "type": "text",
+        "text": "Natural Language Processing ",
+        "text_level": 1,
+        "bbox": [
+            127,
+            128,
+            413,
+            146
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Transformers ",
+        "text_level": 1,
+        "bbox": [
+            127,
+            196,
+            255,
+            212
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "The transformer architecture revolutionized NLP with self-attention mechanisms. ",
+        "bbox": [
+            126,
+            244,
+            658,
+            258
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "Attention Mechanism ",
+        "text_level": 1,
+        "bbox": [
+            127,
+            296,
+            317,
+            311
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$$\\text{Attention}(Q, K, V) $=$ \\text{softmax}\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V$$ ",
+        "bbox": [
+            126,
+            344,
+            697,
+            359
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "| Model | Parameters | Performance | ",
+        "bbox": [
+            129,
+            379,
+            371,
+            395
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "|-------|-",
+        "bbox": [
+            129,
+            401,
+            347,
+            416
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "| BERT | 110M | 85.1% | ",
+        "bbox": [
+            129,
+            422,
+            290,
+            437
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "| GPT-3 | 175B | 93.2% | ",
+        "bbox": [
+            129,
+            444,
+            290,
+            458
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "| T5 | 11B | 89.7% | ",
+        "bbox": [
+            129,
+            464,
+            255,
+            480
+        ],
+        "page_idx": 0
+    }
+]

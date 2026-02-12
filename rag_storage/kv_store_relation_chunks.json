@@ -1,0 +1,960 @@
+{
+  "Linear Regression<SEP>Machine Learning": {
+    "chunk_ids": [
+      "chunk-e53973e8a05e41a95b8a7aabb6817ada"
+    ],
+    "count": 1,
+    "create_time": 1770633161,
+    "update_time": 1770633161,
+    "_id": "Linear Regression<SEP>Machine Learning"
+  },
+  "Machine Learning<SEP>Neural Networks": {
+    "chunk_ids": [
+      "chunk-e53973e8a05e41a95b8a7aabb6817ada"
+    ],
+    "count": 1,
+    "create_time": 1770633161,
+    "update_time": 1770633161,
+    "_id": "Machine Learning<SEP>Neural Networks"
+  },
+  "Linear Regression<SEP>Model Performance Comparison": {
+    "chunk_ids": [
+      "chunk-e53973e8a05e41a95b8a7aabb6817ada"
+    ],
+    "count": 1,
+    "create_time": 1770633161,
+    "update_time": 1770633161,
+    "_id": "Linear Regression<SEP>Model Performance Comparison"
+  },
+  "Model Performance Comparison<SEP>Random Forest": {
+    "chunk_ids": [
+      "chunk-e53973e8a05e41a95b8a7aabb6817ada"
+    ],
+    "count": 1,
+    "create_time": 1770633162,
+    "update_time": 1770633162,
+    "_id": "Model Performance Comparison<SEP>Random Forest"
+  },
+  "Decision Tree<SEP>Machine Learning": {
+    "chunk_ids": [
+      "chunk-e53973e8a05e41a95b8a7aabb6817ada"
+    ],
+    "count": 1,
+    "create_time": 1770633162,
+    "update_time": 1770633162,
+    "_id": "Decision Tree<SEP>Machine Learning"
+  },
+  "Machine Learning<SEP>Random Forest": {
+    "chunk_ids": [
+      "chunk-e53973e8a05e41a95b8a7aabb6817ada"
+    ],
+    "count": 1,
+    "create_time": 1770633162,
+    "update_time": 1770633162,
+    "_id": "Machine Learning<SEP>Random Forest"
+  },
+  "Model Performance Comparison<SEP>Neural Network": {
+    "chunk_ids": [
+      "chunk-e53973e8a05e41a95b8a7aabb6817ada"
+    ],
+    "count": 1,
+    "create_time": 1770633162,
+    "update_time": 1770633162,
+    "_id": "Model Performance Comparison<SEP>Neural Network"
+  },
+  "Machine Learning<SEP>SVM": {
+    "chunk_ids": [
+      "chunk-e53973e8a05e41a95b8a7aabb6817ada"
+    ],
+    "count": 1,
+    "create_time": 1770633162,
+    "update_time": 1770633162,
+    "_id": "Machine Learning<SEP>SVM"
+  },
+  "Deep Learning<SEP>Machine Learning": {
+    "chunk_ids": [
+      "chunk-e53973e8a05e41a95b8a7aabb6817ada"
+    ],
+    "count": 1,
+    "create_time": 1770633162,
+    "update_time": 1770633162,
+    "_id": "Deep Learning<SEP>Machine Learning"
+  },
+  "Decision Tree<SEP>Model Performance Comparison": {
+    "chunk_ids": [
+      "chunk-e53973e8a05e41a95b8a7aabb6817ada"
+    ],
+    "count": 1,
+    "create_time": 1770633162,
+    "update_time": 1770633162,
+    "_id": "Decision Tree<SEP>Model Performance Comparison"
+  },
+  "Model Performance Comparison<SEP>SVM": {
+    "chunk_ids": [
+      "chunk-e53973e8a05e41a95b8a7aabb6817ada"
+    ],
+    "count": 1,
+    "create_time": 1770633163,
+    "update_time": 1770633163,
+    "_id": "Model Performance Comparison<SEP>SVM"
+  },
+  "Cross-Entropy<SEP>Machine Learning": {
+    "chunk_ids": [
+      "chunk-e53973e8a05e41a95b8a7aabb6817ada"
+    ],
+    "count": 1,
+    "create_time": 1770633163,
+    "update_time": 1770633163,
+    "_id": "Cross-Entropy<SEP>Machine Learning"
+  },
+  "Convolutional Neural Networks<SEP>Deep Learning Architectures": {
+    "chunk_ids": [
+      "chunk-71beca4f8da5de89fd8d91f951662628"
+    ],
+    "count": 1,
+    "create_time": 1770636582,
+    "update_time": 1770636582,
+    "_id": "Convolutional Neural Networks<SEP>Deep Learning Architectures"
+  },
+  "Convolution Operation<SEP>Convolutional Neural Networks": {
+    "chunk_ids": [
+      "chunk-71beca4f8da5de89fd8d91f951662628"
+    ],
+    "count": 1,
+    "create_time": 1770636583,
+    "update_time": 1770636583,
+    "_id": "Convolution Operation<SEP>Convolutional Neural Networks"
+  },
+  "Convolutional Neural Networks<SEP>Grid-Like Data": {
+    "chunk_ids": [
+      "chunk-71beca4f8da5de89fd8d91f951662628"
+    ],
+    "count": 1,
+    "create_time": 1770636583,
+    "update_time": 1770636583,
+    "_id": "Convolutional Neural Networks<SEP>Grid-Like Data"
+  },
+  "Natural Language Processing<SEP>Transformers": {
+    "chunk_ids": [
+      "chunk-b915fc63fe0d0737515d170e4b8fb463"
+    ],
+    "count": 1,
+    "create_time": 1770636698,
+    "update_time": 1770636698,
+    "_id": "Natural Language Processing<SEP>Transformers"
+  },
+  "Attention Mechanism<SEP>Transformers": {
+    "chunk_ids": [
+      "chunk-b915fc63fe0d0737515d170e4b8fb463"
+    ],
+    "count": 1,
+    "create_time": 1770636698,
+    "update_time": 1770636698,
+    "_id": "Attention Mechanism<SEP>Transformers"
+  },
+  "BERT<SEP>Transformers": {
+    "chunk_ids": [
+      "chunk-b915fc63fe0d0737515d170e4b8fb463"
+    ],
+    "count": 1,
+    "create_time": 1770636698,
+    "update_time": 1770636698,
+    "_id": "BERT<SEP>Transformers"
+  },
+  "GPT-3<SEP>Transformers": {
+    "chunk_ids": [
+      "chunk-b915fc63fe0d0737515d170e4b8fb463"
+    ],
+    "count": 1,
+    "create_time": 1770636698,
+    "update_time": 1770636698,
+    "_id": "GPT-3<SEP>Transformers"
+  },
+  "T5<SEP>Transformers": {
+    "chunk_ids": [
+      "chunk-b915fc63fe0d0737515d170e4b8fb463"
+    ],
+    "count": 1,
+    "create_time": 1770636699,
+    "update_time": 1770636699,
+    "_id": "T5<SEP>Transformers"
+  },
+  "Performance<SEP>T5": {
+    "chunk_ids": [
+      "chunk-b915fc63fe0d0737515d170e4b8fb463"
+    ],
+    "count": 1,
+    "create_time": 1770636699,
+    "update_time": 1770636699,
+    "_id": "Performance<SEP>T5"
+  },
+  "Parameters<SEP>T5": {
+    "chunk_ids": [
+      "chunk-b915fc63fe0d0737515d170e4b8fb463"
+    ],
+    "count": 1,
+    "create_time": 1770636699,
+    "update_time": 1770636699,
+    "_id": "Parameters<SEP>T5"
+  },
+  "BERT<SEP>Performance": {
+    "chunk_ids": [
+      "chunk-b915fc63fe0d0737515d170e4b8fb463"
+    ],
+    "count": 1,
+    "create_time": 1770636699,
+    "update_time": 1770636699,
+    "_id": "BERT<SEP>Performance"
+  },
+  "GPT-3<SEP>Performance": {
+    "chunk_ids": [
+      "chunk-b915fc63fe0d0737515d170e4b8fb463"
+    ],
+    "count": 1,
+    "create_time": 1770636699,
+    "update_time": 1770636699,
+    "_id": "GPT-3<SEP>Performance"
+  },
+  "BERT<SEP>Parameters": {
+    "chunk_ids": [
+      "chunk-b915fc63fe0d0737515d170e4b8fb463"
+    ],
+    "count": 1,
+    "create_time": 1770636699,
+    "update_time": 1770636699,
+    "_id": "BERT<SEP>Parameters"
+  },
+  "GPT-3<SEP>Parameters": {
+    "chunk_ids": [
+      "chunk-b915fc63fe0d0737515d170e4b8fb463"
+    ],
+    "count": 1,
+    "create_time": 1770636700,
+    "update_time": 1770636700,
+    "_id": "GPT-3<SEP>Parameters"
+  },
+  "Evidence Inference Dataset<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31",
+      "chunk-03950a9e9584bfb50e969b106eafa7d5"
+    ],
+    "count": 2,
+    "create_time": 1770649573,
+    "update_time": 1770649573,
+    "_id": "Evidence Inference Dataset<SEP>RAG-Anything"
+  },
+  "Context-Aware Multimodal Prompting<SEP>Vision Analysis Prompt": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31"
+    ],
+    "count": 1,
+    "create_time": 1770649573,
+    "update_time": 1770649573,
+    "_id": "Context-Aware Multimodal Prompting<SEP>Vision Analysis Prompt"
+  },
+  "Cross-Modal Misalignment<SEP>Current Multimodal RAG Systems": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31"
+    ],
+    "count": 1,
+    "create_time": 1770649573,
+    "update_time": 1770649573,
+    "_id": "Cross-Modal Misalignment<SEP>Current Multimodal RAG Systems"
+  },
+  "Current Multimodal RAG Systems<SEP>Rigid Spatial Processing Patterns": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31"
+    ],
+    "count": 1,
+    "create_time": 1770649574,
+    "update_time": 1770649574,
+    "_id": "Current Multimodal RAG Systems<SEP>Rigid Spatial Processing Patterns"
+  },
+  "Context-Aware Multimodal Prompting<SEP>Table Analysis Prompt": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31"
+    ],
+    "count": 1,
+    "create_time": 1770649574,
+    "update_time": 1770649574,
+    "_id": "Context-Aware Multimodal Prompting<SEP>Table Analysis Prompt"
+  },
+  "Evidence Inference Dataset<SEP>GloVe + LSTM Attention": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31"
+    ],
+    "count": 1,
+    "create_time": 1770649574,
+    "update_time": 1770649574,
+    "_id": "Evidence Inference Dataset<SEP>GloVe + LSTM Attention"
+  },
+  "Current Multimodal RAG Systems<SEP>Figure 11": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31"
+    ],
+    "count": 1,
+    "create_time": 1770649574,
+    "update_time": 1770649574,
+    "_id": "Current Multimodal RAG Systems<SEP>Figure 11"
+  },
+  "Context-Aware Multimodal Prompting<SEP>Equation Analysis Prompt": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31"
+    ],
+    "count": 1,
+    "create_time": 1770649574,
+    "update_time": 1770649574,
+    "_id": "Context-Aware Multimodal Prompting<SEP>Equation Analysis Prompt"
+  },
+  "RAG-Anything<SEP>Retrieval-Augmented Generation (RAG)": {
+    "chunk_ids": [
+      "chunk-bdc1c0226b998127813ad887dccd1100"
+    ],
+    "count": 1,
+    "create_time": 1770649574,
+    "update_time": 1770649574,
+    "_id": "RAG-Anything<SEP>Retrieval-Augmented Generation (RAG)"
+  },
+  "Multimodal Knowledge Unification<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-bdc1c0226b998127813ad887dccd1100"
+    ],
+    "count": 1,
+    "create_time": 1770649574,
+    "update_time": 1770649574,
+    "_id": "Multimodal Knowledge Unification<SEP>RAG-Anything"
+  },
+  "Context-Aware Multimodal Prompting<SEP>Figure 7": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31"
+    ],
+    "count": 1,
+    "create_time": 1770649574,
+    "update_time": 1770649574,
+    "_id": "Context-Aware Multimodal Prompting<SEP>Figure 7"
+  },
+  "Current Multimodal RAG Systems<SEP>Figure 12": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31"
+    ],
+    "count": 1,
+    "create_time": 1770649574,
+    "update_time": 1770649574,
+    "_id": "Current Multimodal RAG Systems<SEP>Figure 12"
+  },
+  "DocBench<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-bdc1c0226b998127813ad887dccd1100",
+      "chunk-df48c0d2f9a7f4d2353f63dad72d3a6f"
+    ],
+    "count": 2,
+    "create_time": 1770649574,
+    "update_time": 1770649574,
+    "_id": "DocBench<SEP>RAG-Anything"
+  },
+  "Long-Context Documents<SEP>Multimodal RAG Systems": {
+    "chunk_ids": [
+      "chunk-bdc1c0226b998127813ad887dccd1100"
+    ],
+    "count": 1,
+    "create_time": 1770649574,
+    "update_time": 1770649574,
+    "_id": "Long-Context Documents<SEP>Multimodal RAG Systems"
+  },
+  "Context-Aware Multimodal Prompting<SEP>Figure 8": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31"
+    ],
+    "count": 1,
+    "create_time": 1770649574,
+    "update_time": 1770649574,
+    "_id": "Context-Aware Multimodal Prompting<SEP>Figure 8"
+  },
+  "MMLongBench<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-bdc1c0226b998127813ad887dccd1100",
+      "chunk-52dd2721230754822a1efea3b9d3e661"
+    ],
+    "count": 2,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "MMLongBench<SEP>RAG-Anything"
+  },
+  "Lexical Cues<SEP>Text Embedding": {
+    "chunk_ids": [
+      "chunk-8e79299421f0bc9b4b7ea65500486d71"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "Lexical Cues<SEP>Text Embedding"
+  },
+  "Context-Aware Multimodal Prompting<SEP>Figure 9": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "Context-Aware Multimodal Prompting<SEP>Figure 9"
+  },
+  "Hybrid Knowledge Retrieval Architecture<SEP>Structural Knowledge Navigation": {
+    "chunk_ids": [
+      "chunk-8e79299421f0bc9b4b7ea65500486d71"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "Hybrid Knowledge Retrieval Architecture<SEP>Structural Knowledge Navigation"
+  },
+  "Graph-Based Knowledge Representation<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-bdc1c0226b998127813ad887dccd1100"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "Graph-Based Knowledge Representation<SEP>RAG-Anything"
+  },
+  "Context-Aware Multimodal Prompting<SEP>Figure 10": {
+    "chunk_ids": [
+      "chunk-83acfeed33786fc5dedb01634db6df31"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "Context-Aware Multimodal Prompting<SEP>Figure 10"
+  },
+  "Multimodal Question Answering<SEP>Textual Context": {
+    "chunk_ids": [
+      "chunk-8e79299421f0bc9b4b7ea65500486d71"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "Multimodal Question Answering<SEP>Textual Context"
+  },
+  "Hybrid Knowledge Retrieval Architecture<SEP>Semantic Similarity Matching": {
+    "chunk_ids": [
+      "chunk-8e79299421f0bc9b4b7ea65500486d71"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "Hybrid Knowledge Retrieval Architecture<SEP>Semantic Similarity Matching"
+  },
+  "DocBench<SEP>Evaluation Datasets": {
+    "chunk_ids": [
+      "chunk-8e79299421f0bc9b4b7ea65500486d71"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "DocBench<SEP>Evaluation Datasets"
+  },
+  "Ablation Studies<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-bdc1c0226b998127813ad887dccd1100"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "Ablation Studies<SEP>RAG-Anything"
+  },
+  "Cosine Similarity<SEP>Semantic Similarity Matching": {
+    "chunk_ids": [
+      "chunk-8e79299421f0bc9b4b7ea65500486d71"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "Cosine Similarity<SEP>Semantic Similarity Matching"
+  },
+  "Candidate Pool Unification<SEP>Hybrid Knowledge Retrieval Architecture": {
+    "chunk_ids": [
+      "chunk-8e79299421f0bc9b4b7ea65500486d71"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "Candidate Pool Unification<SEP>Hybrid Knowledge Retrieval Architecture"
+  },
+  "Evaluation Datasets<SEP>MMLongBench": {
+    "chunk_ids": [
+      "chunk-8e79299421f0bc9b4b7ea65500486d71"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "Evaluation Datasets<SEP>MMLongBench"
+  },
+  "Document Structure<SEP>Spatial Reasoning": {
+    "chunk_ids": [
+      "chunk-622301326af50e602ee1173480f921b2"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "Document Structure<SEP>Spatial Reasoning"
+  },
+  "RAG Systems<SEP>Structural Noise": {
+    "chunk_ids": [
+      "chunk-622301326af50e602ee1173480f921b2"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "RAG Systems<SEP>Structural Noise"
+  },
+  "RAG-Anything<SEP>Structured Data": {
+    "chunk_ids": [
+      "chunk-bdc1c0226b998127813ad887dccd1100"
+    ],
+    "count": 1,
+    "create_time": 1770649575,
+    "update_time": 1770649575,
+    "_id": "RAG-Anything<SEP>Structured Data"
+  },
+  "Hybrid Knowledge Retrieval Architecture<SEP>Knowledge Graph": {
+    "chunk_ids": [
+      "chunk-8e79299421f0bc9b4b7ea65500486d71"
+    ],
+    "count": 1,
+    "create_time": 1770649576,
+    "update_time": 1770649576,
+    "_id": "Hybrid Knowledge Retrieval Architecture<SEP>Knowledge Graph"
+  },
+  "Ambiguous Table Layouts<SEP>Structural Noise": {
+    "chunk_ids": [
+      "chunk-622301326af50e602ee1173480f921b2"
+    ],
+    "count": 1,
+    "create_time": 1770649576,
+    "update_time": 1770649576,
+    "_id": "Ambiguous Table Layouts<SEP>Structural Noise"
+  },
+  "RAG Systems<SEP>structural irregularities": {
+    "chunk_ids": [
+      "chunk-622301326af50e602ee1173480f921b2"
+    ],
+    "count": 1,
+    "create_time": 1770649576,
+    "update_time": 1770649576,
+    "_id": "RAG Systems<SEP>structural irregularities"
+  },
+  "Extraction Algorithms<SEP>Structural Noise": {
+    "chunk_ids": [
+      "chunk-622301326af50e602ee1173480f921b2"
+    ],
+    "count": 1,
+    "create_time": 1770649576,
+    "update_time": 1770649576,
+    "_id": "Extraction Algorithms<SEP>Structural Noise"
+  },
+  "Ambiguous Table Layouts<SEP>GEM Row": {
+    "chunk_ids": [
+      "chunk-622301326af50e602ee1173480f921b2"
+    ],
+    "count": 1,
+    "create_time": 1770649576,
+    "update_time": 1770649576,
+    "_id": "Ambiguous Table Layouts<SEP>GEM Row"
+  },
+  "GPT-4o-mini<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-52dd2721230754822a1efea3b9d3e661"
+    ],
+    "count": 1,
+    "create_time": 1770649576,
+    "update_time": 1770649576,
+    "_id": "GPT-4o-mini<SEP>RAG-Anything"
+  },
+  "MinerU<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-52dd2721230754822a1efea3b9d3e661"
+    ],
+    "count": 1,
+    "create_time": 1770649576,
+    "update_time": 1770649576,
+    "_id": "MinerU<SEP>RAG-Anything"
+  },
+  "Ambiguous Table Layouts<SEP>Joint Column": {
+    "chunk_ids": [
+      "chunk-622301326af50e602ee1173480f921b2"
+    ],
+    "count": 1,
+    "create_time": 1770649576,
+    "update_time": 1770649576,
+    "_id": "Ambiguous Table Layouts<SEP>Joint Column"
+  },
+  "RAG-Anything<SEP>text-embedding-3-large": {
+    "chunk_ids": [
+      "chunk-52dd2721230754822a1efea3b9d3e661"
+    ],
+    "count": 1,
+    "create_time": 1770649576,
+    "update_time": 1770649576,
+    "_id": "RAG-Anything<SEP>text-embedding-3-large"
+  },
+  "Ambiguous Table Layouts<SEP>Slot Column": {
+    "chunk_ids": [
+      "chunk-622301326af50e602ee1173480f921b2"
+    ],
+    "count": 1,
+    "create_time": 1770649576,
+    "update_time": 1770649576,
+    "_id": "Ambiguous Table Layouts<SEP>Slot Column"
+  },
+  "Ambiguous Table Layouts<SEP>Figure 12": {
+    "chunk_ids": [
+      "chunk-622301326af50e602ee1173480f921b2"
+    ],
+    "count": 1,
+    "create_time": 1770649577,
+    "update_time": 1770649577,
+    "_id": "Ambiguous Table Layouts<SEP>Figure 12"
+  },
+  "MM-GraphRAG<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-52dd2721230754822a1efea3b9d3e661"
+    ],
+    "count": 1,
+    "create_time": 1770649577,
+    "update_time": 1770649577,
+    "_id": "MM-GraphRAG<SEP>RAG-Anything"
+  },
+  "Ambiguous Table Layouts<SEP>Parsing Ambiguities": {
+    "chunk_ids": [
+      "chunk-622301326af50e602ee1173480f921b2"
+    ],
+    "count": 1,
+    "create_time": 1770649577,
+    "update_time": 1770649577,
+    "_id": "Ambiguous Table Layouts<SEP>Parsing Ambiguities"
+  },
+  "Appendix A.1<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-52dd2721230754822a1efea3b9d3e661"
+    ],
+    "count": 1,
+    "create_time": 1770649577,
+    "update_time": 1770649577,
+    "_id": "Appendix A.1<SEP>RAG-Anything"
+  },
+  "Hybrid Retrieval Mechanism<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-52dd2721230754822a1efea3b9d3e661"
+    ],
+    "count": 1,
+    "create_time": 1770649577,
+    "update_time": 1770649577,
+    "_id": "Hybrid Retrieval Mechanism<SEP>RAG-Anything"
+  },
+  "Cross-Modal Hybrid Retrieval<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-52dd2721230754822a1efea3b9d3e661",
+      "chunk-818867c3e6bffb87594e4c60b67b2d26"
+    ],
+    "count": 2,
+    "create_time": 1770649577,
+    "update_time": 1770649577,
+    "_id": "Cross-Modal Hybrid Retrieval<SEP>RAG-Anything"
+  },
+  "Dual-Graph Construction Strategy<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-03950a9e9584bfb50e969b106eafa7d5"
+    ],
+    "count": 1,
+    "create_time": 1770649578,
+    "update_time": 1770649578,
+    "_id": "Dual-Graph Construction Strategy<SEP>RAG-Anything"
+  },
+  "Multimodal RAG Systems<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-03950a9e9584bfb50e969b106eafa7d5"
+    ],
+    "count": 1,
+    "create_time": 1770649578,
+    "update_time": 1770649578,
+    "_id": "Multimodal RAG Systems<SEP>RAG-Anything"
+  },
+  "RAG-Anything<SEP>Twitter15": {
+    "chunk_ids": [
+      "chunk-03950a9e9584bfb50e969b106eafa7d5"
+    ],
+    "count": 1,
+    "create_time": 1770649578,
+    "update_time": 1770649578,
+    "_id": "RAG-Anything<SEP>Twitter15"
+  },
+  "DocBench<SEP>Multimodal RAG Systems": {
+    "chunk_ids": [
+      "chunk-03950a9e9584bfb50e969b106eafa7d5"
+    ],
+    "count": 1,
+    "create_time": 1770649578,
+    "update_time": 1770649578,
+    "_id": "DocBench<SEP>Multimodal RAG Systems"
+  },
+  "Complex Document Layouts<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-03950a9e9584bfb50e969b106eafa7d5"
+    ],
+    "count": 1,
+    "create_time": 1770649578,
+    "update_time": 1770649578,
+    "_id": "Complex Document Layouts<SEP>RAG-Anything"
+  },
+  "MMLongBench<SEP>Multimodal RAG Systems": {
+    "chunk_ids": [
+      "chunk-03950a9e9584bfb50e969b106eafa7d5"
+    ],
+    "count": 1,
+    "create_time": 1770649578,
+    "update_time": 1770649578,
+    "_id": "MMLongBench<SEP>Multimodal RAG Systems"
+  },
+  "Multimodal Content Understanding Tasks<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-03950a9e9584bfb50e969b106eafa7d5"
+    ],
+    "count": 1,
+    "create_time": 1770649579,
+    "update_time": 1770649579,
+    "_id": "Multimodal Content Understanding Tasks<SEP>RAG-Anything"
+  },
+  "RAG-Anything<SEP>Zirui Guo": {
+    "chunk_ids": [
+      "chunk-818867c3e6bffb87594e4c60b67b2d26"
+    ],
+    "count": 1,
+    "create_time": 1770649579,
+    "update_time": 1770649579,
+    "_id": "RAG-Anything<SEP>Zirui Guo"
+  },
+  "RAG-Anything<SEP>Xubin Ren": {
+    "chunk_ids": [
+      "chunk-818867c3e6bffb87594e4c60b67b2d26"
+    ],
+    "count": 1,
+    "create_time": 1770649579,
+    "update_time": 1770649579,
+    "_id": "RAG-Anything<SEP>Xubin Ren"
+  },
+  "Lingrui Xu<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-818867c3e6bffb87594e4c60b67b2d26"
+    ],
+    "count": 1,
+    "create_time": 1770649579,
+    "update_time": 1770649579,
+    "_id": "Lingrui Xu<SEP>RAG-Anything"
+  },
+  "Jiahao Zhang<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-818867c3e6bffb87594e4c60b67b2d26"
+    ],
+    "count": 1,
+    "create_time": 1770649580,
+    "update_time": 1770649580,
+    "_id": "Jiahao Zhang<SEP>RAG-Anything"
+  },
+  "Chao Huang<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-818867c3e6bffb87594e4c60b67b2d26"
+    ],
+    "count": 1,
+    "create_time": 1770649580,
+    "update_time": 1770649580,
+    "_id": "Chao Huang<SEP>RAG-Anything"
+  },
+  "Case 1: Multi-Panel Figure Interpretation<SEP>Figure 3": {
+    "chunk_ids": [
+      "chunk-df48c0d2f9a7f4d2353f63dad72d3a6f"
+    ],
+    "count": 1,
+    "create_time": 1770649580,
+    "update_time": 1770649580,
+    "_id": "Case 1: Multi-Panel Figure Interpretation<SEP>Figure 3"
+  },
+  "RAG-Anything<SEP>The University of Hong Kong": {
+    "chunk_ids": [
+      "chunk-818867c3e6bffb87594e4c60b67b2d26"
+    ],
+    "count": 1,
+    "create_time": 1770649580,
+    "update_time": 1770649580,
+    "_id": "RAG-Anything<SEP>The University of Hong Kong"
+  },
+  "Case 2: Financial Table Navigation<SEP>Figure 4": {
+    "chunk_ids": [
+      "chunk-df48c0d2f9a7f4d2353f63dad72d3a6f"
+    ],
+    "count": 1,
+    "create_time": 1770649580,
+    "update_time": 1770649580,
+    "_id": "Case 2: Financial Table Navigation<SEP>Figure 4"
+  },
+  "Large Language Models<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-818867c3e6bffb87594e4c60b67b2d26"
+    ],
+    "count": 1,
+    "create_time": 1770649580,
+    "update_time": 1770649580,
+    "_id": "Large Language Models<SEP>RAG-Anything"
+  },
+  "Multimodal Content<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-818867c3e6bffb87594e4c60b67b2d26"
+    ],
+    "count": 1,
+    "create_time": 1770649581,
+    "update_time": 1770649581,
+    "_id": "Multimodal Content<SEP>RAG-Anything"
+  },
+  "RAG-Anything<SEP>Technical Challenges": {
+    "chunk_ids": [
+      "chunk-818867c3e6bffb87594e4c60b67b2d26"
+    ],
+    "count": 1,
+    "create_time": 1770649581,
+    "update_time": 1770649581,
+    "_id": "RAG-Anything<SEP>Technical Challenges"
+  },
+  "Figures<SEP>Metadata": {
+    "chunk_ids": [
+      "chunk-8712505d3713942b26188643cf450d8d"
+    ],
+    "count": 1,
+    "create_time": 1770649581,
+    "update_time": 1770649581,
+    "_id": "Figures<SEP>Metadata"
+  },
+  "RAG-Anything<SEP>Retrieval-Augmented Generation": {
+    "chunk_ids": [
+      "chunk-818867c3e6bffb87594e4c60b67b2d26"
+    ],
+    "count": 1,
+    "create_time": 1770649581,
+    "update_time": 1770649581,
+    "_id": "RAG-Anything<SEP>Retrieval-Augmented Generation"
+  },
+  "Metadata<SEP>Tables": {
+    "chunk_ids": [
+      "chunk-8712505d3713942b26188643cf450d8d"
+    ],
+    "count": 1,
+    "create_time": 1770649581,
+    "update_time": 1770649581,
+    "_id": "Metadata<SEP>Tables"
+  },
+  "Long Documents<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-818867c3e6bffb87594e4c60b67b2d26"
+    ],
+    "count": 1,
+    "create_time": 1770649581,
+    "update_time": 1770649581,
+    "_id": "Long Documents<SEP>RAG-Anything"
+  },
+  "Graph Fusion<SEP>Unified Knowledge Graph": {
+    "chunk_ids": [
+      "chunk-8712505d3713942b26188643cf450d8d"
+    ],
+    "count": 1,
+    "create_time": 1770649581,
+    "update_time": 1770649581,
+    "_id": "Graph Fusion<SEP>Unified Knowledge Graph"
+  },
+  "MMGraphRAG<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-df48c0d2f9a7f4d2353f63dad72d3a6f"
+    ],
+    "count": 1,
+    "create_time": 1770649582,
+    "update_time": 1770649582,
+    "_id": "MMGraphRAG<SEP>RAG-Anything"
+  },
+  "GraphRAG<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-df48c0d2f9a7f4d2353f63dad72d3a6f"
+    ],
+    "count": 1,
+    "create_time": 1770649582,
+    "update_time": 1770649582,
+    "_id": "GraphRAG<SEP>RAG-Anything"
+  },
+  "Embedding Function<SEP>Unified Knowledge Graph": {
+    "chunk_ids": [
+      "chunk-8712505d3713942b26188643cf450d8d"
+    ],
+    "count": 1,
+    "create_time": 1770649582,
+    "update_time": 1770649582,
+    "_id": "Embedding Function<SEP>Unified Knowledge Graph"
+  },
+  "Multi-Panel Visualizations<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-df48c0d2f9a7f4d2353f63dad72d3a6f"
+    ],
+    "count": 1,
+    "create_time": 1770649582,
+    "update_time": 1770649582,
+    "_id": "Multi-Panel Visualizations<SEP>RAG-Anything"
+  },
+  "Contextual Window Size<SEP>Knowledge Extraction": {
+    "chunk_ids": [
+      "chunk-8712505d3713942b26188643cf450d8d"
+    ],
+    "count": 1,
+    "create_time": 1770649582,
+    "update_time": 1770649582,
+    "_id": "Contextual Window Size<SEP>Knowledge Extraction"
+  },
+  "Financial Report Table<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-df48c0d2f9a7f4d2353f63dad72d3a6f"
+    ],
+    "count": 1,
+    "create_time": 1770649582,
+    "update_time": 1770649582,
+    "_id": "Financial Report Table<SEP>RAG-Anything"
+  },
+  "Cross-Modal Knowledge Graph<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-8712505d3713942b26188643cf450d8d"
+    ],
+    "count": 1,
+    "create_time": 1770649583,
+    "update_time": 1770649583,
+    "_id": "Cross-Modal Knowledge Graph<SEP>RAG-Anything"
+  },
+  "RAG-Anything<SEP>Text-Based Knowledge Graph": {
+    "chunk_ids": [
+      "chunk-8712505d3713942b26188643cf450d8d"
+    ],
+    "count": 1,
+    "create_time": 1770649583,
+    "update_time": 1770649583,
+    "_id": "RAG-Anything<SEP>Text-Based Knowledge Graph"
+  },
+  "Cross-Modal Knowledge Graph<SEP>Entity Alignment": {
+    "chunk_ids": [
+      "chunk-8712505d3713942b26188643cf450d8d"
+    ],
+    "count": 1,
+    "create_time": 1770649583,
+    "update_time": 1770649583,
+    "_id": "Cross-Modal Knowledge Graph<SEP>Entity Alignment"
+  },
+  "Dual-Graph Construction<SEP>RAG-Anything": {
+    "chunk_ids": [
+      "chunk-8712505d3713942b26188643cf450d8d"
+    ],
+    "count": 1,
+    "create_time": 1770649584,
+    "update_time": 1770649584,
+    "_id": "Dual-Graph Construction<SEP>RAG-Anything"
+  }
+}
