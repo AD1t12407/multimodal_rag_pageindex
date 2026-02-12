@@ -1,0 +1,39 @@
+# Environment and secrets
+.env
+*.env
+PageIndex/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files and caches
+*.pdf
+logs/
+output/
+rag_storage/
+rag_workspace/
+vector_db/
+data/
+
+# Keep results but ignore large outputs
+# results/  # We want to keep the JSON structure files as examples

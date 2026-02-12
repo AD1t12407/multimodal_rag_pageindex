@@ -1,0 +1,390 @@
+{
+  "doc_name": "eosrt3-eos1100d-bim2-c-en.pdf",
+  "structure": [
+    {
+      "title": "Basic Instruction Manual",
+      "start_index": 1,
+      "end_index": 2,
+      "node_id": "0000",
+      "summary": "The partial document is a basic instruction manual for the EOS REBEL T3/1100D digital single-lens reflex camera. It highlights the camera's key features, including a 12.2 megapixel CMOS sensor, DIGIC 4 processor, 9-point autofocus, 3 fps continuous shooting, Live View, and HD movie shooting. The manual emphasizes the importance of familiarizing oneself with the camera by taking test shots and reading safety warnings and handling precautions. It advises users to check images after shooting to ensure they are properly recorded, as Canon is not liable for any loss due to faulty equipment. The document also touches on copyright laws regarding the use of recorded images and notes that the camera is compatible with various types of SD cards, which must be purchased separately."
+    },
+    {
+      "title": "Introduction",
+      "start_index": 2,
+      "end_index": 3,
+      "node_id": "0001",
+      "summary": "The partial document provides an overview of the EOS REBEL T3/1100D digital single-lens reflex camera, highlighting its key features such as a 12.2 megapixel CMOS sensor, DIGIC 4 processor, 9-point autofocus, 3 fps continuous shooting, Live View, and HD movie shooting capabilities. It emphasizes the camera's responsiveness and suitability for advanced shooting. The document advises users to familiarize themselves with the camera by taking test shots and reading the manual, which includes safety warnings and handling precautions. It also discusses the importance of testing the camera before use and notes Canon's liability limitations regarding faulty equipment. Additionally, it touches on copyright laws related to image use and mentions the camera's compatibility with various SD card types. The document outlines the contents of the camera's instruction manuals, including a basic instruction manual, a detailed camera instruction manual on CD-ROM, and software guides, providing guidance on installation and usage."
+    },
+    {
+      "title": "Instruction Manuals",
+      "start_index": 3,
+      "end_index": 4,
+      "node_id": "0002",
+      "summary": "The partial document provides an overview of the basic instruction manual for the EOS REBEL T3/EOS 1100D camera. It highlights that the manual covers basic operations and functions, while more detailed instructions are available in the Camera Instruction Manual on CD-ROM. The document lists the components of the instruction manuals, including the Camera Instruction Manual, Software and Software Instruction Manual, and Quick Reference Guide. It also provides information on the contents of the CD-ROMs, such as the PDF files for the Camera Instruction Manual and Quick Reference Guide. Additionally, the document includes an item checklist to ensure all necessary components, like the battery pack, charger, interface cable, and software disks, are included with the camera."
+    },
+    {
+      "title": "Item Check List",
+      "start_index": 4,
+      "end_index": 5,
+      "node_id": "0003",
+      "summary": "The partial document provides a checklist of items included with a camera purchase, such as the battery pack, battery charger, interface cable, wide strap, camera body, and various instruction manuals. It also details the icons and symbols used in the manual to indicate camera functions, settings, and operations. The document outlines basic assumptions for using the manual, such as the power switch being on and default menu settings. Additionally, it explains the conventions used in the manual, including reference page numbers and symbols for tips, problem-solving advice, warnings, and supplemental information."
+    },
+    {
+      "title": "Conventions Used in this Manual",
+      "start_index": 5,
+      "end_index": 6,
+      "node_id": "0004",
+      "summary": "The partial document provides an overview of the icons and conventions used in a camera manual. It explains the meaning of various icons related to camera functions, buttons, and settings, such as the Main Dial, cross keys, and setting button. The document also outlines the duration for which certain functions remain active after releasing a button. It includes tips, problem-solving advice, warnings, and supplemental information for better shooting. The document assumes default settings and provides a list of contents, including sections on handling precautions, quick start guide, nomenclature, getting started with the camera, basic operations, menu operations, and basic shooting techniques. Specific topics covered include charging the battery, installing and removing the battery and card, turning on the power, setting the date and time, selecting the interface language, attaching and detaching a lens, and using the lens image stabilizer. The document also mentions various shooting modes and techniques, such as fully automatic shooting, creative auto shooting, and shooting in different scenarios like portraits, landscapes, close-ups, moving subjects, and night portraits."
+    },
+    {
+      "title": "Contents",
+      "start_index": 6,
+      "end_index": 8,
+      "node_id": "0005",
+      "summary": "The partial document is a manual that covers various aspects of using and maintaining a camera. It includes sections on the introduction, item checklist, conventions used, handling precautions, and a quick start guide. The document provides detailed instructions on getting started with the camera, such as charging the battery, installing and removing the battery and card, turning on the power, setting the date and time, selecting the interface language, and attaching and detaching a lens. It also discusses the lens image stabilizer and basic operations, including menu operations, formatting the card, and switching the LCD monitor display. The manual offers guidance on basic shooting techniques, including fully automatic shooting, creative auto shooting, and specific scenarios like shooting portraits, landscapes, close-ups, moving subjects, and night portraits. It also covers shooting with the LCD monitor, changing autofocus modes, manual focusing, and shooting movies. Additionally, the document includes sections on image playback, viewing the camera instruction manual CD-ROM, software start guide, safety warnings, and camera care, emphasizing the importance of handling the camera with care to prevent damage and ensure proper functioning."
+    },
+    {
+      "title": "Handling Precautions",
+      "start_index": 8,
+      "end_index": 10,
+      "node_id": "0006",
+      "summary": "The partial document provides detailed guidelines on camera care and handling precautions. It emphasizes the importance of protecting the camera from physical shock, water, magnetic fields, excessive heat, and condensation. It advises against disassembling the camera and recommends using a blower for cleaning. The document also covers storage tips, such as removing the battery for long-term storage and avoiding corrosive environments. Handling precautions for the LCD monitor and memory cards are included, highlighting issues like dead pixels, screen burn-in, and protection from physical damage and magnetic fields. Lens care instructions are provided to prevent scratches and damage. The document also mentions potential issues during prolonged use, such as the camera becoming hot and sensor smudges. Finally, a quick start guide outlines basic steps for inserting the battery and card, attaching the lens, and setting up the camera for use."
+    },
+    {
+      "title": "Quick Start Guide",
+      "start_index": 10,
+      "end_index": 12,
+      "node_id": "0007",
+      "summary": "The partial document is a Quick Start Guide for a camera, detailing the initial setup and basic operation steps. It covers the following main points:\n\n1. Inserting and charging the battery.\n2. Inserting the memory card correctly.\n3. Attaching the lens to the camera body.\n4. Setting the lens focus mode to autofocus (AF).\n5. Turning on the camera using the power switch.\n6. Setting the Mode Dial to Full Auto for automatic camera settings.\n7. Focusing on the subject using the viewfinder and shutter button.\n8. Taking a picture by pressing the shutter button completely.\n9. Reviewing the captured image on the LCD monitor and accessing additional features like Live View Shooting and Image Playback.\n\nAdditionally, the document includes a nomenclature section that identifies various camera parts and controls, such as the Mode Dial, power switch, flash button, and lens mount indices, with references to specific pages for more detailed information."
+    },
+    {
+      "title": "Nomenclature",
+      "start_index": 12,
+      "end_index": 19,
+      "node_id": "0008",
+      "summary": "The partial document provides a detailed overview of the nomenclature and features of a camera, including various buttons, dials, and terminals, along with their respective page references for further details. It covers the shooting settings display, viewfinder information, and mode dial options, including Basic Zone, Creative Zone, and Image Zone modes. The document also describes lens components, emphasizing the use of genuine Canon accessories for optimal performance. Additionally, it includes information on the battery charger and safety instructions, as well as basic steps for getting started with the camera, such as attaching the strap."
+    },
+    {
+      "title": "Getting Started",
+      "start_index": 19,
+      "end_index": 20,
+      "node_id": "0009",
+      "summary": "The partial document provides instructions on initial setup and basic operations for a camera. It covers attaching the camera strap securely, including details on threading the strap through the camera's strap mount and buckle. The document also explains how to remove the protective cover from the battery, attach the battery to the charger, and recharge it. It describes the recharging process for two types of chargers (LC-E10 and LC-E10E), including how to connect them to a power outlet and the indicators for charging status. Additionally, it notes the time required for a full recharge and the impact of ambient temperature on charging time."
+    },
+    {
+      "title": "Charging the Battery",
+      "start_index": 20,
+      "end_index": 22,
+      "node_id": "0010",
+      "summary": "The partial document provides instructions on handling and charging a battery, specifically the Battery Pack LP-E10, and its use with a camera. It covers the following main points:\n\n1. **Removing and Attaching the Battery**: Instructions on removing the protective cover and securely attaching the battery to the charger, with a reverse procedure for detachment.\n\n2. **Recharging the Battery**: Details on recharging the battery using two types of chargers (LC-E10 and LC-E10E), including the process, indicators for charging status, and time required for a full recharge under different temperature conditions.\n\n3. **Battery Maintenance and Storage**: Recommendations for recharging the battery before use, detaching it after charging, and storing it with the protective cover to prevent power drain and maintain performance.\n\n4. **Charger Compatibility**: Information on the charger's compatibility with international power sources and a warning against using a portable voltage transformer.\n\n5. **Battery Life and Replacement**: Advice on recognizing when a battery has reached the end of its service life and needs replacement.\n\n6. **Safety and Usage Tips**: Safety tips for using the battery and charger, including not touching the prongs immediately after unplugging and using only compatible batteries.\n\n7. **Installing and Removing the Battery and Card**: Step-by-step instructions for installing a fully charged battery and a memory card into the camera, ensuring the card's write-protect switch is set correctly, and closing the cover securely."
+    },
+    {
+      "title": "Installing and Removing the Battery and Card",
+      "start_index": 22,
+      "end_index": 25,
+      "node_id": "0011",
+      "summary": "The partial document provides instructions on installing and removing the battery and memory card in a camera. It details the steps for inserting a fully-charged Battery Pack LP-E10 and an SD, SDHC, or SDXC memory card into the camera, ensuring the card's write-protect switch is set correctly. The document also explains how to open and close the battery/card compartment cover, insert and remove the battery and card, and the importance of not opening the compartment when the access lamp is lit or blinking to avoid data loss or damage. Additionally, it covers the camera's power settings, including turning the camera on and off, auto power-off features, and handling card-related errors."
+    },
+    {
+      "title": "Turning on the Power",
+      "start_index": 25,
+      "end_index": 27,
+      "node_id": "0012",
+      "summary": "The partial document provides instructions on operating a camera, focusing on power management and date/time settings. It explains how to turn the camera on and off, including the auto power-off feature to save battery life. The document details battery level indicators and factors affecting battery life, such as temperature and camera usage. It also guides users on setting the date and time, emphasizing the importance of correct settings for image timestamps. Additionally, it notes that the date/time settings may need to be reset if the battery is removed or exhausted."
+    },
+    {
+      "title": "Setting the Date and Time",
+      "start_index": 27,
+      "end_index": 28,
+      "node_id": "0013",
+      "summary": "Error"
+    },
+    {
+      "title": "Selecting the Interface Language",
+      "start_index": 28,
+      "end_index": 29,
+      "node_id": "0014",
+      "summary": "The partial document provides instructions on two main topics: changing the interface language on a device and attaching a lens to a camera. For changing the language, it details navigating the menu using specific buttons to select and set the desired language. For attaching a lens, it describes removing caps, aligning the lens with the camera using color-coded indexes, setting the focus mode to autofocus, and minimizing dust during lens changes."
+    },
+    {
+      "title": "Attaching and Detaching a Lens",
+      "start_index": 29,
+      "end_index": 31,
+      "node_id": "0015",
+      "summary": "The partial document provides instructions on attaching and detaching a camera lens, focusing, and using the zoom feature. It emphasizes aligning the lens with the camera's index marks and setting the focus mode to autofocus. The document advises minimizing dust exposure when changing lenses and attaching the body cap when storing the camera without a lens. It also covers the use of the Image Stabilizer (IS) feature, explaining how to activate it and its limitations, such as reduced effectiveness with moving subjects or excessive shaking. The document notes the image conversion factor due to the sensor size and provides safety tips, such as not looking directly at the sun through the lens."
+    },
+    {
+      "title": "About the Lens Image Stabilizer",
+      "start_index": 31,
+      "end_index": 32,
+      "node_id": "0016",
+      "summary": "The partial document provides instructions on using the Image Stabilizer (IS) feature of a camera lens, specifically using the EF-S18-55mm f/3.5-5.6 IS II lens as an example. It explains how to activate the IS by setting the IS switch and pressing the shutter button halfway, and notes that the IS may not be effective for moving subjects or excessive shaking. The document also mentions that the IS can be used with different focus modes and provides tips for saving battery power when using a tripod. Additionally, it covers how to adjust the viewfinder clarity using the dioptric adjustment knob and offers guidance on holding the camera to minimize shake, including specific hand and body positioning techniques. The document briefly mentions the option of using a Dioptric Adjustment Lens for better viewfinder clarity and references additional information for shooting with the LCD monitor."
+    },
+    {
+      "title": "Basic Operation",
+      "start_index": 32,
+      "end_index": 34,
+      "node_id": "0017",
+      "summary": "The partial document provides instructions on adjusting the dioptric knob for viewfinder clarity and offers guidance on holding the camera to minimize shake. It details the proper hand placement and body posture for stable shooting. The document explains the two-step operation of the shutter button, emphasizing the importance of pressing it halfway to activate autofocus and exposure settings before fully pressing it to take a picture. It also addresses preventing camera shake and describes how to navigate the camera's menu system using specific buttons and keys, with variations in menu options depending on the shooting mode."
+    },
+    {
+      "title": "Menu Operations",
+      "start_index": 34,
+      "end_index": 36,
+      "node_id": "0018",
+      "summary": "The partial document provides instructions on how to navigate and operate the menu functions of a camera using the LCD monitor, cross keys, and buttons on the camera's back. It explains the differences in menu options across various shooting modes, including Basic Zone, Movie shooting mode, and Creative Zone. The document outlines a step-by-step procedure for menu operations, including displaying the menu screen, selecting tabs and items, adjusting settings, and exiting the menu. Additionally, it covers the process of formatting a memory card, emphasizing the importance of transferring necessary data before formatting, as all data will be erased. The document also mentions the option for low-level formatting."
+    },
+    {
+      "title": "Formatting the Card",
+      "start_index": 36,
+      "end_index": 38,
+      "node_id": "0019",
+      "summary": "The partial document provides instructions on formatting a memory card using a camera. It explains that formatting will erase all images and data, including protected images, and advises transferring important data before proceeding. The document outlines steps for normal and low-level formatting, highlighting that low-level formatting is more thorough but takes longer. It also warns that data is not completely erased during normal formatting, suggesting low-level formatting or physical destruction for data security. Additionally, it mentions the need to install software for new Eye-Fi cards and notes potential discrepancies in displayed card capacity. The document also covers the functionality of the camera's LCD monitor, including how to switch displays and manage shooting settings."
+    },
+    {
+      "title": "Switching the LCD Monitor Display",
+      "start_index": 38,
+      "end_index": 39,
+      "node_id": "0020",
+      "summary": "The partial document provides instructions on using the LCD monitor of a camera. It explains how the monitor displays shooting settings, menu screens, and captured images. The document details how the display turns off when the shutter button is pressed halfway and turns back on when released. It also describes how to manually turn the display on and off using specific buttons. Additionally, it covers the Feature Guide, which provides descriptions of functions or options when changing shooting modes or using the Quick Control screen. Instructions are given on how to disable the Feature Guide through the menu settings."
+    },
+    {
+      "title": "Feature Guide",
+      "start_index": 39,
+      "end_index": 40,
+      "node_id": "0021",
+      "summary": "Error"
+    },
+    {
+      "title": "Basic Shooting",
+      "start_index": 41,
+      "end_index": 42,
+      "node_id": "0022",
+      "summary": "The partial document provides instructions on using the Basic Zone modes on a camera's Mode Dial for optimal shooting results. It highlights that in these modes, the camera automatically sets all parameters, preventing changes to major shooting settings to avoid errors. The document explains the role of the Auto Lighting Optimizer, which adjusts image brightness and contrast automatically in both Basic and Creative Zone modes. It outlines the steps for taking a picture: setting the Mode Dial, aiming an AF point over the subject, focusing by pressing the shutter button halfway, and capturing the image by pressing the shutter button completely. The document also notes that the built-in flash will activate automatically if needed, and the captured image will be briefly displayed on the LCD monitor."
+    },
+    {
+      "title": "Fully Automatic Shooting",
+      "start_index": 42,
+      "end_index": 44,
+      "node_id": "0023",
+      "summary": "The partial document provides instructions for using a camera in fully automatic shooting mode. It covers the following main points:\n\n1. **Setting the Camera**: Instructions on setting the mode dial to fully automatic mode and aiming the AF (autofocus) point over the subject for easier focusing.\n\n2. **Focusing**: Guidance on pressing the shutter button halfway to focus, with the lens focusing ring rotating to achieve focus. It describes the visual and audio indicators of successful focus, such as the AF point flashing red and the focus confirmation light.\n\n3. **Taking the Picture**: Directions for pressing the shutter button completely to capture the image, with a brief display of the captured image on the LCD monitor.\n\n4. **Flash Usage**: Information on the built-in flash popping up automatically when needed, such as in low light or backlit conditions, and the effective range of the AF-assist beam.\n\n5. **Troubleshooting Focus Issues**: Solutions for common focusing problems, such as adjusting the AF point for better contrast, ensuring the lens is set to autofocus, and addressing issues with flash usage.\n\n6. **Focus Lock and AI Servo AF**: Explanation of focus lock for still subjects and AI Servo AF for continuous focusing on moving subjects, allowing for recomposing shots and capturing moving subjects effectively.\n\n7. **Composition Tips**: Suggestions for positioning the subject to create a balanced background and good perspective in the image."
+    },
+    {
+      "title": "Full Auto Techniques",
+      "start_index": 44,
+      "end_index": 45,
+      "node_id": "0024",
+      "summary": "The partial document provides guidance on photography techniques using a camera in different modes. It covers the use of focus lock in Full Auto and other Basic Zone modes, except Sports, to recompose shots and capture still subjects. It explains the use of AI Servo AF for continuous focusing on moving subjects in Full Auto mode. The document also advises on using the Flash Off mode in environments where flash photography is prohibited, such as candlelight scenes, to maintain the scene's ambience. It offers tips to prevent camera shake in low-light conditions, suggesting holding the camera steady or using a tripod, and using the wide-angle end of a zoom lens to reduce blur. Additionally, it provides advice on taking portraits without flash, emphasizing the importance of the subject remaining still to avoid blurring."
+    },
+    {
+      "title": "Disabling Flash",
+      "start_index": 45,
+      "end_index": 46,
+      "node_id": "0025",
+      "summary": "The partial document provides guidance on using a camera in various shooting conditions. It covers the use of the \"Flash Off\" mode in environments where flash photography is prohibited, such as capturing scenes with ambient lighting like candlelight. It advises on preventing camera shake in low-light conditions by holding the camera steady or using a tripod, and suggests using the wide-angle end of a zoom lens to reduce blur. The document also discusses taking portraits without flash, emphasizing the importance of the subject remaining still to avoid blurring. Additionally, it introduces the \"Creative Auto\" mode, which allows users to adjust settings like depth of field, drive mode, and flash firing, while also selecting the desired ambience for images. Instructions are provided for setting the mode dial, using the Quick Control screen, and taking pictures in this mode. The document notes that changes made in this mode will revert to default settings if the shooting mode is changed or the power is turned off, except for the self-timer setting."
+    },
+    {
+      "title": "Creative Auto Shooting",
+      "start_index": 46,
+      "end_index": 49,
+      "node_id": "0026",
+      "summary": "The partial document provides instructions on using the Creative Auto (CA) mode on a camera. It explains how this mode allows users to adjust settings such as depth of field, drive mode, and flash firing, unlike the Full Auto mode where the camera controls all settings. The document outlines steps to set the mode dial to CA, use the Quick Control screen to select functions, and take pictures. It details how to choose the desired ambience, blur or sharpen the background, and set the drive mode and flash firing options. Additionally, it offers tips for shooting portraits, emphasizing the use of telephoto lenses and focusing on the subject's face to achieve a blurred background and enhanced subject prominence."
+    },
+    {
+      "title": "Shooting Portraits",
+      "start_index": 49,
+      "end_index": 50,
+      "node_id": "0027",
+      "summary": "Error"
+    },
+    {
+      "title": "Shooting Landscapes",
+      "start_index": 50,
+      "end_index": 51,
+      "node_id": "0028",
+      "summary": "The Landscape mode is designed for shooting wide scenery and night scenes. To use it, set the Mode Dial to the Landscape position. For best results, use the wide-angle end of your zoom lens to capture expansive views with sharp focus from near to far (deep depth of field). The camera automatically sets a small aperture for greater depth of field and enhances blues and greens for vivid skies and foliage. The built-in flash will not fire in this mode. For night landscape scenes, use a tripod to prevent camera shake since slower shutter speeds are used. The Landscape mode produces sharper images throughout the frame compared to Portrait mode, making it ideal for scenic vistas, cityscapes, and architectural photography."
+    },
+    {
+      "title": "Shooting Close-ups",
+      "start_index": 51,
+      "end_index": 52,
+      "node_id": "0029",
+      "summary": "The partial document provides guidance on photographing close-up subjects and moving subjects. For close-up photography, it suggests using the Close-up mode and a macro lens for better magnification, maintaining a simple background, and checking the lens's minimum focusing distance to ensure proper focus. It also advises using the telephoto end of a zoom lens to make subjects appear larger. For photographing moving subjects, such as children or vehicles, it recommends using the Sports mode and a telephoto lens to shoot from a distance. The document emphasizes using the center AF point for focusing and describes the process of autofocusing and continuous shooting. It also provides tips for handling low light conditions to avoid camera shake."
+    },
+    {
+      "title": "Shooting Moving Subjects",
+      "start_index": 52,
+      "end_index": 53,
+      "node_id": "0030",
+      "summary": "The partial document provides guidance on photographing moving subjects and shooting portraits at night. For moving subjects, it recommends using the Sports mode, a telephoto lens, and the center AF point for focusing. It advises pressing the shutter button halfway to autofocus and fully to capture the image, with continuous shooting available. For night portraits, it suggests using Night Portrait mode, a wide-angle lens, and a tripod. It emphasizes keeping the subject within 5 meters for effective flash exposure and recommends using Full Auto mode to reduce camera shake. Additional tips include instructing the subject to remain still after the flash and using the self-timer with flash."
+    },
+    {
+      "title": "Shooting Portraits at Night",
+      "start_index": 53,
+      "end_index": 54,
+      "node_id": "0031",
+      "summary": "Error"
+    },
+    {
+      "title": "Quick Control",
+      "start_index": 54,
+      "end_index": 55,
+      "node_id": "0032",
+      "summary": "Error"
+    },
+    {
+      "title": "Shooting with the LCD Monitor (Live View Shooting)",
+      "start_index": 55,
+      "end_index": 56,
+      "node_id": "0033",
+      "summary": "Error"
+    },
+    {
+      "title": "Shooting with the LCD Monitor",
+      "start_index": 56,
+      "end_index": 59,
+      "node_id": "0034",
+      "summary": "The partial document provides instructions on using the Live View feature on a camera. It covers how to display the Live View image on the LCD monitor, focus on a subject, and take a picture. The document explains the camera's settings during Live View shooting, such as the fixed evaluative metering mode and exposure settings for continuous shooting. It also details battery life expectations under different conditions and warns against pointing the lens at the sun. The document describes the information display options, including ISO speed, exposure level, and AF modes. It explains how to change the autofocus mode, including Live mode, face detection, and Quick mode, and provides guidance on manually focusing for precise results."
+    },
+    {
+      "title": "Changing the Autofocus Mode",
+      "start_index": 59,
+      "end_index": 63,
+      "node_id": "0035",
+      "summary": "The partial document provides detailed instructions on changing and selecting autofocus (AF) modes in a camera. It covers three main AF modes: Live mode, Live mode with face detection, and Quick mode. The document explains how to manually focus by setting the lens focus mode switch to MF and magnifying the image. It describes the process of selecting an AF mode through the camera's menu and Quick Control screen. The document also outlines how to display the Live View image, move the AF point, and focus on a subject. It highlights the differences between the AF modes, such as the longer AF operation time in Live mode compared to Quick mode and the challenges of face detection in certain conditions. Additionally, it explains the use of the dedicated AF sensor in Quick mode and the interruption of the Live View image during AF operation."
+    },
+    {
+      "title": "Changing the Autofocus Mode",
+      "start_index": 63,
+      "end_index": 64,
+      "node_id": "0036",
+      "summary": "Error"
+    },
+    {
+      "title": "MF: Focusing Manually",
+      "start_index": 64,
+      "end_index": 64,
+      "node_id": "0037",
+      "summary": "Error"
+    },
+    {
+      "title": "Shooting Movies",
+      "start_index": 65,
+      "end_index": 66,
+      "node_id": "0038",
+      "summary": "The partial document provides instructions on shooting High-Definition (HD) movies using a camera. It explains that setting the Mode Dial to a specific position allows for HD movie recording in MOV format. The document advises using a large-capacity SD card with a speed class of 6 or higher to ensure proper recording and playback. It outlines the basic steps for shooting movies, including setting the mode dial, focusing the subject, and starting/stopping the recording. The document also mentions the use of autoexposure and suggests connecting the camera to a TV for playback. Additional details and cautions are available in the Camera Instruction Manual."
+    },
+    {
+      "title": "k Shooting Movies",
+      "start_index": 66,
+      "end_index": 67,
+      "node_id": "0039",
+      "summary": "Error"
+    },
+    {
+      "title": "k Shooting Movies",
+      "start_index": 67,
+      "end_index": 68,
+      "node_id": "0040",
+      "summary": "Error"
+    },
+    {
+      "title": "k Shooting Movies",
+      "start_index": 68,
+      "end_index": 69,
+      "node_id": "0041",
+      "summary": "The partial document provides information on shooting movies with a camera, including details on recording time and file size limitations. It explains that movie recording will stop automatically if a single clip reaches 4GB, but can be resumed immediately. The document outlines the recording times and file sizes for different memory card capacities and specifies that still photos cannot be taken during movie shooting. It advises against pointing the lens at the sun to avoid damage and notes that the field of view is approximately 99%. The camera automatically sets ISO speed, shutter speed, and aperture, and records sound with a built-in monaural microphone. Battery life for movie shooting is provided for different temperatures, and it mentions that internal temperature increases may stop shooting early. The maximum recording time for a single clip is 29 minutes and 59 seconds, and Full HD or SD quality shooting is not possible. The document also briefly covers image playback, noting potential issues with displaying images from other cameras or edited files."
+    },
+    {
+      "title": "Image Playback",
+      "start_index": 69,
+      "end_index": 70,
+      "node_id": "0042",
+      "summary": "The partial document provides instructions on how to playback images and movies on a camera. It includes steps for displaying the last captured image, navigating through images using specific buttons, and changing the display format. The document also mentions potential issues with displaying images taken with other cameras or edited on a computer. Additionally, it provides guidance on exiting image playback and erasing images. For more detailed information and cautions, it refers to the Camera Instruction Manual available on a CD-ROM."
+    },
+    {
+      "title": "x Image Playback",
+      "start_index": 70,
+      "end_index": 71,
+      "node_id": "0043",
+      "summary": "Error"
+    },
+    {
+      "title": "k Playing Movies",
+      "start_index": 71,
+      "end_index": 71,
+      "node_id": "0044",
+      "summary": "The partial document provides instructions on how to playback images and movies on a device. It details the steps to display images, select a movie, and switch from an index display to a single-image display for movie playback. The document explains how to access the movie playback panel, start and pause movie playback, and adjust the sound volume using the device's built-in speaker. Additional details on the playback procedure are referenced to be on the following page."
+    },
+    {
+      "title": "k Playing Movies",
+      "start_index": 72,
+      "end_index": 73,
+      "node_id": "0045",
+      "summary": "The partial document provides instructions on playing movies using a camera. It covers various playback functions, including how to play, stop, and adjust slow motion. It explains how to navigate through frames, such as displaying the first or last frame, and moving to previous or next frames. The document also details how to adjust the volume using the built-in speaker and provides information on playback time with a fully charged battery. Additionally, it mentions the limitations of the camera in playing certain video formats and frame rates. The document also includes guidance on viewing the Camera Instruction Manual and Software Instruction Manual from a CD-ROM, and provides an overview of the EOS DIGITAL Solution Disk software and its installation on a personal computer."
+    },
+    {
+      "title": "Viewing the Camera Instruction Manual",
+      "start_index": 73,
+      "end_index": 74,
+      "node_id": "0046",
+      "summary": "Error"
+    },
+    {
+      "title": "Camera Instruction Manual",
+      "start_index": 74,
+      "end_index": 75,
+      "node_id": "0047",
+      "summary": "Error"
+    },
+    {
+      "title": "Viewing the Camera Instruction Manual CD-ROM",
+      "start_index": 75,
+      "end_index": 76,
+      "node_id": "0048",
+      "summary": "The partial document provides instructions on how to view the Camera Instruction Manual from a CD-ROM, including steps to access the manual in different languages and how to use the PDF features like page links. It also describes the contents of the EOS DIGITAL Solution Disk, which includes various software for EOS DIGITAL cameras. The software allows users to transfer photos and videos, set camera settings, shoot remotely, and process images. It highlights specific software such as EOS Utility for transferring and remote shooting, Digital Photo Professional for editing RAW and JPEG images, ZoomBrowser EX/ImageBrowser for organizing and editing JPEGs and movies, and Picture Style Editor for creating custom Picture Styles. The document is aimed at both general users and advanced users experienced in image processing."
+    },
+    {
+      "title": "EOS DIGITAL Solution Disk",
+      "start_index": 76,
+      "end_index": 77,
+      "node_id": "0049",
+      "summary": "Error"
+    },
+    {
+      "title": "Software Start Guide",
+      "start_index": 77,
+      "end_index": 77,
+      "node_id": "0050",
+      "summary": "The partial document provides a step-by-step guide for installing software from the EOS DIGITAL Solution Disk on both Windows and Macintosh systems. It includes instructions for inserting the CD-ROM, initiating the installation process through \"Easy Installation,\" and completing the installation by restarting the computer. The document also advises against connecting the camera to the computer before the software installation and mentions that installing the newer version of the software will overwrite any previous versions."
+    },
+    {
+      "title": "Software Start Guide",
+      "start_index": 78,
+      "end_index": 80,
+      "node_id": "0051",
+      "summary": "The partial document is a Software Start Guide and Instruction Manual that provides step-by-step instructions for installing and accessing software manuals from a CD-ROM on both Windows and Macintosh systems. It includes details on copying and viewing PDF files of various software instruction manuals such as EOS Utility, Digital Photo Professional, ZoomBrowser EX/ImageBrowser, and Picture Style Editor. Additionally, the document provides specifications for two camera lenses, EF-S18-55mm f/3.5-5.6 IS II and EF-S55-250mm f/4-5.6 IS II, including their angle of view, lens construction, and other technical details. The document also contains safety warnings to prevent injury, death, and material damage, focusing on battery usage, disposal, and general equipment safety precautions."
+    },
+    {
+      "title": "Safety Warnings",
+      "start_index": 80,
+      "end_index": 82,
+      "node_id": "0052",
+      "summary": "The partial document provides safety warnings and guidelines for the proper use of equipment to prevent injury, death, and material damage. It emphasizes precautions to avoid fire, excessive heat, chemical leakage, and explosions, particularly concerning battery usage and handling. The document advises against using unspecified or modified batteries, short-circuiting, disassembling, or exposing batteries to extreme conditions. It highlights the importance of keeping batteries away from children and properly disposing of them. Additional safety measures include avoiding electrical shock, preventing equipment damage, and ensuring safe use of the camera and accessories. The document also includes compliance information with FCC rules for the digital camera model DS126291, detailing conditions for operation and measures to reduce radio interference. It specifies the use of a particular AC adapter to prevent fire and electrical hazards."
+    },
+    {
+      "title": "Digital Camera Model DS126291 Systems",
+      "start_index": 82,
+      "end_index": 83,
+      "node_id": "0053",
+      "summary": "The partial document provides compliance and safety information for the Digital Camera Model DS126291. It outlines the device's adherence to Part 15 of the FCC Rules, detailing conditions for operation to prevent harmful interference. The document includes instructions for mitigating interference with radio or television reception. It emphasizes the use of the provided cable with a ferrite core to comply with FCC Class B limits and warns against unauthorized modifications. The document also covers licensing information for MPEG-4 video standards and provides important safety instructions for the Battery Charger LC-E10 & LC-E10E, including guidelines for safe usage, maintenance, and handling of the battery pack. It stresses the importance of using recommended accessories and provides cautionary advice to prevent electric shock, fire, or personal injury."
+    },
+    {
+      "title": "About MPEG-4 Licensing",
+      "start_index": 83,
+      "end_index": 84,
+      "node_id": "0054",
+      "summary": "The partial document covers two main topics: MPEG-4 licensing and safety instructions for a Canon battery charger. The MPEG-4 licensing section explains that the product is licensed under AT&T patents for the MPEG-4 standard, allowing use for personal, non-commercial purposes or by licensed video providers. The safety instructions provide guidelines for using the Canon Battery Charger LC-E10 & LC-E10E, emphasizing the importance of reading all instructions, using only the specified battery pack, avoiding exposure to rain or snow, and ensuring proper handling of the charger and its components to prevent injury or damage. Additionally, the document includes contact information for Canon service centers worldwide."
+    }
+  ]
+}
